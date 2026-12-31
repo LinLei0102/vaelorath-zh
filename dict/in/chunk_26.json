@@ -169,10 +169,6 @@
    "tag": "tern:WinterEventPage"
   },
   {
-   "s": "Last shot: ${d.lastShotPower}% (${d.lastShotOutcome===\"short\"?\"short\":\"overshot\"})",
-   "tag": "tern:WinterEventPage"
-  },
-  {
    "s": "Tap to charge catapult power (or Space)",
    "tag": "tern:WinterEventPage"
   },

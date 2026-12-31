@@ -30,13 +30,16 @@
  * 一、它做什么
  *   - 启动时在内存中建立一张「英文原文 → 简体中文译文」词典（下方内嵌，共约 3300 条）。
  *   - 监听页面 DOM 变化，把匹配到的文本节点替换为中文；必要时同步补充翻译新渲染出来的内容。
+ *   - 对极少数由 canvas 2D fillText/strokeText 直接绘制的界面文字（如凛冬围攻投石车结算），
+ *     仅替换传入的绘制文字，不改绘制逻辑与游戏逻辑；切换为 English 时原样透传。
  *   - 通过脚本管理器菜单（或 Alt+L）在 中文 / English 之间切换；切换为 English 时逐字还原原文。
  *
  * 二、它不做什么（权限与隐私说明）
  *   - 不发起任何网络请求：没有 fetch / XMLHttpRequest / WebSocket / <script> / <img> 注入，没有远程代码。
  *   - 不读取、不上传、不写入任何账号、Cookie、令牌或游戏数据。
  *   - 不修改游戏逻辑、不模拟点击、不操作接口；只修改 DOM 文本节点的值与少量展示属性
- *     （placeholder / title / aria-label / alt / meta content）以及 document.title。
+ *     （placeholder / title / aria-label / alt / meta content）、document.title，以及 canvas 2D
+ *     绘制的纯文字内容（仅替换文字、不读改游戏状态）。
  *   - 本地存储只使用：GM_getValue/GM_setValue 与 localStorage 的 'vaelorath_zh_lang' 一个键，用于记住语言选择。
  *
  * 三、权限用途

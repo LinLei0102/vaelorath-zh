@@ -3,7 +3,7 @@
 // @name:en      Vaelorath Chinese Localization (Simplified)
 // @name:zh-CN   Vaelorath 简体中文汉化（瓦洛拉斯）
 // @namespace    https://github.com/LinLei0102/vaelorath-zh
-// @version      1.0.1
+// @version      1.0.2
 // @description  Vaelorath（瓦洛拉斯）网页游戏的简体中文界面翻译：仅把页面显示文本替换为中文，不收集数据、不发送网络请求、不修改游戏逻辑。
 // @description:en  Simplified Chinese UI localization for Vaelorath: display-layer text replacement only, no data collection, no network requests.
 // @author       LinLei0102
@@ -30,13 +30,16 @@
  * 一、它做什么
  *   - 启动时在内存中建立一张「英文原文 → 简体中文译文」词典（下方内嵌，共约 3300 条）。
  *   - 监听页面 DOM 变化，把匹配到的文本节点替换为中文；必要时同步补充翻译新渲染出来的内容。
+ *   - 对极少数由 canvas 2D fillText/strokeText 直接绘制的界面文字（如凛冬围攻投石车结算），
+ *     仅替换传入的绘制文字，不改绘制逻辑与游戏逻辑；切换为 English 时原样透传。
  *   - 通过脚本管理器菜单（或 Alt+L）在 中文 / English 之间切换；切换为 English 时逐字还原原文。
  *
  * 二、它不做什么（权限与隐私说明）
  *   - 不发起任何网络请求：没有 fetch / XMLHttpRequest / WebSocket / <script> / <img> 注入，没有远程代码。
  *   - 不读取、不上传、不写入任何账号、Cookie、令牌或游戏数据。
  *   - 不修改游戏逻辑、不模拟点击、不操作接口；只修改 DOM 文本节点的值与少量展示属性
- *     （placeholder / title / aria-label / alt / meta content）以及 document.title。
+ *     （placeholder / title / aria-label / alt / meta content）、document.title，以及 canvas 2D
+ *     绘制的纯文字内容（仅替换文字、不读改游戏状态）。
  *   - 本地存储只使用：GM_getValue/GM_setValue 与 localStorage 的 'vaelorath_zh_lang' 一个键，用于记住语言选择。
  *
  * 三、权限用途
@@ -49,7 +52,7 @@
  *   - 快捷键：Alt+L 切换中英，Alt+R 重新翻译当前界面。
  *   - 玩家自建名称、聊天内容、图片内文字不翻译。
  */
-// Vaelorath 汉化 v1.0.1 · 词典 3356 条 · 单文件自包含 · 生成于 2026-12-31
+// Vaelorath 汉化 v1.0.2 · 词典 3355 条 · 单文件自包含 · 生成于 2026-12-31
 // Vaelorath 汉化覆盖层引擎（路线 O：运行时 DOM 覆盖，React/Vite SPA 安全版）
 // 只改文本节点 nodeValue 与少量属性，不重建任何节点；中英切换逐字还原。
 (function () {
@@ -58,7 +61,7 @@
   var PAGE = typeof unsafeWindow !== 'undefined' ? unsafeWindow : window;
   if (PAGE.__vaelorathZH && PAGE.__vaelorathZH.__engine) return;
 
-  var VERSION = '1.0.1';
+  var VERSION = '1.0.2';
   var LANG_KEY = 'vaelorath_zh_lang';
   var RAW = {
   "Dismiss": "关闭",
@@ -2580,8 +2583,7 @@
   "Tap once to charge, tap again to fire! Every hero level competes on equal footing.": "点按一次蓄力，再点按一次发射！所有英雄等级在同一起跑线上公平竞技。",
   "Wind:": "风向：",
   "Quest bonus:": "任务加成：",
-  "Previous shot: ${d.lastShotPower}%": "前一投：${d.lastShotPower}%",
-  "Last shot: ${d.lastShotPower}% (${d.lastShotOutcome===\"short\"?\"short\":\"overshot\"})": "上一投：${d.lastShotPower}%（${d.lastShotOutcome===\"short\"?\"short\":\"overshot\"}）",
+  "Previous shot: ${d.lastShotPower}%": "上一投：${d.lastShotPower}%",
   "Tap to charge catapult power (or Space)": "点按为投石车蓄力（或按空格键）",
   "❄️ LAUNCH SNOWBALL!": "❄️ 发射雪球！",
   "🎯 CHARGE CATAPULT (${M} left)": "🎯 投石车蓄力（剩余 ${M} 次）",
@@ -3597,7 +3599,20 @@
     [/^Forging succeeded! Item is now \+(\d+)!$/, function (m, a) { return '锻造成功！物品已强化至 +' + a + '！'; }],
     [/^(Common|Uncommon|Rare|Epic|Ancient|Mythic):? (\d+%)$/, function (m, a, b) { return (RARITY[a] || a) + '：' + b; }],
     [/^\+(\d+) Gold \+ (\d+) Arcane Shards$/, function (m, a, b) { return '+' + a + ' 金币 + ' + b + ' 奥术碎片'; }],
-    [/^VIP \+ BP$/, function () { return 'VIP 与战令'; }]
+    [/^VIP \+ BP$/, function () { return 'VIP 与战令'; }],
+    // 凛冬围攻 · 投石车结算（运行时由 JS 拼出的文本；含 canvas 浮动标签）
+    [/^(?:📈\s*)?OVERSHOT\s*!$/, function (m) { return (/📈/.test(m) ? '📈 ' : '') + '太远了！'; }],
+    [/^(?:📉\s*)?TOO SHORT\s*!$/, function (m) { return (/📉/.test(m) ? '📉 ' : '') + '太近了！'; }],
+    [/^(❄\uFE0F?\s*)?HIT\s*!\s*\+(\d+)$/, function (m, pre, a) { return (pre && pre.trim() ? pre.trim() + ' ' : '') + '命中！+' + a; }],
+    [/^(🎯\s*)?BULLSEYE\s*!\s*\+(\d+)$/, function (m, pre, a) { return (pre && pre.trim() ? pre.trim() + ' ' : '🎯 ') + '正中靶心！+' + a; }],
+    [/^\+(\d+) Gold$/, function (m, a) { return '+' + a + ' 金币'; }],
+    [/^\+(\d+) (?:Arcane )?Shards$/, function (m, a) { return '+' + a + ' 奥术碎片'; }],
+    [/^\+(\d+) Gems$/, function (m, a) { return '+' + a + ' 血钻'; }],
+    [/^(🔥\s*)?Combo x(\d+)\s*!$/, function (m, pre, a) { return (pre && pre.trim() ? pre.trim() + ' ' : '🔥 ') + '连击 x' + a + '！'; }],
+    [/^Last shot: (\d+(?:\.\d+)?)% \(short\)$/, function (m, a) { return '上一投：' + a + '%（偏近）'; }],
+    [/^Last shot: (\d+(?:\.\d+)?)% \(overshot\)$/, function (m, a) { return '上一投：' + a + '%（过远）'; }],
+    [/^Last shot: (\d+(?:\.\d+)?)%$/, function (m, a) { return '上一投：' + a + '%'; }],
+    [/^Previous shot: (\d+(?:\.\d+)?)%$/, function (m, a) { return '上一投：' + a + '%'; }]
   ];
 
   // 复合分隔符：整段翻译失败时按分隔符切分
@@ -4099,12 +4114,35 @@
     else if (k === 'r') { e.preventDefault(); scanAll(); }
   }, true);
 
+  // ---------- Canvas 文本覆盖 ----------
+  // 少数场景（如凛冬围攻投石车的浮动结算文字）由 canvas fillText 直接绘制，DOM 里没有文本节点；
+  // 这里只替换绘制入参的文字，不改任何游戏逻辑。切回英文时原样透传。
+  function patchCanvasText() {
+    try {
+      var Ctx = PAGE.CanvasRenderingContext2D;
+      if (!Ctx || Ctx.prototype.__vzhCanvasText) return;
+      Ctx.prototype.__vzhCanvasText = true;
+      ['fillText', 'strokeText'].forEach(function (fn) {
+        var orig = Ctx.prototype[fn];
+        if (typeof orig !== 'function') return;
+        Ctx.prototype[fn] = function (text, x, y, mw) {
+          if (LANG === 'zh' && typeof text === 'string' && hasLatin(text)) {
+            try { text = tr(text); } catch (e) {}
+          }
+          return mw === undefined ? orig.call(this, text, x, y) : orig.call(this, text, x, y, mw);
+        };
+      });
+    } catch (e) {}
+  }
+
   // ---------- 启动 ----------
   function boot() {
+    patchCanvasText();
     if (LANG === 'zh') scanAll();
     attach();
     updateMenu();
   }
+  patchCanvasText();
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', boot, { once: true });
     // DOM 早期就附着 observer，避免首屏闪英文

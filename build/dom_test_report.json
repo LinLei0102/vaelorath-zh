@@ -6,19 +6,19 @@
    "bad": []
   },
   "tpl": {
-   "total": 172,
-   "ok": 172,
+   "total": 171,
+   "ok": 171,
    "bad": []
   },
   "split": {
-   "total": 172,
-   "ok": 172,
+   "total": 171,
+   "ok": 171,
    "bad": []
   },
   "lang": "zh",
-  "version": "1.0.1",
-  "dictSize": 3356,
-  "tplCount": 169,
+  "version": "1.0.2",
+  "dictSize": 3355,
+  "tplCount": 168,
   "menu": [
    "语言：中文（点击切换到 English）",
    "重新翻译当前界面 (Alt+R)",
@@ -26,14 +26,14 @@
   ]
  },
  "enCheck": {
-  "total": 3528,
-  "ok": 3528,
+  "total": 3526,
+  "ok": 3526,
   "bad": [],
   "title": "dom test"
  },
  "zhCheck": {
-  "total": 3528,
-  "ok": 3528,
+  "total": 3526,
+  "ok": 3526,
   "bad": []
  },
  "dyn": {

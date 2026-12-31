@@ -188,7 +188,20 @@
     [/^Forging succeeded! Item is now \+(\d+)!$/, function (m, a) { return '锻造成功！物品已强化至 +' + a + '！'; }],
     [/^(Common|Uncommon|Rare|Epic|Ancient|Mythic):? (\d+%)$/, function (m, a, b) { return (RARITY[a] || a) + '：' + b; }],
     [/^\+(\d+) Gold \+ (\d+) Arcane Shards$/, function (m, a, b) { return '+' + a + ' 金币 + ' + b + ' 奥术碎片'; }],
-    [/^VIP \+ BP$/, function () { return 'VIP 与战令'; }]
+    [/^VIP \+ BP$/, function () { return 'VIP 与战令'; }],
+    // 凛冬围攻 · 投石车结算（运行时由 JS 拼出的文本；含 canvas 浮动标签）
+    [/^(?:📈\s*)?OVERSHOT\s*!$/, function (m) { return (/📈/.test(m) ? '📈 ' : '') + '太远了！'; }],
+    [/^(?:📉\s*)?TOO SHORT\s*!$/, function (m) { return (/📉/.test(m) ? '📉 ' : '') + '太近了！'; }],
+    [/^(❄\uFE0F?\s*)?HIT\s*!\s*\+(\d+)$/, function (m, pre, a) { return (pre && pre.trim() ? pre.trim() + ' ' : '') + '命中！+' + a; }],
+    [/^(🎯\s*)?BULLSEYE\s*!\s*\+(\d+)$/, function (m, pre, a) { return (pre && pre.trim() ? pre.trim() + ' ' : '🎯 ') + '正中靶心！+' + a; }],
+    [/^\+(\d+) Gold$/, function (m, a) { return '+' + a + ' 金币'; }],
+    [/^\+(\d+) (?:Arcane )?Shards$/, function (m, a) { return '+' + a + ' 奥术碎片'; }],
+    [/^\+(\d+) Gems$/, function (m, a) { return '+' + a + ' 血钻'; }],
+    [/^(🔥\s*)?Combo x(\d+)\s*!$/, function (m, pre, a) { return (pre && pre.trim() ? pre.trim() + ' ' : '🔥 ') + '连击 x' + a + '！'; }],
+    [/^Last shot: (\d+(?:\.\d+)?)% \(short\)$/, function (m, a) { return '上一投：' + a + '%（偏近）'; }],
+    [/^Last shot: (\d+(?:\.\d+)?)% \(overshot\)$/, function (m, a) { return '上一投：' + a + '%（过远）'; }],
+    [/^Last shot: (\d+(?:\.\d+)?)%$/, function (m, a) { return '上一投：' + a + '%'; }],
+    [/^Previous shot: (\d+(?:\.\d+)?)%$/, function (m, a) { return '上一投：' + a + '%'; }]
   ];
 
   // 复合分隔符：整段翻译失败时按分隔符切分
@@ -690,12 +703,35 @@
     else if (k === 'r') { e.preventDefault(); scanAll(); }
   }, true);
 
+  // ---------- Canvas 文本覆盖 ----------
+  // 少数场景（如凛冬围攻投石车的浮动结算文字）由 canvas fillText 直接绘制，DOM 里没有文本节点；
+  // 这里只替换绘制入参的文字，不改任何游戏逻辑。切回英文时原样透传。
+  function patchCanvasText() {
+    try {
+      var Ctx = PAGE.CanvasRenderingContext2D;
+      if (!Ctx || Ctx.prototype.__vzhCanvasText) return;
+      Ctx.prototype.__vzhCanvasText = true;
+      ['fillText', 'strokeText'].forEach(function (fn) {
+        var orig = Ctx.prototype[fn];
+        if (typeof orig !== 'function') return;
+        Ctx.prototype[fn] = function (text, x, y, mw) {
+          if (LANG === 'zh' && typeof text === 'string' && hasLatin(text)) {
+            try { text = tr(text); } catch (e) {}
+          }
+          return mw === undefined ? orig.call(this, text, x, y) : orig.call(this, text, x, y, mw);
+        };
+      });
+    } catch (e) {}
+  }
+
   // ---------- 启动 ----------
   function boot() {
+    patchCanvasText();
     if (LANG === 'zh') scanAll();
     attach();
     updateMenu();
   }
+  patchCanvasText();
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', boot, { once: true });
     // DOM 早期就附着 observer，避免首屏闪英文

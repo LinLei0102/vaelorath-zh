@@ -33,6 +33,13 @@ const cases = [
   ['· Jackpot', ['大奖']],
   ['VIP + BP', ['VIP 与战令']],
   ['+200 Gold + 10 Arcane Shards', ['+200 金币', '10 奥术碎片']],
+  // 凛冬围攻 · 投石车结算（运行时拼接 + canvas 浮动标签）
+  ['❄️ HIT! +400 · +147 Gold · +2 Gems · 🔥 Combo x3!', ['命中！+400', '+147 金币', '+2 血钻', '连击 x3']],
+  ['📈 OVERSHOT! · 🔥 Combo x2!', ['太远了', '连击 x2']],
+  ['🎯 BULLSEYE! +900', ['正中靶心', '+900']],
+  ['OVERSHOT!', ['太远了']],
+  ['Last shot: 89.4% (overshot)', ['上一投', '89.4%', '过远']],
+  ['Last shot: 12% (short)', ['上一投', '12%', '偏近']],
 ];
 
 const metaDesc = 'Play Vaelorath free in your browser — instant guest play. Breed War Beasts with genetics & mutations, conquer dungeons, slay World Dragons & fight PvP.';
@@ -46,6 +53,16 @@ await page.setContent(`<!doctype html><html><head><meta charset="utf-8">
 <meta property="og:title" content="Vaelorath Dark Fantasy Browser RPG">
 <title>Vaelorath — Dark Fantasy Browser RPG &amp; War Beast Breeding</title></head>
 <body><div id="root"></div></body></html>`);
+
+// 在引擎加载前给 fillText 装探针：引擎会包装它，探针收到的是引擎翻译后的入参
+await page.evaluate(() => {
+  window.__canvasCalls = [];
+  const orig = CanvasRenderingContext2D.prototype.fillText;
+  CanvasRenderingContext2D.prototype.fillText = function (t, ...rest) {
+    window.__canvasCalls.push(t);
+    return orig.call(this, t, ...rest);
+  };
+});
 
 await page.addScriptTag({ content: 'window.GM_registerMenuCommand=function(){};window.GM_unregisterMenuCommand=function(){};window.GM_getValue=function(k,d){return d};window.GM_setValue=function(){};\n' + script });
 
@@ -92,6 +109,23 @@ console.log('cases', cases.length, 'fail', fail);
 res.frag.forEach((t, i) => console.log('frag' + i, JSON.stringify(t).slice(0, 110)));
 console.log('meta description:', JSON.stringify(res.metaDesc).slice(0, 90));
 console.log('og:title:', JSON.stringify(res.ogTitle));
+
+// canvas fillText 覆盖：中文绘制译文、切英文后原样透传
+const canvasOut = await page.evaluate(() => {
+  const c = document.createElement('canvas'); c.width = 200; c.height = 40; document.body.appendChild(c);
+  const ctx = c.getContext('2d');
+  ctx.fillText('❄️ HIT! +400 · +147 Gold · +2 Gems · 🔥 Combo x3!', 10, 20);
+  ctx.fillText('📈 OVERSHOT!', 10, 30);
+  const zh = window.__canvasCalls.slice();
+  window.__vaelorathZH.setLang('en');
+  ctx.fillText('📈 OVERSHOT!', 10, 30);
+  const en = window.__canvasCalls.slice(-1);
+  window.__vaelorathZH.setLang('zh');
+  return { zh, en };
+});
+const canvasOk = canvasOut.zh[0].includes('命中！+400') && canvasOut.zh[0].includes('+147 金币') && canvasOut.zh[1] === '📈 太远了！' && canvasOut.en[0] === '📈 OVERSHOT!';
+if (!canvasOk) fail++;
+console.log('canvas fillText:', JSON.stringify(canvasOut).slice(0, 180), canvasOk ? 'OK' : 'FAIL');
 console.log('title:', JSON.stringify(res.title));
 console.log('api:', JSON.stringify(res.api));
 

@@ -64,7 +64,7 @@ __vaelorathZH.setLang('zh')   // 切到中文
 ## 仓库结构
 
 ```text
-vaelorath-zh.user.js      成品单文件脚本（内联 3356 条词典 + 引擎）
+vaelorath-zh.user.js      成品单文件脚本（内联 3355 条词典 + 引擎）
 VERSION                   版本号（与 @version、引擎 VERSION 同步）
 glossary.md               唯一权威术语表
 TRANSLATION_RULES.md      翻译与校验规范
@@ -75,9 +75,9 @@ src/header.txt            油猴元数据模板
 src/engine.js             覆盖层引擎（精确词典 + 模板 + 规则 + 切分 + 菜单/快捷键）
 src/i18n_en.json          从 bundle wc={...} 抽出的 1830 条英文 i18n
 src/i18n_bg.json          对应的保加利亚语侧（键一致性校验用）
-dict/in/chunk_01..39.json 分片输入（约 3347 条候选串 + 来源 tag）
-dict/out/chunk_01..39.json 分片译文（{英文: 中文}）
-dict/zh.json              合并后的词典（3356 条）
+dict/in/chunk_01..40.json 分片输入（约 3364 条候选串 + 来源 tag）
+dict/out/chunk_01..40.json 分片译文（{英文: 中文}）
+dict/zh.json              合并后的词典（3355 条）
 tools/mirror.mjs          Playwright 抓入口页与响应
 tools/fetch_chunks.mjs    BFS 抓全量 chunk 与静态资源
 tools/extract_*.mjs/.py   i18n / 双语字段 / 三元 / 字面量 / 法律页 / SEO 页提取
