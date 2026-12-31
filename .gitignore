@@ -42,3 +42,11 @@ build/extract_debug/
 *.zip
 Thumbs.db
 .DS_Store
+
+# 临时诊断输出
+build/_probe.json
+build/sc_logs.html
+build/quick_*.mjs
+build/cands_view.txt
+build/missing_cands.txt
+build/missing_triaged.txt
