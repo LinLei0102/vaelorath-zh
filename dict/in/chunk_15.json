@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "My Beasts",
+   "tag": "i18n:stables.tab.mine"
+  },
+  {
+   "s": "Stables & Breeding Pits",
+   "tag": "i18n:stables.title"
+  },
+  {
+   "s": "Constitution",
+   "tag": "i18n:stat.constitution"
+  },
+  {
+   "s": "Dexterity",
+   "tag": "i18n:stat.dexterity"
+  },
+  {
+   "s": "Intelligence",
+   "tag": "i18n:stat.intelligence"
+  },
+  {
+   "s": "Luck",
+   "tag": "i18n:stat.luck"
+  },
+  {
+   "s": "Strength",
+   "tag": "i18n:stat.strength"
+  },
+  {
+   "s": "Max HP = Constitution × 25 × (1 + level × 0.1).",
+   "tag": "i18n:stat.tip.constitution"
+  },
+  {
+   "s": "Raises critical hit chance, evasion, and decides who strikes first.",
+   "tag": "i18n:stat.tip.dexterity"
+  },
+  {
+   "s": "At the start of each round, the fighter with higher Intelligence deals unblockable magic damage equal to the Intelligence difference (and vice versa). Also contributes to Hero Power.",
+   "tag": "i18n:stat.tip.intelligence"
+  },
+  {
+   "s": "Influences loot fortune and future rewards.",
+   "tag": "i18n:stat.tip.luck"
+  },
+  {
+   "s": "Primary stat for physical damage: min = Str×1.4, max = Str×2.2 (plus weapon).",
+   "tag": "i18n:stat.tip.strength"
+  },
+  {
+   "s": "Costs {n} Adventure Points",
+   "tag": "i18n:tavern.apCostTip"
+  },
+  {
+   "s": "AP",
+   "tag": "i18n:tavern.apShort"
+  },
+  {
+   "s": "Base time",
+   "tag": "i18n:tavern.baseTime"
+  },
+  {
+   "s": "Your hero is busy.",
+   "tag": "i18n:tavern.busy"
+  },
+  {
+   "s": "Fight!",
+   "tag": "i18n:tavern.claim"
+  },
+  {
+   "s": "Quest in progress",
+   "tag": "i18n:tavern.inProgress"
+  },
+  {
+   "s": "Long",
+   "tag": "i18n:tavern.long"
+  },
+  {
+   "s": "Medium",
+   "tag": "i18n:tavern.medium"
+  },
+  {
+   "s": "You need more Adventure Points for this quest. Refill 100 Adventure Points right now for 5 Blood Diamonds or visit the Treasury.",
+   "tag": "i18n:tavern.noApBody"
+  },
+  {
+   "s": "Out of Adventure Points",
+   "tag": "i18n:tavern.noApTitle"
+  },
+  {
+   "s": "Visit Gem Shop",
+   "tag": "i18n:tavern.openShop"
+  },
+  {
+   "s": "Ready for battle",
+   "tag": "i18n:tavern.ready"
+  },
+  {
+   "s": "Refill Energy",
+   "tag": "i18n:tavern.refillAp"
+  },
+  {
+   "s": "Refill 100 Adventure Points (5 Gems)",
+   "tag": "i18n:tavern.refillNow"
+  },
+  {
+   "s": "Short",
+   "tag": "i18n:tavern.short"
+  },
+  {
+   "s": "Skip Timer (1 Gem)",
+   "tag": "i18n:tavern.skip"
+  },
+  {
+   "s": "Begin",
+   "tag": "i18n:tavern.start"
+  },
+  {
+   "s": "Tavern — Quest Board",
+   "tag": "i18n:tavern.title"
+  },
+  {
+   "s": "With beast",
+   "tag": "i18n:tavern.yourTime"
+  },
+  {
+   "s": "Ancient",
+   "tag": "i18n:tier.ancient"
+  },
+  {
+   "s": "Common",
+   "tag": "i18n:tier.common"
+  },
+  {
+   "s": "Epic",
+   "tag": "i18n:tier.epic"
+  },
+  {
+   "s": "Mythic",
+   "tag": "i18n:tier.legendary"
+  },
+  {
+   "s": "Rare",
+   "tag": "i18n:tier.rare"
+  },
+  {
+   "s": "Uncommon",
+   "tag": "i18n:tier.uncommon"
+  },
+  {
+   "s": "Balance",
+   "tag": "i18n:topup.balance"
+  },
+  {
+   "s": "Best Start",
+   "tag": "i18n:topup.bestStart"
+  },
+  {
+   "s": "Popular",
+   "tag": "i18n:topup.popular"
+  },
+  {
+   "s": "You need {n} more",
+   "tag": "i18n:topup.shortfall"
+  },
+  {
+   "s": "More Diamonds Needed",
+   "tag": "i18n:topup.title"
+  },
+  {
+   "s": "View all packs in Treasury",
+   "tag": "i18n:topup.viewAll"
+  },
+  {
+   "s": "Aegis Hide",
+   "tag": "i18n:trait.aegis_hide"
+  },
+  {
+   "s": "Blood Frenzy",
+   "tag": "i18n:trait.blood_frenzy"
+  },
+  {
+   "s": "Mythic: +12% armor & +8% HP",
+   "tag": "i18n:trait.desc.aegis_hide"
+  },
+  {
+   "s": "Mythic: +10% damage & +6% crit",
+   "tag": "i18n:trait.desc.blood_frenzy"
+  },
+  {
+   "s": "+10% damage",
+   "tag": "i18n:trait.desc.flame_blood"
+  },
+  {
+   "s": "+10% armor",
+   "tag": "i18n:trait.desc.iron_hide"
+  },
+  {
+   "s": "Mythic: +15% all stats & +10% gold",
+   "tag": "i18n:trait.desc.magma_mutation"
+  },
+  {
+   "s": "-10% quest time",
+   "tag": "i18n:trait.desc.nightstalker"
+  },
+  {
+   "s": "+15% gold",
+   "tag": "i18n:trait.desc.scavenger"
+  },
+  {
+   "s": "+10% HP",
+   "tag": "i18n:trait.desc.stone_heart"
+  },
+  {
+   "s": "Mythic: -8% extra quest time & +10% crit",
+   "tag": "i18n:trait.desc.void_runner"
+  },
+  {
+   "s": "Flame Blood",
+   "tag": "i18n:trait.flame_blood"
+  },
+  {
+   "s": "Iron Hide",
+   "tag": "i18n:trait.iron_hide"
+  },
+  {
+   "s": "Magma Mutation",
+   "tag": "i18n:trait.magma_mutation"
+  },
+  {
+   "s": "Nightstalker",
+   "tag": "i18n:trait.nightstalker"
+  },
+  {
+   "s": "Scavenger",
+   "tag": "i18n:trait.scavenger"
+  },
+  {
+   "s": "Stone Heart",
+   "tag": "i18n:trait.stone_heart"
+  },
+  {
+   "s": "Void Runner",
+   "tag": "i18n:trait.void_runner"
+  },
+  {
+   "s": "← Back / Close",
+   "tag": "i18n:ui.backClose"
+  },
+  {
+   "s": "VIP Blood Pact activated for 14 days!",
+   "tag": "i18n:vip.activated"
+  },
+  {
+   "s": "Active ({days}d left)",
+   "tag": "i18n:vip.activeDays"
+  },
+  {
+   "s": "Activate VIP (14d)",
+   "tag": "i18n:vip.buyBtn"
+  },
+  {
+   "s": "Extend VIP (+14d)",
+   "tag": "i18n:vip.extendBtn"
+  },
+  {
+   "s": "200 Max Adventure Points (2x) · +1 Adventure Point every 10m (instead of 15m) · -20% Quest Time · +25% Quest Experience & Gold · 2x faster beast tempering · 1 Free Instant Birth per day",
+   "tag": "i18n:vip.perks"
+  },
+  {
+   "s": "VIP Blood Pact (14 Days)",
+   "tag": "i18n:vip.title"
+  },
+  {
+   "s": "Cancel Shift (Forfeit Gold)",
+   "tag": "i18n:work.cancelBtn"
+  },
+  {
+   "s": "Are you sure? Cancelling forfeits all gold earned in this shift!",
+   "tag": "i18n:work.cancelConfirm"
+  },
+  {
+   "s": "Collect wages",
+   "tag": "i18n:work.claim"
+  },
+  {
+   "s": "Working in the mines grants +{pct}% chance per hour for a Blood Diamond.",
+   "tag": "i18n:work.gemChanceHint"
+  },
+  {
+   "s": "Blood Diamond chance",
+   "tag": "i18n:work.gemChanceLabel"
+  },
+  {
+   "s": "You unearthed a Blood Diamond in the mines!",
+   "tag": "i18n:work.gemFound"
+  },
+  {
+   "s": "Hours of work",
+   "tag": "i18n:work.hours"
+  },
+  {
+   "s": "Working in the mines",
+   "tag": "i18n:work.inProgress"
+  },
+  {
+   "s": "Expected reward",
+   "tag": "i18n:work.preview"
+  },
+  {
+   "s": "Work complete!",
+   "tag": "i18n:work.ready"
+  },
+  {
+   "s": "Start working",
+   "tag": "i18n:work.start"
+  },
+  {
+   "s": "Gold Mines",
+   "tag": "i18n:work.title"
+  },
+  {
+   "s": "VIP: up to {hours}h shifts",
+   "tag": "i18n:work.vipHint"
+  },
+  {
+   "s": "Add reaction",
+   "tag": "i18n:worldFeed.addReaction"
+  },
+  {
+   "s": "Close World Log",
+   "tag": "i18n:worldFeed.closeLabel"
+  },
+  {
+   "s": "{n}d ago",
+   "tag": "i18n:worldFeed.daysAgo"
+  },
+  {
+   "s": "Delete message",
+   "tag": "i18n:worldFeed.deleteMessage"
+  },
+  {
+   "s": "[DEV]",
+   "tag": "i18n:worldFeed.devBadge"
+  },
+  {
+   "s": "No entries in the World Log yet. Be the first to greet the realm!",
+   "tag": "i18n:worldFeed.empty"
+  },
+  {
+   "s": "Your account is restricted from posting in global chat.",
+   "tag": "i18n:worldFeed.errBanned"
+  },
+  {
+   "s": "You just sent that same message.",
+   "tag": "i18n:worldFeed.errDuplicate"
+  },
+  {
+   "s": "Enter a message before sending.",
+   "tag": "i18n:worldFeed.errEmpty"
+  },
+  {
+   "s": "Too many rapid messages in a row. You can chat again in {seconds}s.",
+   "tag": "i18n:worldFeed.errFloodCooldown"
+  },
+  {
+   "s": "Could not send message. Please try again.",
+   "tag": "i18n:worldFeed.errGeneric"
+  },
+  {
+   "s": "Links, domains, contact info, and promotional lures are not allowed in global chat.",
+   "tag": "i18n:worldFeed.errLinkOrScam"
+  },
+  {
+   "s": "Message is too long.",
+   "tag": "i18n:worldFeed.errTooLong"
+  },
+  {
+   "s": "{name} defeated Arena #{rank} — {defender}!",
+   "tag": "i18n:worldFeed.ev.arenaTop"
+  },
+  {
+   "s": "{name} (Lv.{attackerLv}) upset {defender} (Lv.{defenderLv}) in the Arena!",
+   "tag": "i18n:worldFeed.ev.arenaUnderdog"
+  },
+  {
+   "s": "{name} bred a mighty War Beast {beast} with {gp} GP (Gen {gen})!",
+   "tag": "i18n:worldFeed.ev.beastGp"
+  },
+  {
+   "s": "{name} bred a rare mutation ({mutation}) — {beast} ({gp} GP)!",
+   "tag": "i18n:worldFeed.ev.beastMutation"
+  },
+  {
+   "s": "{name} welcomed twin War Beasts — {beast} ({gp} GP)!",
+   "tag": "i18n:worldFeed.ev.beastTwins"
+  },
+  {
+   "s": "{name} looted a {tier} item — {item} from the Treasury!",
+   "tag": "i18n:worldFeed.ev.chestDrop"
+  },
+  {
+   "s": "{name} was first to find 9 Christmas gifts and unlocked the Server-Wide Grand Gift for everyone!",
+   "tag": "i18n:worldFeed.ev.christmasGiftPioneer"
+  },
+  {
+   "s": "{name} founded a new clan — {clan} [{tag}]!",
+   "tag": "i18n:worldFeed.ev.clanFounded"
+  },
+  {
+   "s": "⚔️ Clan [{attackerTag}] {attackerClan} declared war on [{defenderTag}] {defenderClan}!",
+   "tag": "i18n:worldFeed.ev.clanWarDeclared"
+  },
+  {
+   "s": "{name} conquered Mythic Floor {floor} ({boss})!",
+   "tag": "i18n:worldFeed.ev.dungeonMythic"
+  },
+  {
+   "s": "{name} slew the Floor {floor} boss — {boss}!",
+   "tag": "i18n:worldFeed.ev.dungeonNormal"
+  },
+  {
+   "s": "{name} forged {item} to +{level} at the Forge!",
+   "tag": "i18n:worldFeed.ev.forge"
+  },
+  {
+   "s": "{name} survived to Endless Wave {waves} in Mutant Gnomes ({score} pts)!",
+   "tag": "i18n:worldFeed.ev.gnomeEndless"
+  },
+  {
+   "s": "{name} slew the Krampus-Gnome Overlord in Mutant Gnomes ({score} pts)!",
+   "tag": "i18n:worldFeed.ev.gnomeKrampus"
+  },
+  {
+   "s": "{name} reached Level {level}!",
+   "tag": "i18n:worldFeed.ev.levelMilestone"
+  },
+  {
+   "s": "{name} landed the killing blow on the World Dragon (Stage {stage}: {dragon})!",
+   "tag": "i18n:worldFeed.ev.worldDragon"
+  }
+ ]
+}

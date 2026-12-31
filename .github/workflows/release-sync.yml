@@ -1,0 +1,38 @@
+name: Validate userscript and sync ScriptCat
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'vaelorath-zh.user.js'
+      - 'tools/scriptcat-sync.mjs'
+      - 'build/scriptcat_content.md'
+      - '.github/workflows/release-sync.yml'
+
+concurrency:
+  group: scriptcat-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Syntax check
+        run: |
+          node --check vaelorath-zh.user.js
+          node --check tools/scriptcat-sync.mjs
+      - name: Check version consistency
+        run: |
+          V=$(tr -d '\r\n' < VERSION)
+          G=$(grep -m1 '^// @version' vaelorath-zh.user.js | awk '{print $3}')
+          echo "VERSION=$V @version=$G"
+          test "$V" = "$G"
+      - name: Sync to ScriptCat
+        env:
+          SCRIPT_CAT_KEY: ${{ secrets.SCRIPT_CAT_KEY }}
+          SCRIPT_CAT_CHANGELOG: ${{ github.event.head_commit.message }}
+        run: node tools/scriptcat-sync.mjs

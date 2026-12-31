@@ -1,0 +1,256 @@
+{
+ "items": [
+  {
+   "s": "Everything about the 14-day VIP status, installing Vaelorath as a PWA for 24/7 background alerts, and top bar shortcuts.",
+   "tag": "pair:HelpPage:summary"
+  },
+  {
+   "s": "VIP Blood Pact (14 Days for 50 [GEM] + 7-Day Free Starter Gift): Grants 200 Max Adventure Points (2x), faster regen (+1 Adventure Point every 10m instead of 15m), -20% quest time, +25% quest Experience & Gold, up to 16h Gold Mine shifts, 2x faster beast tempering, and 1 free instant birth per day!",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Royal Battle Pass (20 Tiers / Monthly UTC Season): Earn ⭐ Pass Experience from Daily Bounties, Quests, Arena, and Dungeons (up to 700/day). Unlock the Premium track for 100 [GEM] (includes 25 [GEM] cashback + Epic Chest, 2× Blood of Ancients, mutagens & 👑 Royal Frame) or skip a tier for 10 [GEM]! Claim rewards before 00:00 UTC on the 1st of each month.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "One-Time Starter Pack, Forge Luck Rune & Inventory Expansion: Claim the 1× Starter Blood Pack in the Treasury (80 [GEM] + 7d VIP + 10 ⏳ + 40 [SHARD]). At the Blacksmith (+5 and above), toggle the Arcane Luck Rune (12 [GEM], +20% success chance up to 95%), and permanently expand your Hero Backpack from 12 up to 24 slots (15/25/35 [GEM] for +4 slots each).",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "🤝 Referral Program (Invite Friends): Tap the blinking \"Invite Friend\" button in the top bar to copy your unique link. When a referred friend reaches Level 8 (with verified email), you earn 350 × your level in Gold (1,500–25,000 Gold, up to 15 gold rewards) and they receive +1,500 Gold, +10 [SHARD], and +3 ⏳! Plus, you automatically earn +5% Blood Diamonds on each friend’s first 3 real purchases (unlimited referrals!) and bonus Chest milestones at 3 and 10 Level 8 recruits.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Closed-Browser Push Notifications (Background Web Push): Tap the Bell icon 🔔 in the top bar and enable notifications. When showing \"🟢 Background\", Vaelorath’s server dispatches push alerts for finished quests, mines, dungeon cooldowns, beast births, and Arena attacks even when the browser is closed!",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Install as App (PWA) & Mobile Navigation: Open the Bell icon 🔔 menu and tap \"📲 Install App (PWA)\" on Android/Desktop (or Share → Add to Home Screen on iOS). On phones, use the fixed bottom bar and the \"☰ Menu\" button to reach World Map, Dungeon, Merchant, Mines, Stables, Clans, Logs, and Treasury.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Compact Top Bar Controls: Hover/tap the Level ring for exact Experience; tap the footsteps ring for exact Adventure Points, next-point timer, and time remaining until 100% full; on mobile, the ⚙ Quick Settings button gathers Sound, Push/PWA, Language, Tour, and Bug Report cleanly in one popover.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "${$y[u]} ${Cc[o]}",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "${c.en} ${Cc[u]}",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "Dragon Ring",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "A blazing ring cast from the blood and gold of Mount Ildorn—an ancient draconic talisman worn only by conquerors of the Dragon Storm.",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "Dragon Fang Amulet",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "A severed obsidian fang of an elder wyrm bound in arcane runes that siphon vitality from every foe.",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "Arcane Dragon Shield",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "A legendary bulwark of tempered volcanic steel and arcane seals capable of deflecting ancient dragonfire.",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "Arcane Dragon Armor",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "The supreme relic of Eliodracor—impenetrable dragonscale plate pulsing with molten magma and pure arcane fury.",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "near Ravenwood",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "in the Whispering Woods",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "near Redfang Cavern",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "in Mistvale Thicket",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "in the Whispering Bog",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "around Thornkeep Granary",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "beneath Iron Crypt",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "in Wraithmoor Woods",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "in Sunken Fen",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "deep in Elderwood",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "at Gallow’s Ridge",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "across Mire of Sighs",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "at Duskwater Mill",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "inside Bone Hollow",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "beneath Dread Vault",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "at Ashfall Crag",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "along Blackspire Coast",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "at Deadman’s Cavern",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "above Blood Road Village",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "in the Cursed Marshes",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "in Redfang Tunnels",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "in Darkwood Briars",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "in Pale Wastes Mire",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "inside Webbed Hollow",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "along the Blood Road",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "at the Locked Springs",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Unseal the Waters from the Three-Headed Lamya",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "above the Ruined Harvest",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Dispel the Hailstorm Hala over the Fields",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "on the Dirty Days Ridge",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Survive the Dirty Days: Ambush of the Karakondzhul",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "in the Walled-In Ruins",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Banish the Walled-In Shadow of the Talasam",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "at the Unhallowed Graveyard",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Destroy the Blood-Swollen Upir Before Day 40",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "under the Devoured Moon",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Hunt the Varkolak Beneath the Lunar Eclipse",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "outside the Birth Chamber",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Drive the Shrieking Navi from the Cradle",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "in the Sleepless Cottage",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Break the Suffocating Grip of the Mora",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "over the Withered Pastures",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Shatter the Harvest Curse of the Brodnitsa",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "deep in the Iron-Toothed Woods",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Escape the Chicken-Legged Hut of Baba Yaga",
+   "tag": "pair:index:questTitle"
+  }
+ ]
+}

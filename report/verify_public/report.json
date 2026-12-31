@@ -1,0 +1,155 @@
+[
+ {
+  "route": "/",
+  "zhChars": 255,
+  "lang": "zh",
+  "version": "1.0.0",
+  "dict": 3338,
+  "menu": [
+   "语言：中文（点击切换到 English）",
+   "重新翻译当前界面 (Alt+R)",
+   "查看汉化状态"
+  ],
+  "residual": [],
+  "enRestoredMatchesBaseline": false,
+  "enTitle": "Vaelorath — Dark Fantasy Browser RPG & War Beast Breeding",
+  "zhRoundtrip": true,
+  "errors": []
+ },
+ {
+  "route": "/login",
+  "zhChars": 255,
+  "lang": "zh",
+  "version": "1.0.0",
+  "dict": 3338,
+  "menu": [
+   "语言：中文（点击切换到 English）",
+   "重新翻译当前界面 (Alt+R)",
+   "查看汉化状态"
+  ],
+  "residual": [],
+  "enRestoredMatchesBaseline": false,
+  "enTitle": "Vaelorath — Dark Fantasy Browser RPG & War Beast Breeding",
+  "zhRoundtrip": true,
+  "errors": []
+ },
+ {
+  "route": "/privacy",
+  "zhChars": 941,
+  "lang": "zh",
+  "version": "1.0.0",
+  "dict": 3338,
+  "menu": [
+   "语言：中文（点击切换到 English）",
+   "重新翻译当前界面 (Alt+R)",
+   "查看汉化状态"
+  ],
+  "residual": [],
+  "enRestoredMatchesBaseline": false,
+  "enTitle": "Vaelorath — Dark Fantasy Browser RPG & War Beast Breeding",
+  "zhRoundtrip": true,
+  "errors": []
+ },
+ {
+  "route": "/terms",
+  "zhChars": 1295,
+  "lang": "zh",
+  "version": "1.0.0",
+  "dict": 3338,
+  "menu": [
+   "语言：中文（点击切换到 English）",
+   "重新翻译当前界面 (Alt+R)",
+   "查看汉化状态"
+  ],
+  "residual": [],
+  "enRestoredMatchesBaseline": false,
+  "enTitle": "Vaelorath — Dark Fantasy Browser RPG & War Beast Breeding",
+  "zhRoundtrip": true,
+  "errors": []
+ },
+ {
+  "route": "/refund-policy",
+  "zhChars": 1080,
+  "lang": "zh",
+  "version": "1.0.0",
+  "dict": 3338,
+  "menu": [
+   "语言：中文（点击切换到 English）",
+   "重新翻译当前界面 (Alt+R)",
+   "查看汉化状态"
+  ],
+  "residual": [],
+  "enRestoredMatchesBaseline": false,
+  "enTitle": "Vaelorath — Dark Fantasy Browser RPG & War Beast Breeding",
+  "zhRoundtrip": true,
+  "errors": []
+ },
+ {
+  "route": "/data-deletion",
+  "zhChars": 452,
+  "lang": "zh",
+  "version": "1.0.0",
+  "dict": 3338,
+  "menu": [
+   "语言：中文（点击切换到 English）",
+   "重新翻译当前界面 (Alt+R)",
+   "查看汉化状态"
+  ],
+  "residual": [],
+  "enRestoredMatchesBaseline": false,
+  "enTitle": "Vaelorath — Dark Fantasy Browser RPG & War Beast Breeding",
+  "zhRoundtrip": true,
+  "errors": []
+ },
+ {
+  "route": "/alternatives/",
+  "zhChars": 1384,
+  "lang": "zh",
+  "version": "1.0.0",
+  "dict": 3338,
+  "menu": [
+   "语言：中文（点击切换到 English）",
+   "重新翻译当前界面 (Alt+R)",
+   "查看汉化状态"
+  ],
+  "residual": [],
+  "enRestoredMatchesBaseline": true,
+  "enTitle": "Classic Browser RPG Alternatives (2026 / 2027) — Vaelorath",
+  "zhRoundtrip": true,
+  "errors": []
+ },
+ {
+  "route": "/best-medieval-browser-rpgs/",
+  "zhChars": 2247,
+  "lang": "zh",
+  "version": "1.0.0",
+  "dict": 3338,
+  "menu": [
+   "语言：中文（点击切换到 English）",
+   "重新翻译当前界面 (Alt+R)",
+   "查看汉化状态"
+  ],
+  "residual": [],
+  "enRestoredMatchesBaseline": true,
+  "enTitle": "Best Medieval Browser RPGs (2026 / 2027) — Free PBBGs",
+  "zhRoundtrip": true,
+  "errors": []
+ },
+ {
+  "route": "/alternatives/tanoth/",
+  "zhChars": 2789,
+  "lang": "zh",
+  "version": "1.0.0",
+  "dict": 3338,
+  "menu": [
+   "语言：中文（点击切换到 English）",
+   "重新翻译当前界面 (Alt+R)",
+   "查看汉化状态"
+  ],
+  "residual": [],
+  "enRestoredMatchesBaseline": true,
+  "enTitle": "Best Games Like Tanoth (2026 / 2027) — Browser RPGs",
+  "zhRoundtrip": true,
+  "errors": []
+ }
+]

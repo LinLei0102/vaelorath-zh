@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "Infernal Core Signet",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Infernal Heart Pendant",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Glacial Frostborn",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Glacial Frostbrand",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Glacial Icewall Shield",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Glacial Crown of Winter",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Glacial Permafrost Plate",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Glacial Rime Gauntlets",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Glacial Frosttreads",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Glacial Glacier Ring",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Glacial Shard Amulet",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Verdant Briar",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Verdant Worldroot Staff",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Verdant Bramble Ward",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Verdant Antler Crown",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Verdant Living Barkplate",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Verdant Vine Grips",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Verdant Rootstriders",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Verdant Emerald Coil",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Verdant Grove Heart",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Stormcaller Tempest",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Stormcaller Mjolnir",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Stormcaller Aegis of Sky",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Stormcaller Winged Helm",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Stormcaller Tempest Plate",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Stormcaller Bolt Gauntlets",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Stormcaller Gale Greaves",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Stormcaller Thunder Band",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Stormcaller Sky Emblem",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Crimson Bloodlord",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Bloodlord Sanguine Axe",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Bloodlord Batwing Bulwark",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Bloodlord Crimson Helm",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Bloodlord Vampire Plate",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Bloodlord Clawed Grips",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Bloodlord Night Sabatons",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Bloodlord Ruby Signet",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Bloodlord Crimson Crest",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Necro Soulreaper",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Soulreaper Bone Scythe",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Soulreaper Ossuary Ward",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Soulreaper Lich Skull",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Soulreaper Ribcage Plate",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Soulreaper Skeletal Claws",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Soulreaper Crypt Greaves",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Soulreaper Spectral Band",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Soulreaper Soul Phylactery",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Radiant Seraph",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Radiant Sunblade",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Radiant Seraph Aegis",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Radiant Dawn Greathelm",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Radiant Solar Cuirass",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Radiant Golden Gauntlets",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Radiant Winged Sabatons",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Radiant Sunburst Ring",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Radiant Solar Medallion",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Venom Serpent",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Venom Viperfang Dagger",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Venom Coiled Buckler",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Venom Hydra Visor",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Venom Scale Hauberk",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Venom Fang Gauntlets",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Venom Serpent Greaves",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Venom Jade Ouroboros",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Venom Viper Medallion",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Abyssal Tide",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Abyssal Tide Trident",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Abyssal Coral Bulwark",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Abyssal Deep-Sea Helm",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Abyssal Leviathan Plate",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Abyssal Tidal Gauntlets",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Abyssal Ocean Greaves",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Abyssal Whirlpool Band",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Abyssal Pearl Talisman",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Void Chaos",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Void Chaos Warstaff",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Void Horned Bastion",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Void Demonhorn Helm",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Void Runic Dreadplate",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Void Chaos Claws",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Void Rift Sabatons",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Void Amethyst Ring",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Void Abyssal Seal",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Defend against",
+   "tag": "extra:index"
+  },
+  {
+   "s": "+0 GP (Clan Affix only · Upgrade Lv 1 for +1 GP)",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Failed to load skins.",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Failed to apply skin.",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Submission failed.",
+   "tag": "extra:index"
+  },
+  {
+   "s": " · +5% stats · +2% gold · Adult beasts only (1y 6m+) · No inheritance · +1 ",
+   "tag": "extra:index"
+  },
+  {
+   "s": " creator royalty",
+   "tag": "extra:index"
+  },
+  {
+   "s": "No custom skins yet for ",
+   "tag": "extra:index"
+  },
+  {
+   "s": ". Be the first — upload a JPG/PNG and earn +1 ",
+   "tag": "extra:index"
+  },
+  {
+   "s": " royalty on every sale!",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Moon Guardian",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Once approved, earn +1 ",
+   "tag": "extra:index"
+  },
+  {
+   "s": " royalty every time another player buys it!",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Super Admin",
+   "tag": "extra:index"
+  },
+  {
+   "s": "1× Iron Chest",
+   "tag": "extra:index"
+  },
+  {
+   "s": "🌟 Yule Starlight",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Background Web Push is active — you will receive alerts even when the browser is closed.",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Local notifications are active on this device.",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Mobile Navigation",
+   "tag": "extra:index"
+  },
+  {
+   "s": "I confirm I am ",
+   "tag": "extra:index"
+  },
+  {
+   "s": "16+ years old",
+   "tag": "extra:index"
+  },
+  {
+   "s": " and accept the",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Final Payments Policy",
+   "tag": "extra:index"
+  },
+  {
+   "s": ", including that all payments are final and the operator may rebalance, reset, ban, or delete accounts at its sole discretion.",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Apex Shadow",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Shadow Tester Console",
+   "tag": "extra:index"
+  },
+  {
+   "s": " Blood Diamonds (Free)",
+   "tag": "extra:index"
+  }
+ ]
+}

@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "Woven Leather Brigandine",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Cross-Strap Vest",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Scout Leather Harness",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Ranger Coat",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Heavy Knight Cuirass",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Full Plate Breastplate",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Scale Lamellar Hauberk",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Plated Scale Armor",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Reinforced Battle Jerkin",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Hardened Leather Hauberk",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Strapped Brigandine",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Iron-Strapped Vest",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Cloth Handwraps",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Brawler Bandages",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Stitched Leather Gloves",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Hide Gloves",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Fingerless Grips",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Scout Handguards",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Studded Leather Bracers",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Riveted Vambraces",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Chainmail Mitts",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Ringmail Grips",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Riveted Iron Gauntlets",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Heavy Iron Handguards",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Spiked Cestus",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Barbed Brawler Grips",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Steel Plate Gauntlets",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Knight Gauntlets",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Runic Silk Gloves",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Arcane Weaver Grips",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Shadow Talons",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Obsidian Claws",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Gilded Plate Gauntlets",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Royal Handguards",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Dragonscale Vambraces",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Crimson Scale Bracers",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Leather Boots",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Traveler Treads",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Cuffed Riding Boots",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Ranger Striders",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Fur-Lined Boots",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Frost Treads",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Buckled Warboots",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Studded Marchers",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Splint Greaves",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Plated Leather Boots",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Heavy Iron Greaves",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Riveted Stompers",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Nightstalker Boots",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Shadow Striders",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Steel Sabatons",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Knight Plate Greaves",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Mystic Runed Boots",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Arcane Striders",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Spiked Dread Sabatons",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Barbed War Stompers",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Gilded Sabatons",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Radiant Plate Greaves",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Obsidian Shard Sabatons",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Abyssal Greaves",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Hammered Iron Band",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Copper Band",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Sapphire Silver Ring",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Twisted Bronze Coil",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Rough Pewter Band",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Steel Signet Ring",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Engraved Brass Band",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Knotted Silver Loop",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Emerald Gold Ring",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Golden Band",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Open Iron Coil",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Carved Bone Ring",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Demon-Eye Ring",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Moonstone Silver Ring",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Skull Ruby Signet",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Briar Vine Emerald Ring",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Batwing Onyx Ring",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Shield Crest Signet",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Dragon-Claw Ember Ring",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Runed Amber Band",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Soul-Visage Emerald Ring",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Darksteel Garnet Band",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Hellfire Opal Signet",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Amethyst Braided Ring",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Rune Stone Pendant",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Bound Wood Totem",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Forged Ring Talisman",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Beast Fang Pendant",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Bronze Disc Medallion",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Thorn-Nest Talisman",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Crypt Key Pendant",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Carved Clay Tablet",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Bone Fetish Necklace",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Relic Mojo Pouch",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Lucky Horseshoe Charm",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Pierced Hag-Stone Amulet",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Relic",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "✅ Promo code created!",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "✅ Code ${o} activated for ${ne.targetUsername??k} and in-game mail sent!",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Delete promo code ${o}?",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Promo / Creator Codes (Growth & Campaigns)",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Create codes for Reddit, itch.io, Discord, or streamers (e.g. PBBG2026, BGFANS). Each account can redeem a code once.",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Code (3–24 chars)",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Campaign / Label",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "r/PBBG launch",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Aging Pts",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "VIP Days",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Max Uses (0=∞)",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Expires (days, 0=∞)",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Create Promo Code",
+   "tag": "tern:AdminDashboard"
+  }
+ ]
+}

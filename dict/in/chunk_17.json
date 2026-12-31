@@ -1,0 +1,292 @@
+{
+ "items": [
+  {
+   "s": "11 Complete 8-Piece Mythic Sets: Grant escalating bonuses at 2, 4, 6, and 8 equipped pieces (+15% to +18% All Stats at 8/8!).",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Arcane Forge (+1 to +10): Upgrade any item up to +10 using Gold and Arcane Shards. Failed upgrades never destroy your item! Use 1-Click Auto-Salvage in Inventory to melt Common/Uncommon gear into shards.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Alchemist: Brews 24-hour combat elixirs (+10% stat for Gold or +20% All Stats) and breeding mutagens.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Rarity Tier",
+   "tag": "pair:HelpPage:headers"
+  },
+  {
+   "s": "Min Level",
+   "tag": "pair:HelpPage:headers"
+  },
+  {
+   "s": "Stat Multiplier",
+   "tag": "pair:HelpPage:headers"
+  },
+  {
+   "s": "Drop Sources",
+   "tag": "pair:HelpPage:headers"
+  },
+  {
+   "s": "⚪ Common",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Level 1",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Tavern, Merchant, Dungeons",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "🟢 Uncommon",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Level 4",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "🔵 Rare",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Level 10",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Tavern (Lv 10+), Merchant, Dungeons (guaranteed Floor 5, 10)",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "🟣 Epic",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Level 20",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Tavern (Lv 20+), Merchant, Dungeons Floor 15+ & World Dragon V",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "🟠 Legendary",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Level 35",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Tavern (~1% Lv 35+), Merchant, Dungeons Floor 36+ & Dragons VIII/XII",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "🔴 Ancient",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Level 50",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Merchant (rare Lv 50+), Dungeons Floor 65+",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "🌟 Mythic Set",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Level 70",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Dungeon Floor 85+ (100% guaranteed on Floor 100!), Mythic Dungeon & Dragon XV",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Daily Progression",
+   "tag": "pair:HelpPage:badge"
+  },
+  {
+   "s": "Go to Stables",
+   "tag": "pair:HelpPage:routeLabel"
+  },
+  {
+   "s": "3. Tavern, Adventure Points, Stables (Mounts) & Gold Mines (1–16h)",
+   "tag": "pair:HelpPage:title"
+  },
+  {
+   "s": "Manage your Adventure Points, cut quest durations by up to -85% with Mounts & VIP, and run Mine shifts (up to 10h, or 16h with VIP) while away.",
+   "tag": "pair:HelpPage:summary"
+  },
+  {
+   "s": "Adventure Points: Base cap is 100 Adventure Points (+1 every 15 min). Active VIP doubles the cap to 200 Adventure Points (+1 every 10 min), plus up to +50 from Clan Blood Altar. Also refills on daily UTC reset!",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "3 Tavern Quest Tiers: Short (8 Adventure Points, 28% base item drop), Medium (20 Adventure Points, 38% drop), and Long (40 Adventure Points, 50% drop; 25% consolation Gold & Experience on close defeats). Every quest victory also has a 0.5% chance to drop a free breeding mutagen!",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Daily Bounties, Battle Pass & 7-Day Streak: Complete the 3 Daily Bounties in the Tavern for bonus Gold, ⏳ Beast Aging Points (+1/+2/+1), and ⭐ Battle Pass points (which unlock tiers along the 20-tier monthly Royal Battle Pass track, up to 700/day). Claim your 7-Day Streak calendar reward (Day 7 awards +2 [GEM], +10 ⏳ Aging Points, +50 [SHARD] Shards & +250 ⭐ Battle Pass!). Nightly resets for Adventure Points, Merchant stock, Arena attacks, and Beast aging occur automatically at 00:00 UTC with live countdowns.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Gold Mines (1 to 10 hours, up to 16 hours with VIP): Earn guaranteed passive wages of 20 × Level Gold per hour without spending Adventure Points. Every consecutive hour in a shift also grants a +0.2% chance to unearth a [GEM] Blood Diamond (up to 2.0% at 10h and 3.2% at 16h with VIP)! Cancelling a shift early forfeits that shift’s gold and diamond chance.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Riding Mount (Stables)",
+   "tag": "pair:HelpPage:headers"
+  },
+  {
+   "s": "Category",
+   "tag": "pair:HelpPage:headers"
+  },
+  {
+   "s": "Quest Time Reduction",
+   "tag": "pair:HelpPage:headers"
+  },
+  {
+   "s": "🐴 Field Pony",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "250 Gold",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "🐎 Armored Warhorse",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "-20% quest time",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "3,500 Gold",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "🦂 Dune Skitterer",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "-30% quest time",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "45 [GEM]",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "🦅 Dread Griffin",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "-45% quest time",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "110 [GEM]",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "🐉 Abyssal Skywyrm",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "-60% quest time",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "220 [GEM]",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "🔥 Three-Headed Nightmare",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Horse (Apex)",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "-70% quest time",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "380 [GEM]",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "🦁 Astral Seraph Lion",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Flying (Apex)",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "🌌 Void Leviathan",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Crawler (Apex)",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "👑 Jade Sovereign Dragon",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Imperial Apex",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "-80% quest time",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "520 [GEM]",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Bosses & World Raid",
+   "tag": "pair:HelpPage:badge"
+  },
+  {
+   "s": "Go to World Map",
+   "tag": "pair:HelpPage:routeLabel"
+  },
+  {
+   "s": "4. Dungeons (100 + 500 Floors) & World Event \"The Dragon Storm\"",
+   "tag": "pair:HelpPage:title"
+  },
+  {
+   "s": "Conquer 100 Standard Dungeon floors, unlock the 500-floor Mythic Dungeon, and join the server-wide raid against 15 World Dragons at Mount Ildorn.",
+   "tag": "pair:HelpPage:summary"
+  },
+  {
+   "s": "Elder Gatekeeper & Standard Dungeon (Floors 1–100): Defeat the Gatekeeper first to unlock Floor 1. Every 5th floor guarantees a milestone item drop, and Floor 100 guarantees a Mythic Set piece!",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Dungeon Cooldowns: Floors 1–10 (10m win / 15m loss); Floors 11–30 (25m / 45m); Floor 31+ (1h / 2h). Bypass anytime for 2 [GEM].",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Mythic Dungeon (500 Floors): Unlocks after Floor 100. Bosses carry deadly affixes: Enrage (+35% DMG after R6), Regeneration (+0.5% HP/round for first 10 rounds), Armor-Pierce (-50% armor), or Arcane Barrier (+45% armor).",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "World Map & The Dragon Storm (Mount Ildorn): When active or scheduled (auto-starts at 03:00 Europe/Sofia with a Royal Mail announcement), tap the glowing medallion on the World Map. All players unite to damage the active World Dragon (Stages 1–15) every 3 hours (bypass for 5 [GEM]).",
+   "tag": "pair:HelpPage:bullets"
+  }
+ ]
+}

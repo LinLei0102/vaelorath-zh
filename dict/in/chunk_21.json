@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "at the Moonlit Glade",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Defy the Enchanted Horo of the Samodiva",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "in the Raging Gorge",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Break the Deadly Whirlpool of the Yuda",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "during Rusalka Week",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Resist the Fatal Dance of the Rusalka",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "at the Bottomless Pool",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Slay the Roaring Water Bull of the Black Pool",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "inside the Bone-Strewn Cave",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Hunt the Iron-Clawed Psoglavets in Its Lair",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "at the Marked Village Gates",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Drive the Black Plague from the Marked Village",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "on the Third Night of Fate",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Challenge the Dark Decree of the Three Orisnitsi",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "in the Haunted Crossroads",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Exorcise the Shapeshifting Dzhin from the Village",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "over the Burning Peaks",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Rescue the Stolen Maiden from the Golden-Winged Zmey",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "behind the Creaking Hearth",
+   "tag": "pair:index:biome"
+  },
+  {
+   "s": "Banish the Hair-Tangling Kikimora from the House",
+   "tag": "pair:index:questTitle"
+  },
+  {
+   "s": "[Mythic ${o}] ${g.nameEn}",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Floor ${o} Boss",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Independent Developer (Individual Operator of Vaelorath)",
+   "tag": "pair:index:status"
+  },
+  {
+   "s": "Republic of Bulgaria (European Union)",
+   "tag": "pair:index:country"
+  },
+  {
+   "s": "Cinderling",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "World Dragon I · Foothill Sentry",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "A massive ember drake descending the slopes of Mount Ildorn. Join forces across the realm to break its hide!",
+   "tag": "pair:index:lore"
+  },
+  {
+   "s": "Coalwing",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "World Dragon II · The Kindled",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "Its wings blanket entire valleys in glowing ash. Only a concerted siege can bring it down.",
+   "tag": "pair:index:lore"
+  },
+  {
+   "s": "Sparkspitter",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "World Dragon III · Ashfang",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "A colossus from the basalt caverns whose jaws pour torrents of molten sparks.",
+   "tag": "pair:index:lore"
+  },
+  {
+   "s": "Pyroclast",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "World Dragon IV · Magma-Scaled",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "A colossus plated in molten stone, risen from the volcanic rifts below the crater.",
+   "tag": "pair:index:lore"
+  },
+  {
+   "s": "Ignis of the Crater",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "World Dragon V · Keeper of the Ring",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "Commander of the vanguard brood. The top damage hero wins the forged Dragon Ring!",
+   "tag": "pair:index:lore"
+  },
+  {
+   "s": "Brimstoneback",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "World Dragon VI · Sulfur Breath",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "A gigantic volcanic wyvern leaving seas of boiling sulfur in its wake.",
+   "tag": "pair:index:lore"
+  },
+  {
+   "s": "Obsidianus",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "World Dragon VII · Blackrock Tyrant",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "Its volcanic-glass hide demands the combined strikes of dozens of heroes to crack.",
+   "tag": "pair:index:lore"
+  },
+  {
+   "s": "Cindermaw",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "World Dragon VIII · Lord of the Fang",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "Its white-hot breath pierces heavy shields—the #1 damage dealer wins the Dragon Fang Amulet!",
+   "tag": "pair:index:lore"
+  },
+  {
+   "s": "Ashen Sun",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "World Dragon IX · White-Hot Flame",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "The white-hot glow of its blazing chest illuminates the entire continent by night.",
+   "tag": "pair:index:lore"
+  },
+  {
+   "s": "Stormscale",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "World Dragon X · Sky Thunder",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "An ancient storm dragon calling violet lightning down across the battlefield.",
+   "tag": "pair:index:lore"
+  },
+  {
+   "s": "Arcanewing",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "World Dragon XI · Cursed Elder",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "Ancient runic blood shields its hide—the whole realm must rally to fell it.",
+   "tag": "pair:index:lore"
+  },
+  {
+   "s": "Vulcan Bastion",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "World Dragon XII · Warden of the Arcane Shield",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "Living fortress of the inner sanctum. The top damage dealer wins the Arcane Dragon Shield!",
+   "tag": "pair:index:lore"
+  },
+  {
+   "s": "Crimson Cataclysm",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "World Dragon XIII · Herald of Ruin",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "Its fury scorches the heavens, and its fall heralds the final siege.",
+   "tag": "pair:index:lore"
+  },
+  {
+   "s": "Abyssal Dreadwyrm",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "World Dragon XIV · Hand of Eliodracor",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "Final guardian before the Dragon King’s throne—every strike from the realm counts!",
+   "tag": "pair:index:lore"
+  },
+  {
+   "s": "Eliodracor",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "World Boss XV · Ancient Sovereign of Mount Ildorn",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "Titanic Sovereign of all dragons! Whoever deals the highest total damage claims the Arcane Dragon Armor and +25 💎!",
+   "tag": "pair:index:lore"
+  },
+  {
+   "s": "Mercenary Iron Chest",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Level-scaled item + 8 🔮 Arcane Shards (Common/Uncommon base, 22% Rare/Epic jackpot)",
+   "tag": "pair:index:subtitle"
+  },
+  {
+   "s": "Royal Silver Chest",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Level-scaled item + 22 🔮 Arcane Shards (25% chance for Epic / Legendary / Ancient)",
+   "tag": "pair:index:subtitle"
+  },
+  {
+   "s": "Blood Mythic Chest",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Elite level-scaled item + 55 🔮 Arcane Shards (Uncommon+ guaranteed, Ancient & Mythic Set jackpot!)",
+   "tag": "pair:index:subtitle"
+  },
+  {
+   "s": "Recruiter of Vaelorath",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "Blood Moon",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Frost Phantom",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Golden Emperor",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Obsidian Magma",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Astral Starfall",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Emerald Venom",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Silver Albino",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Storm Lightning",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Shadow Wraith",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Solar Crown",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Amethyst Rune",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Ashen Phoenix",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Gold (×150/lv)",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+3 💎 Gems",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+40 ⚡ Adventure Points",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+25 🔮 Shards",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+15 🔮 Shards",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+4 ⏳ Aging Pts",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+2 ⏳ Aging Pts",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "🥈 Royal Silver Chest",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "📦 Iron Chest",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "Blood of Ancients (+20%)",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "Gold (×200/lv)",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+30 🔮 Shards",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+50 ⚡ Adventure Points",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+5 ⏳ Aging Pts",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+20 🔮 Shards",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+4 💎 Gems",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "Purity Catalyst",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+6 💎 Gems",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "Gold (×250/lv)",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+60 ⚡ Adventure Points",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+6 ⏳ Aging Pts",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "Gold (×600/lv)",
+   "tag": "pair:index:label"
+  }
+ ]
+}

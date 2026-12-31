@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "Plague Wasp Hive-Mother",
+   "tag": "i18n:boss.boss_floor_060"
+  },
+  {
+   "s": "Heretic Inquisitor",
+   "tag": "i18n:boss.boss_floor_061"
+  },
+  {
+   "s": "Reliquary Birdcage Hierophant",
+   "tag": "i18n:boss.boss_floor_062"
+  },
+  {
+   "s": "Bell Chime Spectre",
+   "tag": "i18n:boss.boss_floor_063"
+  },
+  {
+   "s": "Stained Glass Phantom Knight",
+   "tag": "i18n:boss.boss_floor_064"
+  },
+  {
+   "s": "Prism Stained-Glass Assassin",
+   "tag": "i18n:boss.boss_floor_065"
+  },
+  {
+   "s": "Cathedral Pipe Organ Horror",
+   "tag": "i18n:boss.boss_floor_066"
+  },
+  {
+   "s": "Ghostly Requiem Golem",
+   "tag": "i18n:boss.boss_floor_067"
+  },
+  {
+   "s": "Dark Hierophant Patriarch",
+   "tag": "i18n:boss.boss_floor_068"
+  },
+  {
+   "s": "Crypt Necromancer Queen",
+   "tag": "i18n:boss.boss_floor_069"
+  },
+  {
+   "s": "Spectral Banshee Sovereign",
+   "tag": "i18n:boss.boss_floor_070"
+  },
+  {
+   "s": "Deep-Sea Angler Deep-One",
+   "tag": "i18n:boss.boss_floor_071"
+  },
+  {
+   "s": "Deep-Water Naga Champion",
+   "tag": "i18n:boss.boss_floor_072"
+  },
+  {
+   "s": "Abyssal Siren Gorgon",
+   "tag": "i18n:boss.boss_floor_073"
+  },
+  {
+   "s": "Medusa Gorgon Queen",
+   "tag": "i18n:boss.boss_floor_074"
+  },
+  {
+   "s": "Arachne Broodmother",
+   "tag": "i18n:boss.boss_floor_075"
+  },
+  {
+   "s": "Shipwreck Flotsam Dragon",
+   "tag": "i18n:boss.boss_floor_076"
+  },
+  {
+   "s": "Ancient Abyssal Crab Titan",
+   "tag": "i18n:boss.boss_floor_077"
+  },
+  {
+   "s": "Void Tentacle Leviathan",
+   "tag": "i18n:boss.boss_floor_078"
+  },
+  {
+   "s": "Storm Trident Sovereign",
+   "tag": "i18n:boss.boss_floor_079"
+  },
+  {
+   "s": "Glacial Frost Titan",
+   "tag": "i18n:boss.boss_floor_080"
+  },
+  {
+   "s": "Infernal Forge Knight",
+   "tag": "i18n:boss.boss_floor_081"
+  },
+  {
+   "s": "Fiery Minotaur Blacksmith",
+   "tag": "i18n:boss.boss_floor_082"
+  },
+  {
+   "s": "Labyrinth Minotaur Champion",
+   "tag": "i18n:boss.boss_floor_083"
+  },
+  {
+   "s": "Frost Yeti Berserker",
+   "tag": "i18n:boss.boss_floor_084"
+  },
+  {
+   "s": "Magma-Chained Hellspawn",
+   "tag": "i18n:boss.boss_floor_085"
+  },
+  {
+   "s": "Volcanic Magma Golem",
+   "tag": "i18n:boss.boss_floor_086"
+  },
+  {
+   "s": "Winged Brimstone Demon Centaur",
+   "tag": "i18n:boss.boss_floor_087"
+  },
+  {
+   "s": "Belfry Gargoyle Demon",
+   "tag": "i18n:boss.boss_floor_088"
+  },
+  {
+   "s": "Winged Scorpion Manticore",
+   "tag": "i18n:boss.boss_floor_089"
+  },
+  {
+   "s": "Magma Phoenix of Ruin",
+   "tag": "i18n:boss.boss_floor_090"
+  },
+  {
+   "s": "Blood Countess of the Night",
+   "tag": "i18n:boss.boss_floor_091"
+  },
+  {
+   "s": "Vampire Count of the Crypt",
+   "tag": "i18n:boss.boss_floor_092"
+  },
+  {
+   "s": "Raven Harpy Sovereign",
+   "tag": "i18n:boss.boss_floor_093"
+  },
+  {
+   "s": "Armored Imperial Griffin-Lord",
+   "tag": "i18n:boss.boss_floor_094"
+  },
+  {
+   "s": "Three-Headed Chimera Monarch",
+   "tag": "i18n:boss.boss_floor_095"
+  },
+  {
+   "s": "Lich Summoner Hierophant",
+   "tag": "i18n:boss.boss_floor_096"
+  },
+  {
+   "s": "Nether Lich Void Ascendant",
+   "tag": "i18n:boss.boss_floor_097"
+  },
+  {
+   "s": "Ember Lich Sovereign",
+   "tag": "i18n:boss.boss_floor_098"
+  },
+  {
+   "s": "Death Knight Nightmare Rider",
+   "tag": "i18n:boss.boss_floor_099"
+  },
+  {
+   "s": "Sovereign of the Frozen Throne",
+   "tag": "i18n:boss.boss_floor_100"
+  },
+  {
+   "s": "Vault Gold Mimic",
+   "tag": "i18n:boss.boss_mythic_01"
+  },
+  {
+   "s": "Usurper Throne Mimic",
+   "tag": "i18n:boss.boss_mythic_02"
+  },
+  {
+   "s": "Alchemical Flask Golem",
+   "tag": "i18n:boss.boss_mythic_03"
+  },
+  {
+   "s": "Spectral Sovereign of Ruin",
+   "tag": "i18n:boss.boss_mythic_04"
+  },
+  {
+   "s": "Winged Archive Chimera",
+   "tag": "i18n:boss.boss_mythic_05"
+  },
+  {
+   "s": "Tapestry Loom Devourer",
+   "tag": "i18n:boss.boss_mythic_06"
+  },
+  {
+   "s": "Fossil Bone Drake",
+   "tag": "i18n:boss.boss_mythic_07"
+  },
+  {
+   "s": "Poison Cauldron Witch",
+   "tag": "i18n:boss.boss_mythic_08"
+  },
+  {
+   "s": "Plague Doctor Aberration",
+   "tag": "i18n:boss.boss_mythic_09"
+  },
+  {
+   "s": "Underdark Black Dragon",
+   "tag": "i18n:boss.boss_mythic_10"
+  },
+  {
+   "s": "Crimson Thread Weaver",
+   "tag": "i18n:boss.boss_mythic_11"
+  },
+  {
+   "s": "Nightmare Loom Devourer",
+   "tag": "i18n:boss.boss_mythic_12"
+  },
+  {
+   "s": "Accept Invite",
+   "tag": "i18n:bots.acceptInvite"
+  },
+  {
+   "s": "Log",
+   "tag": "i18n:bots.activityLog"
+  },
+  {
+   "s": "Arena",
+   "tag": "i18n:bots.arenaFight"
+  },
+  {
+   "s": "BEAST MODE",
+   "tag": "i18n:bots.beastModeBadge"
+  },
+  {
+   "s": "Always online, no power ceiling, 100% legitimate F2P grind",
+   "tag": "i18n:bots.beastModeHint"
+  },
+  {
+   "s": "Beast Mode: OFF",
+   "tag": "i18n:bots.beastModeOff"
+  },
+  {
+   "s": "Beast Mode: ON",
+   "tag": "i18n:bots.beastModeOn"
+  },
+  {
+   "s": "Beasts: {count}",
+   "tag": "i18n:bots.beastsCount"
+  },
+  {
+   "s": "Bot Global Chat",
+   "tag": "i18n:bots.chatEnabled"
+  },
+  {
+   "s": "Write a global chat message...",
+   "tag": "i18n:bots.chatPlaceholder"
+  },
+  {
+   "s": "Author role is strictly forced to player (zero [DEV] badge) and updates last_active_at.",
+   "tag": "i18n:bots.chatRoleNote"
+  },
+  {
+   "s": "Post to Global Chat as Bot",
+   "tag": "i18n:bots.chatTitle"
+  },
+  {
+   "s": "Pending Clan Invites for Bots",
+   "tag": "i18n:bots.clanInvitesTitle"
+  },
+  {
+   "s": "Max/Day",
+   "tag": "i18n:bots.dailyMax"
+  },
+  {
+   "s": "Min/Day",
+   "tag": "i18n:bots.dailyMin"
+  },
+  {
+   "s": "Decline",
+   "tag": "i18n:bots.declineInvite"
+  },
+  {
+   "s": "Dragon",
+   "tag": "i18n:bots.dragonHit"
+  },
+  {
+   "s": "World Dragon event is not currently active.",
+   "tag": "i18n:bots.dragonInactive"
+  },
+  {
+   "s": "Dungeon",
+   "tag": "i18n:bots.dungeonPush"
+  },
+  {
+   "s": "No audit log entries yet.",
+   "tag": "i18n:bots.emptyAudit"
+  },
+  {
+   "s": "No persistent bots have been created yet.",
+   "tag": "i18n:bots.emptyBots"
+  },
+  {
+   "s": "No player DMs to bots yet.",
+   "tag": "i18n:bots.emptyInbox"
+  },
+  {
+   "s": "No pending clan invitations for bots.",
+   "tag": "i18n:bots.emptyInvites"
+  },
+  {
+   "s": "Bot Engine",
+   "tag": "i18n:bots.engineEnabled"
+  },
+  {
+   "s": "Unified Bot Inbox (Player DMs)",
+   "tag": "i18n:bots.inboxTitle"
+  },
+  {
+   "s": "Global Kill-Switches",
+   "tag": "i18n:bots.killSwitches"
+  },
+  {
+   "s": "Last action",
+   "tag": "i18n:bots.lastAction"
+  },
+  {
+   "s": "Max Bots",
+   "tag": "i18n:bots.maxBots"
+  },
+  {
+   "s": "No recorded actions for this bot yet.",
+   "tag": "i18n:bots.noRecentActions"
+  },
+  {
+   "s": "Admin notes (persona, conversation memory)...",
+   "tag": "i18n:bots.notesPlaceholder"
+  },
+  {
+   "s": "Real Online (15m)",
+   "tag": "i18n:bots.onlineRealPlayers"
+  },
+  {
+   "s": "Pause",
+   "tag": "i18n:bots.pause"
+  },
+  {
+   "s": "Power Ceiling",
+   "tag": "i18n:bots.powerCeiling"
+  },
+  {
+   "s": "Bot PvP Arena",
+   "tag": "i18n:bots.pvpEnabled"
+  },
+  {
+   "s": "Refresh",
+   "tag": "i18n:bots.refresh"
+  },
+  {
+   "s": "Reply as {name}",
+   "tag": "i18n:bots.replyAs"
+  },
+  {
+   "s": "Write a reply as this bot...",
+   "tag": "i18n:bots.replyPlaceholder"
+  },
+  {
+   "s": "Resume",
+   "tag": "i18n:bots.resume"
+  },
+  {
+   "s": "Return to Admin",
+   "tag": "i18n:bots.returnToAdmin"
+  },
+  {
+   "s": "Run Step",
+   "tag": "i18n:bots.runStep"
+  },
+  {
+   "s": "Save Caps",
+   "tag": "i18n:bots.saveConfig"
+  },
+  {
+   "s": "Save Notes",
+   "tag": "i18n:bots.saveNotes"
+  },
+  {
+   "s": "Search bot by name or archetype...",
+   "tag": "i18n:bots.searchPlaceholder"
+  },
+  {
+   "s": "Select Bot",
+   "tag": "i18n:bots.selectBot"
+  },
+  {
+   "s": "Send to Chat",
+   "tag": "i18n:bots.sendChat"
+  },
+  {
+   "s": "Send Reply",
+   "tag": "i18n:bots.sendReply"
+  },
+  {
+   "s": "Spawn Bot Now",
+   "tag": "i18n:bots.spawnNow"
+  },
+  {
+   "s": "Auto-Spawning",
+   "tag": "i18n:bots.spawningEnabled"
+  },
+  {
+   "s": "Break",
+   "tag": "i18n:bots.statusBreak"
+  },
+  {
+   "s": "Off-Day",
+   "tag": "i18n:bots.statusOffDay"
+  },
+  {
+   "s": "Online",
+   "tag": "i18n:bots.statusOnline"
+  },
+  {
+   "s": "Paused",
+   "tag": "i18n:bots.statusPaused"
+  },
+  {
+   "s": "Sleeping",
+   "tag": "i18n:bots.statusSleeping"
+  },
+  {
+   "s": "Audit Log",
+   "tag": "i18n:bots.subAudit"
+  },
+  {
+   "s": "Global Chat",
+   "tag": "i18n:bots.subChat"
+  },
+  {
+   "s": "Inbox & Invites",
+   "tag": "i18n:bots.subInbox"
+  },
+  {
+   "s": "Bot Roster",
+   "tag": "i18n:bots.subRoster"
+  }
+ ]
+}

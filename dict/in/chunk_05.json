@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "Strictly separated from real players and metrics. 100% human communication.",
+   "tag": "i18n:bots.subtitle"
+  },
+  {
+   "s": "Bots",
+   "tag": "i18n:bots.tabLabel"
+  },
+  {
+   "s": "Take Control",
+   "tag": "i18n:bots.takeControl"
+  },
+  {
+   "s": "Controlling Bot: {name} (AI Paused)",
+   "tag": "i18n:bots.takeoverBanner"
+  },
+  {
+   "s": "Bot Console — Persistent Bots",
+   "tag": "i18n:bots.title"
+  },
+  {
+   "s": "Total Bots",
+   "tag": "i18n:bots.totalBots"
+  },
+  {
+   "s": "Wake Online",
+   "tag": "i18n:bots.wakeUp"
+  },
+  {
+   "s": "+{n} Aging",
+   "tag": "i18n:bounty.agingReward"
+  },
+  {
+   "s": "+{n} Battle Pass",
+   "tag": "i18n:bounty.battlePassReward"
+  },
+  {
+   "s": "Win 2 Arena Fights",
+   "tag": "i18n:bounty.bounty_arena_2"
+  },
+  {
+   "s": "Defeat 1 Dungeon Boss",
+   "tag": "i18n:bounty.bounty_dungeon_1"
+  },
+  {
+   "s": "Complete 3 Missions",
+   "tag": "i18n:bounty.bounty_quests_3"
+  },
+  {
+   "s": "Claim",
+   "tag": "i18n:bounty.claim"
+  },
+  {
+   "s": "Daily Bounties",
+   "tag": "i18n:bounty.title"
+  },
+  {
+   "s": "You have {n} earned Premium rewards ready to claim right away!",
+   "tag": "i18n:bp.accruedPremium"
+  },
+  {
+   "s": "Claim All",
+   "tag": "i18n:bp.claimAll"
+  },
+  {
+   "s": "{n}d",
+   "tag": "i18n:bp.daysShort"
+  },
+  {
+   "s": "How to claim: the left column is Free for everyone, and the right column (Premium) unlocks with Blood Diamonds or the Royal Bundle. Once a tier unlocks, tap the reward or hit “Claim All”.",
+   "tag": "i18n:bp.guideClaim"
+  },
+  {
+   "s": "How to earn XP: just play normally — every completed Tavern quest (+15), Dungeon boss win (+20), Arena win (+12), Daily Bounty, and Day-7 Login Streak (+250) fills the bar automatically (up to 700 XP/day).",
+   "tag": "i18n:bp.guideEarn"
+  },
+  {
+   "s": "What is the Battle Pass?",
+   "tag": "i18n:bp.guideTitle"
+  },
+  {
+   "s": "The Battle Pass is a monthly 20-tier reward track packed with gold, shards, diamonds, chests, elixirs, and aging points.",
+   "tag": "i18n:bp.guideWhat"
+  },
+  {
+   "s": "Premium",
+   "tag": "i18n:bp.premium"
+  },
+  {
+   "s": "Add",
+   "tag": "i18n:breed.add"
+  },
+  {
+   "s": "Adopt",
+   "tag": "i18n:breed.adopt"
+  },
+  {
+   "s": "First beast: Adult (1y 6m) · combat-ready immediately",
+   "tag": "i18n:breed.adoptAdultHint"
+  },
+  {
+   "s": "Baby (0m) · grows to 1y 6m via Pup Play",
+   "tag": "i18n:breed.adoptBabyHint"
+  },
+  {
+   "s": "Potential",
+   "tag": "i18n:breed.adoptPotential"
+  },
+  {
+   "s": "Adopt a Beast",
+   "tag": "i18n:breed.adoptTitle"
+  },
+  {
+   "s": "Age",
+   "tag": "i18n:breed.age"
+  },
+  {
+   "s": "All currencies",
+   "tag": "i18n:breed.allCurrencies"
+  },
+  {
+   "s": "All genders",
+   "tag": "i18n:breed.allGenders"
+  },
+  {
+   "s": "Ready to grow ({age}/18m) → tap for +{step}m toward adult",
+   "tag": "i18n:breed.babyHintGrow"
+  },
+  {
+   "s": "Growth ({age}/18m): 1. Play → 2. Grow (+{step}m) toward adult",
+   "tag": "i18n:breed.babyHintPlay"
+  },
+  {
+   "s": "Newborn",
+   "tag": "i18n:breed.birthTitle"
+  },
+  {
+   "s": "Twins",
+   "tag": "i18n:breed.birthTitleTwins"
+  },
+  {
+   "s": "With [{tag}] tag",
+   "tag": "i18n:breed.clanTagApply"
+  },
+  {
+   "s": "Choice is final — the tag cannot be added or removed later.",
+   "tag": "i18n:breed.clanTagFinal"
+  },
+  {
+   "s": "No tag",
+   "tag": "i18n:breed.clanTagNone"
+  },
+  {
+   "s": "Are you sure you want to geld this beast? This cannot be undone.",
+   "tag": "i18n:breed.confirmGeld"
+  },
+  {
+   "s": "Are you sure you want to sell this beast for gold?",
+   "tag": "i18n:breed.confirmSell"
+  },
+  {
+   "s": "Claim Pup",
+   "tag": "i18n:breed.cta.claim"
+  },
+  {
+   "s": "Grow (+{step}m)",
+   "tag": "i18n:breed.cta.growBaby"
+  },
+  {
+   "s": "Play",
+   "tag": "i18n:breed.cta.play"
+  },
+  {
+   "s": "Play (1/2)",
+   "tag": "i18n:breed.cta.playGrow"
+  },
+  {
+   "s": "Delete folder",
+   "tag": "i18n:breed.deleteFolder"
+  },
+  {
+   "s": "Adopt your first beast — starts adult (18m) right away.",
+   "tag": "i18n:breed.emptyHint"
+  },
+  {
+   "s": "No beasts yet",
+   "tag": "i18n:breed.emptyTitle"
+  },
+  {
+   "s": "All",
+   "tag": "i18n:breed.extra.none"
+  },
+  {
+   "s": "All beasts (any mutation)",
+   "tag": "i18n:breed.filter.allMutations"
+  },
+  {
+   "s": "Any Mutation",
+   "tag": "i18n:breed.filter.anyMutation"
+  },
+  {
+   "s": "Status",
+   "tag": "i18n:breed.filterStatus"
+  },
+  {
+   "s": "Filters",
+   "tag": "i18n:breed.filters"
+  },
+  {
+   "s": "18m ready",
+   "tag": "i18n:breed.firstAdultBadge"
+  },
+  {
+   "s": "Folders",
+   "tag": "i18n:breed.folders"
+  },
+  {
+   "s": "Geld",
+   "tag": "i18n:breed.geld"
+  },
+  {
+   "s": "Adopted by",
+   "tag": "i18n:breed.how.adopted"
+  },
+  {
+   "s": "Bought at auction by",
+   "tag": "i18n:breed.how.auction"
+  },
+  {
+   "s": "Bred by",
+   "tag": "i18n:breed.how.born"
+  },
+  {
+   "s": "Instant Birth",
+   "tag": "i18n:breed.instantBirth"
+  },
+  {
+   "s": "Free Instant Birth (VIP)",
+   "tag": "i18n:breed.instantBirthFree"
+  },
+  {
+   "s": "List Auction",
+   "tag": "i18n:breed.listAuction"
+  },
+  {
+   "s": "List Stud",
+   "tag": "i18n:breed.listStud"
+  },
+  {
+   "s": "Dam Granddam",
+   "tag": "i18n:breed.maternalGranddam"
+  },
+  {
+   "s": "Dam Grandsire",
+   "tag": "i18n:breed.maternalGrandsire"
+  },
+  {
+   "s": "More Filters",
+   "tag": "i18n:breed.moreFilters"
+  },
+  {
+   "s": "Mother",
+   "tag": "i18n:breed.mother"
+  },
+  {
+   "s": "Born with rare mutation",
+   "tag": "i18n:breed.mut.bornWith"
+  },
+  {
+   "s": "Inherit",
+   "tag": "i18n:breed.mut.kind.inherit"
+  },
+  {
+   "s": "New",
+   "tag": "i18n:breed.mut.kind.new"
+  },
+  {
+   "s": "No mutation: {pct}%",
+   "tag": "i18n:breed.mut.none"
+  },
+  {
+   "s": "Rare Mutation",
+   "tag": "i18n:breed.mut.passportTitle"
+  },
+  {
+   "s": "Both parents must be 100% tempered for a rare mutation chance (now: ♂ {sire}% · ♀ {dam}%).",
+   "tag": "i18n:breed.mut.require100"
+  },
+  {
+   "s": "Parents have different mutations — {inherit}% chance for one of the two + {other}% for a different one.",
+   "tag": "i18n:breed.mut.scenario.different"
+  },
+  {
+   "s": "Both parents are 100% tempered — {total}% chance for a random rare mutation.",
+   "tag": "i18n:breed.mut.scenario.none"
+  },
+  {
+   "s": "Both parents share the same mutation — {inherit}% chance to inherit + {other}% for a different one.",
+   "tag": "i18n:breed.mut.scenario.same"
+  },
+  {
+   "s": "Rare Mutation Odds (max 1)",
+   "tag": "i18n:breed.mut.title"
+  },
+  {
+   "s": "Mutation",
+   "tag": "i18n:breed.mutation"
+  },
+  {
+   "s": "Folder name...",
+   "tag": "i18n:breed.newFolder"
+  },
+  {
+   "s": "Newborn name (optional)",
+   "tag": "i18n:breed.newbornName"
+  },
+  {
+   "s": "Aging points · you receive +2 ⏳ automatically every night.",
+   "tag": "i18n:breed.nightlyAgingTip"
+  },
+  {
+   "s": "No Aging Points (0 ⏳)",
+   "tag": "i18n:breed.noAgingPointsBtn"
+  },
+  {
+   "s": "No Aging Points (0 ⏳) — earned from Daily Streak, Battle Pass, Events & Black Market.",
+   "tag": "i18n:breed.noAgingPointsHint"
+  },
+  {
+   "s": "No matching beasts",
+   "tag": "i18n:breed.noMatches"
+  },
+  {
+   "s": "Open details",
+   "tag": "i18n:breed.openSheet"
+  },
+  {
+   "s": "History",
+   "tag": "i18n:breed.ownerHistory"
+  },
+  {
+   "s": "Sire Granddam",
+   "tag": "i18n:breed.paternalGranddam"
+  },
+  {
+   "s": "Sire Grandsire",
+   "tag": "i18n:breed.paternalGrandsire"
+  },
+  {
+   "s": "Pedigree",
+   "tag": "i18n:breed.pedigree"
+  },
+  {
+   "s": "Purity",
+   "tag": "i18n:breed.purity"
+  },
+  {
+   "s": "Action",
+   "tag": "i18n:breed.quick.action"
+  },
+  {
+   "s": "Babies",
+   "tag": "i18n:breed.quick.babies"
+  },
+  {
+   "s": "Mutated",
+   "tag": "i18n:breed.quick.mutated"
+  },
+  {
+   "s": "Ready",
+   "tag": "i18n:breed.quick.ready"
+  },
+  {
+   "s": "Save",
+   "tag": "i18n:breed.rename"
+  },
+  {
+   "s": "Reset",
+   "tag": "i18n:breed.resetFilters"
+  },
+  {
+   "s": "Actions",
+   "tag": "i18n:breed.sec.actions"
+  },
+  {
+   "s": "Share",
+   "tag": "i18n:breed.share"
+  },
+  {
+   "s": "{name} ({species}) · G{gen} · {gp} GP · {temp}% tempered — {url}",
+   "tag": "i18n:breed.shareText"
+  },
+  {
+   "s": "Skins",
+   "tag": "i18n:breed.skins"
+  },
+  {
+   "s": "Youngest",
+   "tag": "i18n:breed.sort.ageAsc"
+  },
+  {
+   "s": "Oldest",
+   "tag": "i18n:breed.sort.ageDesc"
+  },
+  {
+   "s": "Highest Gen",
+   "tag": "i18n:breed.sort.genDesc"
+  },
+  {
+   "s": "Lowest GP",
+   "tag": "i18n:breed.sort.gpAsc"
+  },
+  {
+   "s": "Highest GP",
+   "tag": "i18n:breed.sort.gpDesc"
+  },
+  {
+   "s": "Most Tempered",
+   "tag": "i18n:breed.sort.tempDesc"
+  },
+  {
+   "s": "Auction",
+   "tag": "i18n:breed.sub.auction"
+  },
+  {
+   "s": "Studs",
+   "tag": "i18n:breed.sub.studs"
+  },
+  {
+   "s": "Market",
+   "tag": "i18n:breed.tab.market"
+  },
+  {
+   "s": "Twin 1",
+   "tag": "i18n:breed.twin1"
+  },
+  {
+   "s": "Twin 2",
+   "tag": "i18n:breed.twin2"
+  }
+ ]
+}

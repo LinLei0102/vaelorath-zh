@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "Unassigned",
+   "tag": "i18n:breed.unassigned"
+  },
+  {
+   "s": "m",
+   "tag": "i18n:breed.unitM"
+  },
+  {
+   "s": "y",
+   "tag": "i18n:breed.unitY"
+  },
+  {
+   "s": "Unlist Stud",
+   "tag": "i18n:breed.unlistStud"
+  },
+  {
+   "s": "Breed, train, and mutate combat beasts to fight alongside you against Dungeon Bosses and Arena rivals.",
+   "tag": "i18n:breeding.subtitle"
+  },
+  {
+   "s": "Breeding Pits — War Beasts",
+   "tag": "i18n:breeding.title"
+  },
+  {
+   "s": "Describe the issue...",
+   "tag": "i18n:bug.descPlaceholder"
+  },
+  {
+   "s": "Thank you! Report submitted.",
+   "tag": "i18n:bug.sentOk"
+  },
+  {
+   "s": "Acknowledged",
+   "tag": "i18n:bug.status.acknowledged"
+  },
+  {
+   "s": "Done",
+   "tag": "i18n:bug.status.done"
+  },
+  {
+   "s": "In Progress",
+   "tag": "i18n:bug.status.in_progress"
+  },
+  {
+   "s": "Rejected",
+   "tag": "i18n:bug.status.rejected"
+  },
+  {
+   "s": "To Do",
+   "tag": "i18n:bug.status.todo"
+  },
+  {
+   "s": "Submit Report",
+   "tag": "i18n:bug.submit"
+  },
+  {
+   "s": "Short title...",
+   "tag": "i18n:bug.titlePlaceholder"
+  },
+  {
+   "s": "Please enter a title and description.",
+   "tag": "i18n:bug.tooShort"
+  },
+  {
+   "s": "Equipped!",
+   "tag": "i18n:chest.equippedNow"
+  },
+  {
+   "s": "Tap a chest to unwrap it right here (does not take up inventory slots).",
+   "tag": "i18n:chest.giftStripHint"
+  },
+  {
+   "s": "Gift Chests",
+   "tag": "i18n:chest.giftStripTitle"
+  },
+  {
+   "s": "Later (in Inventory)",
+   "tag": "i18n:chest.laterInInventory"
+  },
+  {
+   "s": "Open Next ({n})",
+   "tag": "i18n:chest.openNext"
+  },
+  {
+   "s": "Open Gift",
+   "tag": "i18n:chest.openNow"
+  },
+  {
+   "s": "Open it right now or unwrap it later from your Inventory.",
+   "tag": "i18n:chest.receivedSubtitle"
+  },
+  {
+   "s": "You received a Gift Chest!",
+   "tag": "i18n:chest.receivedTitle"
+  },
+  {
+   "s": "Tap to open",
+   "tag": "i18n:chest.tapToOpen"
+  },
+  {
+   "s": "{n} unopened chests",
+   "tag": "i18n:chest.unopenedBadge"
+  },
+  {
+   "s": "Hunt 3 hidden gifts every day on 3 different pages! The first player to reach 9 gifts unlocks the Server-Wide Grand Gift for everyone.",
+   "tag": "i18n:christmasGift.announcementDesc"
+  },
+  {
+   "s": "Grand Gift Unlocked!",
+   "tag": "i18n:christmasGift.bannerGrandReady"
+  },
+  {
+   "s": "How Christmas Gift Hunt works",
+   "tag": "i18n:christmasGift.bannerHelpAria"
+  },
+  {
+   "s": "Open Hunt",
+   "tag": "i18n:christmasGift.bannerOpenBtn"
+  },
+  {
+   "s": "Christmas Gift Hunt: {found}/3 today",
+   "tag": "i18n:christmasGift.bannerText"
+  },
+  {
+   "s": "Claimed ✓",
+   "tag": "i18n:christmasGift.claimed"
+  },
+  {
+   "s": "Inspect the top-right corner of the Arena.",
+   "tag": "i18n:christmasGift.clue.arena_pillar"
+  },
+  {
+   "s": "Look closely in the dark bottom-left corner of the Arena.",
+   "tag": "i18n:christmasGift.clue.arena_shadow"
+  },
+  {
+   "s": "Look near the top-right corner in Beasts.",
+   "tag": "i18n:christmasGift.clue.breeding_hearth"
+  },
+  {
+   "s": "Search low in the bottom-right corner in Beasts.",
+   "tag": "i18n:christmasGift.clue.breeding_nest"
+  },
+  {
+   "s": "Check the top-right corner in Clans.",
+   "tag": "i18n:christmasGift.clue.clans_banner"
+  },
+  {
+   "s": "Hidden in the bottom-right shadows of Clans.",
+   "tag": "i18n:christmasGift.clue.clans_vault"
+  },
+  {
+   "s": "Look closely in the dark bottom corner of the Dungeon.",
+   "tag": "i18n:christmasGift.clue.dungeon_crevice"
+  },
+  {
+   "s": "Inspect the top corner near the Dungeon entrance.",
+   "tag": "i18n:christmasGift.clue.dungeon_gate"
+  },
+  {
+   "s": "Check the top-right corner of the Help Codex.",
+   "tag": "i18n:christmasGift.clue.help_codex"
+  },
+  {
+   "s": "Hidden quietly at the very bottom-right of Help.",
+   "tag": "i18n:christmasGift.clue.help_footnote"
+  },
+  {
+   "s": "Peek low in the bottom corner of your Hero page.",
+   "tag": "i18n:christmasGift.clue.hero_inventory"
+  },
+  {
+   "s": "Check the top corner of your Hero page.",
+   "tag": "i18n:christmasGift.clue.hero_profile"
+  },
+  {
+   "s": "Look closely at the bottom-left of Battle Logs.",
+   "tag": "i18n:christmasGift.clue.logs_archive"
+  },
+  {
+   "s": "Check the top-right corner of Battle Logs.",
+   "tag": "i18n:christmasGift.clue.logs_scroll"
+  },
+  {
+   "s": "Camouflaged right near the top-right edge of the World Map.",
+   "tag": "i18n:christmasGift.clue.map_border"
+  },
+  {
+   "s": "Check the bottom-left corner of the World Map.",
+   "tag": "i18n:christmasGift.clue.map_compass"
+  },
+  {
+   "s": "Look low on the bottom-left near the Forge.",
+   "tag": "i18n:christmasGift.clue.merchant_anvil"
+  },
+  {
+   "s": "Check the high corner shelves at the Merchant.",
+   "tag": "i18n:christmasGift.clue.merchant_shelf"
+  },
+  {
+   "s": "Tucked quietly in the bottom-left corner of the Stables.",
+   "tag": "i18n:christmasGift.clue.stables_hayloft"
+  },
+  {
+   "s": "Check near the top-right corner in the Stables.",
+   "tag": "i18n:christmasGift.clue.stables_lantern"
+  },
+  {
+   "s": "Look up near the Tavern board corner.",
+   "tag": "i18n:christmasGift.clue.tavern_board"
+  },
+  {
+   "s": "Search near the bottom corner of the Tavern.",
+   "tag": "i18n:christmasGift.clue.tavern_cellar"
+  },
+  {
+   "s": "Check the top-right corner on the Work page.",
+   "tag": "i18n:christmasGift.clue.work_ledger"
+  },
+  {
+   "s": "Look into the dark bottom-right corner on Work.",
+   "tag": "i18n:christmasGift.clue.work_rafter"
+  },
+  {
+   "s": "All of today's gifts have been revealed or found.",
+   "tag": "i18n:christmasGift.compassAllDone"
+  },
+  {
+   "s": "Buy Hint",
+   "tag": "i18n:christmasGift.compassBtn"
+  },
+  {
+   "s": "Reveals which page hides 1 of your unfound gifts today.",
+   "tag": "i18n:christmasGift.compassDesc"
+  },
+  {
+   "s": "Elf's Compass",
+   "tag": "i18n:christmasGift.compassTitle"
+  },
+  {
+   "s": "Hard",
+   "tag": "i18n:christmasGift.diff.hard"
+  },
+  {
+   "s": "Moderate",
+   "tag": "i18n:christmasGift.diff.moderate"
+  },
+  {
+   "s": "Very Hard",
+   "tag": "i18n:christmasGift.diff.very_hard"
+  },
+  {
+   "s": "+8% Yule Elixir (24h)",
+   "tag": "i18n:christmasGift.elixirBonus"
+  },
+  {
+   "s": "Ends in {time}",
+   "tag": "i18n:christmasGift.endsIn"
+  },
+  {
+   "s": "Today: {found}/3 · Total: {total}",
+   "tag": "i18n:christmasGift.foundProgress"
+  },
+  {
+   "s": "Hidden Christmas Gift Found!",
+   "tag": "i18n:christmasGift.foundTitle"
+  },
+  {
+   "s": "Go",
+   "tag": "i18n:christmasGift.goToPage"
+  },
+  {
+   "s": "Claim Grand Gift",
+   "tag": "i18n:christmasGift.grandClaimBtn"
+  },
+  {
+   "s": "The first player on the server to find {n} gifts unlocks this Grand Gift for everyone!",
+   "tag": "i18n:christmasGift.grandLockedDesc"
+  },
+  {
+   "s": "1× Silver Chest · 120 Shards · 10 Aging Pts · 24h +15% Elixir · Gold · Yule Celebrant Title",
+   "tag": "i18n:christmasGift.grandRewardsList"
+  },
+  {
+   "s": "Server-Wide Grand Gift",
+   "tag": "i18n:christmasGift.grandTitle"
+  },
+  {
+   "s": "Unlocked for the whole server by {name}!",
+   "tag": "i18n:christmasGift.grandUnlockedBy"
+  },
+  {
+   "s": "Your private progress: {cur}/{max}",
+   "tag": "i18n:christmasGift.grandYourProgress"
+  },
+  {
+   "s": "Christmas Gift Hunt",
+   "tag": "i18n:christmasGift.headerAria"
+  },
+  {
+   "s": "From Christmas Eve to New Year, secret holiday gifts are hidden across the world of Vaelorath!",
+   "tag": "i18n:christmasGift.helpIntro"
+  },
+  {
+   "s": "Every day, 3 hidden gifts appear on 3 different pages across the game.",
+   "tag": "i18n:christmasGift.helpRule1"
+  },
+  {
+   "s": "Hiding spots are unique for every player and range from moderate to very hard to spot.",
+   "tag": "i18n:christmasGift.helpRule2"
+  },
+  {
+   "s": "There is no leaderboard and nobody sees how many gifts you have found — it is your own private hunt.",
+   "tag": "i18n:christmasGift.helpRule3"
+  },
+  {
+   "s": "Every gift grants Gold, Arcane Shards, Beast Aging Points, Adventure Points, and the hardest gifts even have a chance for a 24h Yule Elixir.",
+   "tag": "i18n:christmasGift.helpRule4"
+  },
+  {
+   "s": "Collect total gifts to unlock personal milestones (Iron Chest, Yule Seeker title, 24h Elixir, and the permanent Yule Starlight frame).",
+   "tag": "i18n:christmasGift.helpRule5"
+  },
+  {
+   "s": "The first player on the server to find 9 gifts unlocks the Server-Wide Grand Gift for everyone (Silver Chest, 120 Shards, 10 Aging Pts, 24h +15% Elixir, Gold, and Title)!",
+   "tag": "i18n:christmasGift.helpRule6"
+  },
+  {
+   "s": "Stuck searching? The Elf's Compass (3 💎) reveals which page hides one of your unfound gifts today.",
+   "tag": "i18n:christmasGift.helpRule7"
+  },
+  {
+   "s": "How Christmas Gift Hunt Works",
+   "tag": "i18n:christmasGift.helpTitle"
+  },
+  {
+   "s": "{n} gifts",
+   "tag": "i18n:christmasGift.milestoneReq"
+  },
+  {
+   "s": "Personal Milestones",
+   "tag": "i18n:christmasGift.milestonesTitle"
+  },
+  {
+   "s": "FIRST TO 9 GIFTS! You unlocked the Server-Wide Grand Gift for everyone and earned the Yule Pioneer title!",
+   "tag": "i18n:christmasGift.pioneerUnlockedToast"
+  },
+  {
+   "s": "Here is exactly how each hidden gift looks on the pages (hover to reveal glow):",
+   "tag": "i18n:christmasGift.previewHint"
+  },
+  {
+   "s": "Help / Codex",
+   "tag": "i18n:christmasGift.route./help"
+  },
+  {
+   "s": "Hero",
+   "tag": "i18n:christmasGift.route./hero"
+  },
+  {
+   "s": "Battle Logs",
+   "tag": "i18n:christmasGift.route./logs"
+  },
+  {
+   "s": "World Map",
+   "tag": "i18n:christmasGift.route./map"
+  },
+  {
+   "s": "Merchant & Forge",
+   "tag": "i18n:christmasGift.route./merchant"
+  },
+  {
+   "s": "Stables",
+   "tag": "i18n:christmasGift.route./stables"
+  },
+  {
+   "s": "Tavern",
+   "tag": "i18n:christmasGift.route./tavern"
+  },
+  {
+   "s": "Work",
+   "tag": "i18n:christmasGift.route./work"
+  },
+  {
+   "s": "Hidden Christmas gift",
+   "tag": "i18n:christmasGift.spotAria"
+  },
+  {
+   "s": "Found",
+   "tag": "i18n:christmasGift.statusFound"
+  },
+  {
+   "s": "Hidden",
+   "tag": "i18n:christmasGift.statusHidden"
+  },
+  {
+   "s": "Dec 24 – Jan 1 · Find 3 hidden gifts every day",
+   "tag": "i18n:christmasGift.subtitle"
+  },
+  {
+   "s": "Today's Hunt ({found}/3)",
+   "tag": "i18n:christmasGift.todayTitle"
+  },
+  {
+   "s": "Total found: {total}",
+   "tag": "i18n:christmasGift.totalFound"
+  },
+  {
+   "s": "Accept",
+   "tag": "i18n:clan.accept"
+  },
+  {
+   "s": "Clan announcement...",
+   "tag": "i18n:clan.announcementPlaceholder"
+  },
+  {
+   "s": "Max level",
+   "tag": "i18n:clan.buildingMax"
+  },
+  {
+   "s": "Next level",
+   "tag": "i18n:clan.buildingNext"
+  },
+  {
+   "s": "No messages yet.",
+   "tag": "i18n:clan.chatEmpty"
+  },
+  {
+   "s": "Write a message...",
+   "tag": "i18n:clan.chatPlaceholder"
+  },
+  {
+   "s": "Kick this member from the clan?",
+   "tag": "i18n:clan.confirmKick"
+  },
+  {
+   "s": "Are you sure you want to leave the clan?",
+   "tag": "i18n:clan.confirmLeave"
+  }
+ ]
+}

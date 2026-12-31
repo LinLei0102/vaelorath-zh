@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "s": "Dragon Rewards: Every strike grants Gold & XP. When a dragon falls, the #1 top damage dealer claims the grand trophy — including the 4 exclusive Arcane Dragon Set pieces on Stages V, VIII, XII, and XV!",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Genetics & Beast Care",
+   "tag": "pair:HelpPage:badge"
+  },
+  {
+   "s": "Go to Breeding Pits",
+   "tag": "pair:HelpPage:routeLabel"
+  },
+  {
+   "s": "5. Breeding Pits: Raising from Baby (0m), Juvenile Play, 4 Tempering Pillars & Passport Hub",
+   "tag": "pair:HelpPage:title"
+  },
+  {
+   "s": "Adopt or breed a 0-month baby beast, raise it with Juvenile Play to adulthood (1y 6m), manage all Black Market & Alchemist upgrades from its Passport, and scale GP across generations.",
+   "tag": "pair:HelpPage:summary"
+  },
+  {
+   "s": "9 War Beast Species (each grants 2 hero combat stats): Shadow Wolf (DEX/STR), Ironhide Bear (CON/STR), Ash Wyvern (STR/INT), Frost Panther (DEX/LCK), Obsidian Golem (CON/INT), Blood Hound (STR/LCK), Arcane Basilisk (INT/DEX), Venom Manticore (DEX/CON), Storm Phoenix (INT/LCK). Beasts are acquired exclusively by adopting a 0-month pup, breeding, or buying from the Auction House.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Stage 1 — First Beast vs. Baby Phase (0m to 1y 5m / 0–17m): Your very first adopted War Beast (500 Gold, 500 GP) arrives full-grown at 1y 6m (18m) ready for combat right away! Every subsequent adopted beast and all bred newborns start at 0 months (Baby). You can equip a baby from 0m to earn Tempering from quests and Arena wins, while its combat stats remain inactive until 1y 6m (18m). Between ages 0 and 16 months, play Juvenile Games (🎾 in the Passport, 35 Gold, 1 per new age — via daily aging or ⏳ Aging Points). The first 6 sessions fill 20% Tempering, and EVERY session permanently adds GP-scaled bonus Ferocity & Swiftness above base potential! Normally you can fit up to 9 sessions, or up to 17 sessions with Vial of Slow Embers (+1m/step) for nearly 2× bonus stats!",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Stage 2 — Adulthood at 1 Year & 6 Months (18+ months): At 18 months the beast transforms into its full-grown adult form, activates its full combat stats in battles (Tavern, Dungeons, Arena, World Dragons), and unlocks Breeding at the Altar, Stud Market listing, Gelding (adult males: +12% permanent combat stats!), and Skins.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "4 Pillars of Tempering (0%–100% for beasts raised from 0m): 1) 6 Juvenile Play sessions at ages 0–16m (20% share + permanent bonus stats on every play through 16m!), 2) 15 Tavern quests equipped (30%), 3) 20 Gold trainings (35%), 4) 5 Arena wins equipped (15%). VIP doubles quest/training/arena tempering speed (2x)!",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Aging & Aging Points (⏳): Beasts age +2m/step naturally (+1m/step with Vial of Slow Embers, letting you stack up to 17 Juvenile Play sessions between 0 and 16 months for maximum bonus stats!). You get +2 free Aging Points daily at 00:00 UTC, plus +10 ⏳ + 2 [GEM] + 50 [SHARD] + 250 ⭐ Pass XP on Day 7 of the Daily Streak.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "All-in-One Beast Passport Hub (📜 Passport): Open any beast’s profile to rename, equip, train with Gold (0/20), play Juvenile Games (0/6), age, and use ALL Black Market Artifacts + Moonturn Gender Shift Stone (15 [GEM]), Blood Echo Twin Elixir (25 [GEM]), and Pure-Blood Sigil (15 [GEM]) right from one place! Clan Tag is chosen permanently at birth only.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "GP Inheritance: Offspring inherit Average(Sire GP, Dam GP) + Tempering Bonus (+10 GP when both parents are 100% tempered + up to +8 GP from Clan Breeding Sanctuary!).",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Rare Mutations (max 1 per newborn): Unlocked ONLY when BOTH parents are ${n.beast.mutation.requiredTempering}% tempered! Neither parent mutated (or only 1 mutated): ${Math.round(n.beast.mutation.newChance*100)}% chance for a random rare mutation. Both parents with the SAME mutation: ${Math.round(n.beast.mutation.sameParentsChance*100)}% chance to inherit it + ${Math.round(n.beast.mutation.sameParentsOtherChance*100)}% for a different one. Both parents with DIFFERENT mutations: ${Math.round(n.beast.mutation.differentParentsEachChance*200)}% chance for one of the two + ${Math.round(n.beast.mutation.differentParentsOtherChance*100)}% for a different one. The 4 mutations are: Magma Mutation (+15% all stats & +10% gold), Void Runner (-8% quest time & +10% crit), Aegis Hide (+12% armor & +8% HP), and Blood Frenzy (+10% damage & +6% crit). Exact odds appear in the Breeding Altar, and active mutations are shown in the Beast Passport.",
+   "tag": "pair:HelpPage:bullets"
+  }
+ ]
+}

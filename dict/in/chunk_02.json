@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "Save New Password",
+   "tag": "i18n:auth.confirmReset"
+  },
+  {
+   "s": "Email",
+   "tag": "i18n:auth.email"
+  },
+  {
+   "s": "Forgot password?",
+   "tag": "i18n:auth.forgotPassword"
+  },
+  {
+   "s": "Sign in with Google",
+   "tag": "i18n:auth.google"
+  },
+  {
+   "s": "Have an account? Log in",
+   "tag": "i18n:auth.haveAccount"
+  },
+  {
+   "s": "Login",
+   "tag": "i18n:auth.login"
+  },
+  {
+   "s": "Logout",
+   "tag": "i18n:auth.logout"
+  },
+  {
+   "s": "New password (min. 6 chars)",
+   "tag": "i18n:auth.newPassword"
+  },
+  {
+   "s": "No account? Register",
+   "tag": "i18n:auth.noAccount"
+  },
+  {
+   "s": "Password",
+   "tag": "i18n:auth.password"
+  },
+  {
+   "s": "Beast Breeding",
+   "tag": "i18n:auth.perkBeasts"
+  },
+  {
+   "s": "Clan Wars",
+   "tag": "i18n:auth.perkClans"
+  },
+  {
+   "s": "Arena & Dungeons",
+   "tag": "i18n:auth.perkPvp"
+  },
+  {
+   "s": "Register",
+   "tag": "i18n:auth.register"
+  },
+  {
+   "s": "Password updated successfully.",
+   "tag": "i18n:auth.resetDone"
+  },
+  {
+   "s": "Reset Password",
+   "tag": "i18n:auth.resetPasswordTitle"
+  },
+  {
+   "s": "Password reset link sent.",
+   "tag": "i18n:auth.resetSent"
+  },
+  {
+   "s": "Reset token",
+   "tag": "i18n:auth.resetToken"
+  },
+  {
+   "s": "Send",
+   "tag": "i18n:auth.sendReset"
+  },
+  {
+   "s": "Send Reset Link",
+   "tag": "i18n:auth.sendResetLink"
+  },
+  {
+   "s": "I confirm I am 16+ and accept the",
+   "tag": "i18n:auth.terms16"
+  },
+  {
+   "s": "Hero name",
+   "tag": "i18n:auth.username"
+  },
+  {
+   "s": "Blood Knight (F)",
+   "tag": "i18n:avatar.blood_knight_f"
+  },
+  {
+   "s": "Blood Knight (M)",
+   "tag": "i18n:avatar.blood_knight_m"
+  },
+  {
+   "s": "Battle-hardened warrior in heavy plate wielding raw martial power.",
+   "tag": "i18n:avatar.desc.blood_knight"
+  },
+  {
+   "s": "Master of ancient eldritch runes possessing devastating arcane power.",
+   "tag": "i18n:avatar.desc.runebinder"
+  },
+  {
+   "s": "Deadly assassin striking from darkness with swift, critical strikes.",
+   "tag": "i18n:avatar.desc.shadow_stalker"
+  },
+  {
+   "s": "Runebinder (F)",
+   "tag": "i18n:avatar.runebinder_f"
+  },
+  {
+   "s": "Runebinder (M)",
+   "tag": "i18n:avatar.runebinder_m"
+  },
+  {
+   "s": "Shadow Stalker (F)",
+   "tag": "i18n:avatar.shadow_stalker_f"
+  },
+  {
+   "s": "Shadow Stalker (M)",
+   "tag": "i18n:avatar.shadow_stalker_m"
+  },
+  {
+   "s": "This profile belongs to the game developers and does not participate in leaderboards.",
+   "tag": "i18n:badge.superAdminTip"
+  },
+  {
+   "s": "Active Traits & Artifacts",
+   "tag": "i18n:beast.activeEffects"
+  },
+  {
+   "s": "Buy",
+   "tag": "i18n:beast.adoptBtn"
+  },
+  {
+   "s": "Buy War Beast (Gen 1 · 500 GP)",
+   "tag": "i18n:beast.adoptTitle"
+  },
+  {
+   "s": "Hide Adoption",
+   "tag": "i18n:beast.adoptToggleHide"
+  },
+  {
+   "s": "Show Gen-1 Adoption",
+   "tag": "i18n:beast.adoptToggleShow"
+  },
+  {
+   "s": "Aging Points",
+   "tag": "i18n:beast.agingPoints"
+  },
+  {
+   "s": "Stats",
+   "tag": "i18n:beast.allStats"
+  },
+  {
+   "s": "Arena Wins",
+   "tag": "i18n:beast.arenaWins"
+  },
+  {
+   "s": "Baby · no combat stats until 1y 6m",
+   "tag": "i18n:beast.babyNoCombat"
+  },
+  {
+   "s": "Coffer of the Reaper",
+   "tag": "i18n:beast.bm.horn_of_plenty"
+  },
+  {
+   "s": "Mythical chest with gold, diamonds, aging points, and mutagen elixirs!",
+   "tag": "i18n:beast.bm.horn_of_plentyDesc"
+  },
+  {
+   "s": "Rune of the Last Ember",
+   "tag": "i18n:beast.bm.instant_temper"
+  },
+  {
+   "s": "Instantly sets Tempering to 100% for the maximum breeding bonus.",
+   "tag": "i18n:beast.bm.instant_temperDesc"
+  },
+  {
+   "s": "Sands of Ages",
+   "tag": "i18n:beast.bm.morpheus_arms"
+  },
+  {
+   "s": "Allows unlimited aging for a young beast without spending aging points.",
+   "tag": "i18n:beast.bm.morpheus_armsDesc"
+  },
+  {
+   "s": "Bloodheart Stone",
+   "tag": "i18n:beast.bm.philosophers_stone"
+  },
+  {
+   "s": "Grants permanent +10% bonus to this beast's two species combat stats!",
+   "tag": "i18n:beast.bm.philosophers_stoneDesc"
+  },
+  {
+   "s": "Bonewand of the Lineage",
+   "tag": "i18n:beast.bm.vitality_elixir"
+  },
+  {
+   "s": "Grants +2 extra breed slots to max breeds (up to 3 times per beast).",
+   "tag": "i18n:beast.bm.vitality_elixirDesc"
+  },
+  {
+   "s": "Vial of Slow Embers",
+   "tag": "i18n:beast.bm.water_of_youth"
+  },
+  {
+   "s": "Beast ages at half speed (1 month instead of 2). Only for young beasts under 1y 6m.",
+   "tag": "i18n:beast.bm.water_of_youthDesc"
+  },
+  {
+   "s": "Apply",
+   "tag": "i18n:beast.bmApply"
+  },
+  {
+   "s": "Use Blood Diamond items to accelerate tempering, aging, and breeding.",
+   "tag": "i18n:beast.bmSubtitle"
+  },
+  {
+   "s": "War Beast Black Market",
+   "tag": "i18n:beast.bmTitle"
+  },
+  {
+   "s": "New trait unlocked",
+   "tag": "i18n:beast.bmTraitGranted"
+  },
+  {
+   "s": "All Stats",
+   "tag": "i18n:beast.bonusAllStats"
+  },
+  {
+   "s": "Armor",
+   "tag": "i18n:beast.bonusArmor"
+  },
+  {
+   "s": "Crit Chance",
+   "tag": "i18n:beast.bonusCrit"
+  },
+  {
+   "s": "Damage",
+   "tag": "i18n:beast.bonusDamage"
+  },
+  {
+   "s": "Evasion",
+   "tag": "i18n:beast.bonusEvasion"
+  },
+  {
+   "s": "Gold",
+   "tag": "i18n:beast.bonusGold"
+  },
+  {
+   "s": "Max HP",
+   "tag": "i18n:beast.bonusHp"
+  },
+  {
+   "s": "Quest Time",
+   "tag": "i18n:beast.bonusTime"
+  },
+  {
+   "s": "Breeds",
+   "tag": "i18n:beast.breeds"
+  },
+  {
+   "s": "Age Beast",
+   "tag": "i18n:beast.btnAge"
+  },
+  {
+   "s": "Geld Beast",
+   "tag": "i18n:beast.btnGeld"
+  },
+  {
+   "s": "Cancel",
+   "tag": "i18n:beast.cancel"
+  },
+  {
+   "s": "Claim Newborn",
+   "tag": "i18n:beast.claim"
+  },
+  {
+   "s": "Hero Combat Stat Bonuses",
+   "tag": "i18n:beast.combatStatsGranted"
+  },
+  {
+   "s": "Confirm",
+   "tag": "i18n:beast.confirm"
+  },
+  {
+   "s": "Are you sure you want to geld this beast? You will gain +12% hero combat stats, but it will never be able to breed again!",
+   "tag": "i18n:beast.confirmGeld"
+  },
+  {
+   "s": "Dam",
+   "tag": "i18n:beast.dam"
+  },
+  {
+   "s": "Equip",
+   "tag": "i18n:beast.equip"
+  },
+  {
+   "s": "Hero Bonuses When Equipped",
+   "tag": "i18n:beast.equipBonuses"
+  },
+  {
+   "s": "Bonuses at Adulthood (1y 6m)",
+   "tag": "i18n:beast.equipBonusesAdultPreview"
+  },
+  {
+   "s": "Equipped",
+   "tag": "i18n:beast.equipped"
+  },
+  {
+   "s": "Core Essence",
+   "tag": "i18n:beast.essence"
+  },
+  {
+   "s": "Fee",
+   "tag": "i18n:beast.fee"
+  },
+  {
+   "s": "Ferocity",
+   "tag": "i18n:beast.ferocity"
+  },
+  {
+   "s": "All Species",
+   "tag": "i18n:beast.filter.allSpecies"
+  },
+  {
+   "s": "All Genders",
+   "tag": "i18n:beast.filter.genderAll"
+  },
+  {
+   "s": "Min GP",
+   "tag": "i18n:beast.filter.minGp"
+  },
+  {
+   "s": "Min Tempering %",
+   "tag": "i18n:beast.filter.minTempering"
+  },
+  {
+   "s": "No beasts match the selected filters.",
+   "tag": "i18n:beast.filter.noMatch"
+  },
+  {
+   "s": "of",
+   "tag": "i18n:beast.filter.of"
+  },
+  {
+   "s": "Reset Filters",
+   "tag": "i18n:beast.filter.reset"
+  },
+  {
+   "s": "Search by name...",
+   "tag": "i18n:beast.filter.searchName"
+  },
+  {
+   "s": "Showing",
+   "tag": "i18n:beast.filter.showing"
+  },
+  {
+   "s": "Sort by",
+   "tag": "i18n:beast.filter.sortBy"
+  },
+  {
+   "s": "Adults (≥18 mo.)",
+   "tag": "i18n:beast.filter.statusAdult"
+  },
+  {
+   "s": "All Statuses",
+   "tag": "i18n:beast.filter.statusAll"
+  },
+  {
+   "s": "Ready to Breed",
+   "tag": "i18n:beast.filter.statusBreedable"
+  },
+  {
+   "s": "Gestating",
+   "tag": "i18n:beast.filter.statusGestating"
+  },
+  {
+   "s": "Listed (Stud / Auction)",
+   "tag": "i18n:beast.filter.statusListed"
+  },
+  {
+   "s": "100% Tempered",
+   "tag": "i18n:beast.filter.statusTempered"
+  },
+  {
+   "s": "Young (<18 mo.)",
+   "tag": "i18n:beast.filter.statusYoung"
+  },
+  {
+   "s": "All Traits",
+   "tag": "i18n:beast.filter.traitAll"
+  },
+  {
+   "s": "Gelding grants +12% combat stats to the hero but removes breeding.",
+   "tag": "i18n:beast.geldTooltip"
+  },
+  {
+   "s": "Gelded",
+   "tag": "i18n:beast.gelded"
+  },
+  {
+   "s": "gelding bonus",
+   "tag": "i18n:beast.geldingBonus"
+  },
+  {
+   "s": "Gen",
+   "tag": "i18n:beast.gen"
+  },
+  {
+   "s": "Instant Birth - 5 Gems",
+   "tag": "i18n:beast.instant"
+  },
+  {
+   "s": "Instant Birth (1/day free for VIP)",
+   "tag": "i18n:beast.instantVip"
+  },
+  {
+   "s": "List for Stud",
+   "tag": "i18n:beast.listStud"
+  },
+  {
+   "s": "Listed",
+   "tag": "i18n:beast.listed"
+  },
+  {
+   "s": "mo.",
+   "tag": "i18n:beast.monthsShort"
+  },
+  {
+   "s": "Must be adult (minimum 18 months)",
+   "tag": "i18n:beast.mustBeAdult"
+  },
+  {
+   "s": "Newborn name",
+   "tag": "i18n:beast.namePlaceholder"
+  }
+ ]
+}

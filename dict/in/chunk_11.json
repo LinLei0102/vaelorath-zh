@@ -1,0 +1,420 @@
+{
+ "items": [
+  {
+   "s": "Coming up: Forge → Mount → War Beast → Dungeon Gatekeeper",
+   "tag": "i18n:guide.teaser"
+  },
+  {
+   "s": "my lady",
+   "tag": "i18n:guide.varg.lady"
+  },
+  {
+   "s": "Hold up, rookie. Pick your class and jump into your first 7-second battle.",
+   "tag": "i18n:guide.varg.landing"
+  },
+  {
+   "s": "my lord",
+   "tag": "i18n:guide.varg.lord"
+  },
+  {
+   "s": "Varg the Scarred",
+   "tag": "i18n:guide.varg.name"
+  },
+  {
+   "s": "Earned for your first victory, {lord}: 7 days of VIP, 200 Adventure Points, and 150 Gold — claim it now!",
+   "tag": "i18n:guide.varg.step_1_free_vip.ready"
+  },
+  {
+   "s": "You’ve got coin from your first fight — hit “+” next to your stats and train at least 3 points (your primary stat and Constitution).",
+   "tag": "i18n:guide.varg.step_2_train_stats.go"
+  },
+  {
+   "s": "Now you actually look like a fighter, not dinner. Take your 200 Gold and 10 Shards — next we equip and forge your loot!",
+   "tag": "i18n:guide.varg.step_2_train_stats.ready"
+  },
+  {
+   "s": "First blood in 7 seconds! Start any Tavern mission and claim the fight when the timer hits zero for XP, gold, and your first gear drop.",
+   "tag": "i18n:guide.varg.step_3_first_quest.go"
+  },
+  {
+   "s": "Ha! Still breathing, and with loot to show for it. Claim your 250 Gold and 25 Adventure Points — let’s put that drop to work.",
+   "tag": "i18n:guide.varg.step_3_first_quest.ready"
+  },
+  {
+   "s": "Steel sitting in your backpack won’t save your hide. Click the item in your inventory to equip it — then we’re taking it straight to the anvil.",
+   "tag": "i18n:guide.varg.step_4_equip.go"
+  },
+  {
+   "s": "Hear that tempered steel ring? Take your 300 Gold and 15 Shards — next, we get you off your sore feet.",
+   "tag": "i18n:guide.varg.step_4_equip_forge.ready"
+  },
+  {
+   "s": "Now hit the Blacksmith and forge it to +1. Up to +3 has a 100% success rate — free power with zero risk.",
+   "tag": "i18n:guide.varg.step_4_forge.go"
+  },
+  {
+   "s": "Foot soldiers always arrive last to the loot. Visit the Stables and buy the Field Pony (250 Gold) — it cuts travel time on every quest, and I’ll pay you back with interest.",
+   "tag": "i18n:guide.varg.step_5_buy_mount.go"
+  },
+  {
+   "s": "In the saddle and farming faster already! Grab 350 Gold and 5 Aging Points — now comes my favorite part: the beasts.",
+   "tag": "i18n:guide.varg.step_5_buy_mount.ready"
+  },
+  {
+   "s": "Welcome to my turf — the Breeding Pits. Blades break, but a War Beast at your side turns every fight. Adopt your first beast (500 Gold) and equip it — it arrives full-grown and ready to tear in!",
+   "tag": "i18n:guide.varg.step_6_equip_beast.go"
+  },
+  {
+   "s": "Fine pick, {lord} — I can smell the grit on that bloodline. Claim 400 Gold and a 24h Blood of Ancients (+20% stats)… and brace for the real test.",
+   "tag": "i18n:guide.varg.step_6_equip_beast.ready"
+  },
+  {
+   "s": "You’re geared, mounted, and backed by a War Beast. Step into the Dungeon and drop the Gatekeeper — 100 floors of bosses, relics, and my biggest payout wait behind that door.",
+   "tag": "i18n:guide.varg.step_7_gatekeeper.go"
+  },
+  {
+   "s": "The Gatekeeper is down! You’re no rookie anymore — claim your 10 Bloodstones, 500 Gold, and Rare Item. From here on out, Vaelorath is yours, {lord}!",
+   "tag": "i18n:guide.varg.step_7_gatekeeper.ready"
+  },
+  {
+   "s": "Old Wolf",
+   "tag": "i18n:guide.varg.title"
+  },
+  {
+   "s": "Battle players for Honor and gold. You get 10 free attacks daily plus Hero, Beast, and Clan leaderboards.",
+   "tag": "i18n:help.desc.arena"
+  },
+  {
+   "s": "Adopt your first beast (starts adult at 18m). Play with pups up to 16m for bonus stats, temper to 100%, and breed for higher GP and mutations.",
+   "tag": "i18n:help.desc.breeding"
+  },
+  {
+   "s": "Create or join a clan, donate to upgrade Castle buildings (Gold/XP/HP/GP bonuses), and fight in Clan Wars.",
+   "tag": "i18n:help.desc.clans"
+  },
+  {
+   "s": "Defeat the Elder Gatekeeper to unlock 100 floors and Mythic Dungeons with legendary drops.",
+   "tag": "i18n:help.desc.dungeon"
+  },
+  {
+   "s": "Check the World Map for World Dragon (15 server bosses) and Winter Siege catapult event.",
+   "tag": "i18n:help.desc.events"
+  },
+  {
+   "s": "Upgrade items from +1 to +15 using Arcane Shards. Use a Luck Rune at +5+, and open ⋯ for Reforge and Salvage.",
+   "tag": "i18n:help.desc.forge"
+  },
+  {
+   "s": "Upgrade 5 core stats with gold, equip 8 gear slots, and compare items with colored ▲▼ arrows.",
+   "tag": "i18n:help.desc.hero"
+  },
+  {
+   "s": "Pick quests by duration and AP. Complete daily bounties for bonus gold and Battle Pass XP.",
+   "tag": "i18n:help.desc.tavern"
+  },
+  {
+   "s": "Arena & Leaderboards",
+   "tag": "i18n:help.topic.arena"
+  },
+  {
+   "s": "Breeding & Beasts",
+   "tag": "i18n:help.topic.breeding"
+  },
+  {
+   "s": "Clans & Castle",
+   "tag": "i18n:help.topic.clans"
+  },
+  {
+   "s": "Dungeons",
+   "tag": "i18n:help.topic.dungeon"
+  },
+  {
+   "s": "World Events",
+   "tag": "i18n:help.topic.events"
+  },
+  {
+   "s": "Blacksmith & Reforge",
+   "tag": "i18n:help.topic.forge"
+  },
+  {
+   "s": "Hero & Equipment",
+   "tag": "i18n:help.topic.hero"
+  },
+  {
+   "s": "Tavern & Quests",
+   "tag": "i18n:help.topic.tavern"
+  },
+  {
+   "s": "Active Bonuses",
+   "tag": "i18n:hero.activeBonuses"
+  },
+  {
+   "s": "Adventure Points",
+   "tag": "i18n:hero.ap"
+  },
+  {
+   "s": "Salvage Common/Uncommon",
+   "tag": "i18n:hero.autoSalvage"
+  },
+  {
+   "s": "Active Beast",
+   "tag": "i18n:hero.beast"
+  },
+  {
+   "s": "Other Beasts",
+   "tag": "i18n:hero.beastSwitcher.all"
+  },
+  {
+   "s": "Baby · {months}m",
+   "tag": "i18n:hero.beastSwitcher.babyTag"
+  },
+  {
+   "s": "Equip Beast",
+   "tag": "i18n:hero.beastSwitcher.equip"
+  },
+  {
+   "s": "No matching beasts found.",
+   "tag": "i18n:hero.beastSwitcher.noMatch"
+  },
+  {
+   "s": "Recent Beasts",
+   "tag": "i18n:hero.beastSwitcher.recent"
+  },
+  {
+   "s": "Search by name or species...",
+   "tag": "i18n:hero.beastSwitcher.searchPlaceholder"
+  },
+  {
+   "s": "Swap Beast",
+   "tag": "i18n:hero.beastSwitcher.swap"
+  },
+  {
+   "s": "Quick Beast Switch",
+   "tag": "i18n:hero.beastSwitcher.title"
+  },
+  {
+   "s": "Switch Class",
+   "tag": "i18n:hero.changeClass"
+  },
+  {
+   "s": "Switching gender within your current class is free. Switching to another class costs 25 Gems (purchased points are kept).",
+   "tag": "i18n:hero.changeClassDesc"
+  },
+  {
+   "s": "Switch Class & Gender",
+   "tag": "i18n:hero.changeClassTitle"
+  },
+  {
+   "s": "Class change cost",
+   "tag": "i18n:hero.classChangeCost"
+  },
+  {
+   "s": "Hide title",
+   "tag": "i18n:hero.clearTitle"
+  },
+  {
+   "s": "Change Class",
+   "tag": "i18n:hero.confirmClassChange"
+  },
+  {
+   "s": "Edit",
+   "tag": "i18n:hero.edit"
+  },
+  {
+   "s": "Empty",
+   "tag": "i18n:hero.empty"
+  },
+  {
+   "s": "How to equip gear: click (or tap) any item in your backpack below and press “Equip” to put it on your hero. Equipped items appear in the slots around your hero.",
+   "tag": "i18n:hero.equipGuideHint"
+  },
+  {
+   "s": "Frame unlocked and equipped!",
+   "tag": "i18n:hero.frameBought"
+  },
+  {
+   "s": "Blood Diamonds",
+   "tag": "i18n:hero.gems"
+  },
+  {
+   "s": "HP",
+   "tag": "i18n:hero.hp"
+  },
+  {
+   "s": "Inventory",
+   "tag": "i18n:hero.inventory"
+  },
+  {
+   "s": "Level",
+   "tag": "i18n:hero.level"
+  },
+  {
+   "s": "Requires level {level} to equip this item.",
+   "tag": "i18n:hero.levelReqErr"
+  },
+  {
+   "s": "Hero Options",
+   "tag": "i18n:hero.moreOptions"
+  },
+  {
+   "s": "No titles unlocked yet. Earn them from seasonal events and achievements!",
+   "tag": "i18n:hero.noTitles"
+  },
+  {
+   "s": "Power",
+   "tag": "i18n:hero.power"
+  },
+  {
+   "s": "Promo Code",
+   "tag": "i18n:hero.promoCode"
+  },
+  {
+   "s": "Promo code redeemed!",
+   "tag": "i18n:hero.promoOk"
+  },
+  {
+   "s": "Enter promo code...",
+   "tag": "i18n:hero.promoPlaceholder"
+  },
+  {
+   "s": "Redeem",
+   "tag": "i18n:hero.redeem"
+  },
+  {
+   "s": "Rename Hero",
+   "tag": "i18n:hero.renameHero"
+  },
+  {
+   "s": "Salvage Common",
+   "tag": "i18n:hero.salvageCommon"
+  },
+  {
+   "s": "Saved!",
+   "tag": "i18n:hero.savedOk"
+  },
+  {
+   "s": "Base",
+   "tag": "i18n:hero.statBase"
+  },
+  {
+   "s": "Beast",
+   "tag": "i18n:hero.statBeast"
+  },
+  {
+   "s": "Gear",
+   "tag": "i18n:hero.statEquip"
+  },
+  {
+   "s": "Class/Clan/Elixir",
+   "tag": "i18n:hero.statOther"
+  },
+  {
+   "s": "Attributes",
+   "tag": "i18n:hero.stats"
+  },
+  {
+   "s": "stats",
+   "tag": "i18n:hero.statsBadge"
+  },
+  {
+   "s": "Class",
+   "tag": "i18n:hero.tab.class"
+  },
+  {
+   "s": "Frames",
+   "tag": "i18n:hero.tab.frames"
+  },
+  {
+   "s": "Name",
+   "tag": "i18n:hero.tab.name"
+  },
+  {
+   "s": "Promo",
+   "tag": "i18n:hero.tab.promo"
+  },
+  {
+   "s": "Titles",
+   "tag": "i18n:hero.tab.titles"
+  },
+  {
+   "s": "time",
+   "tag": "i18n:hero.timeBadge"
+  },
+  {
+   "s": "Active title",
+   "tag": "i18n:hero.titleEquipped"
+  },
+  {
+   "s": "XP",
+   "tag": "i18n:hero.xp"
+  },
+  {
+   "s": "At +{lv}: {delta} Power",
+   "tag": "i18n:item.atForgeLevel"
+  },
+  {
+   "s": "Base (+0): {delta} Power",
+   "tag": "i18n:item.baseDelta"
+  },
+  {
+   "s": "Base (+0)",
+   "tag": "i18n:item.compareBase"
+  },
+  {
+   "s": "Current",
+   "tag": "i18n:item.compareCurrent"
+  },
+  {
+   "s": "Dungeon Relic",
+   "tag": "i18n:item.dungeonRelic"
+  },
+  {
+   "s": "{delta} Power",
+   "tag": "i18n:item.powerDelta"
+  },
+  {
+   "s": "Quality (Fortuna)",
+   "tag": "i18n:item.quality"
+  },
+  {
+   "s": "Quality {pct}%",
+   "tag": "i18n:item.qualityBadge"
+  },
+  {
+   "s": "+{n}pc {set}",
+   "tag": "i18n:item.setGained"
+  },
+  {
+   "s": "-{n}pc {set}",
+   "tag": "i18n:item.setLost"
+  },
+  {
+   "s": "Downgrade",
+   "tag": "i18n:item.verdictDowngrade"
+  },
+  {
+   "s": "Sidegrade",
+   "tag": "i18n:item.verdictSidegrade"
+  },
+  {
+   "s": "Better Base",
+   "tag": "i18n:item.verdictUpgradeIfForged"
+  },
+  {
+   "s": "Play Now",
+   "tag": "i18n:landing.playNow"
+  },
+  {
+   "s": "Roll random name",
+   "tag": "i18n:landing.rollName"
+  },
+  {
+   "s": "Data Deletion",
+   "tag": "i18n:legal.dataDeletion"
+  },
+  {
+   "s": "Games Like BattleKnight",
+   "tag": "i18n:legal.guidesBattleknight"
+  }
+ ]
+}

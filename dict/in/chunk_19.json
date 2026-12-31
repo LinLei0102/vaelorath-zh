@@ -1,0 +1,176 @@
+{
+ "items": [
+  {
+   "s": "🎨 Beast Skins & Palette (ADULT beasts 1y 6m+ ONLY): Open \"🎨 Skins & Palette\" in the Breeding Pits to apply a skin to any adult beast for 10 [GEM] (or a voucher) for +5% combat stats & +2% quest gold. Baby beasts cannot wear skins and skins are NEVER inherited! Alongside the 12 official starter coats, players can upload custom hand-drawn or AI-generated JPG/PNG skins for a specific species (250 Gold fee). Approved skins join that species palette and earn the creator +1 [GEM] royalty on every sale; rejected uploads are permanently deleted.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Artifact / Mutagen in Beast Passport",
+   "tag": "pair:HelpPage:headers"
+  },
+  {
+   "s": "Cost",
+   "tag": "pair:HelpPage:headers"
+  },
+  {
+   "s": "Effect on Beast",
+   "tag": "pair:HelpPage:headers"
+  },
+  {
+   "s": "💧 Vial of Slow Embers",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "8 [GEM]",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Ages +1 month instead of +2 — allows up to 17 Juvenile Play sessions (instead of 9) for nearly 2× bonus Ferocity & Swiftness!",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "📦 Coffer of the Reaper",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "12 [GEM]",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Mystery chest: Gold, Gems, Aging Points & chance for mutagen",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "⚧️ Moonturn Stone",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "15 [GEM]",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Flips the selected beast’s gender (♂ Male ↔ ♀ Female)",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "⚗️ Pure-Blood Sigil",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Guarantees max genetic roll on your next breeding",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "❤️ Bonewand of the Lineage",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "20 [GEM]",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Adds +2 max breeds to the beast (up to 3 times per beast)",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "🧬 Blood Echo (Twins)",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "25 [GEM]",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Next birth yields 2 sibling baby beasts",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "⏳ Sands of Ages",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Unlimited free manual aging without spending Aging Points (⏳)",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "❤️‍🔥 Bloodheart Stone",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "30 [GEM]",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Permanent +10% bonus to this beast’s two species combat stats",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "🔥 Rune of the Last Ember",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "50 [GEM]",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Instantly raises the selected beast’s Tempering to 100%",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "PvP, Mail & Clans",
+   "tag": "pair:HelpPage:badge"
+  },
+  {
+   "s": "Go to Arena",
+   "tag": "pair:HelpPage:routeLabel"
+  },
+  {
+   "s": "6. Coliseum (Arena), Royal Mail & Revenge, and Clan Fortresses",
+   "tag": "pair:HelpPage:title"
+  },
+  {
+   "s": "Fight for Honor and Gold in the Arena, track attackers via Royal Mail with 1-click Revenge, inspect public Clan Profiles, and build a 60-level Clan Castle.",
+   "tag": "pair:HelpPage:summary"
+  },
+  {
+   "s": "Coliseum (PvP Arena) & Balanced Ladder: You get 10 free attacks daily (1 [GEM] afterwards). Each hero level has a natural Honor bracket (1000 + (Level - 1) × 35). Bots grant modest Honor with diminishing returns above your level bracket, while climbing higher summons high-level Elite Arena Gatekeepers.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "In-Game Alerts & Royal Mail (1-Click Revenge!): Whenever someone attacks you (even while offline!), you receive a prominent In-Game Alert Banner and a detailed report in Royal Mail. Click \"⚔️ Revenge in Arena!\" to pin the attacker at the top of your Arena list!",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Clan Leaderboard & Public Clan Profiles: Browse the Clan Leaderboard in Clans or Arena Hall of Fame. Clicking any clan (or any player’s Clan Badge) opens the Public Clan Profile showing all clan members, their roles, castle buildings, and war history.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Applications, Leader & Co-Leaders: Players can join a clan ONLY when approved (or invited) by the 👑 Leader or a promoted ⚜️ Co-Leader. All members can donate to the treasury, while only the Leader and Co-Leaders can upgrade castle buildings.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Daily Castle Blessing & 24h Clan Wars: Every clan member can claim a Daily Castle Blessing once per day (+Gold, +Adventure Points, and +5 Clan Honor scaling with total castle upgrades X/60). In 24-hour Clan Wars, the winner earns +75 Honor and plunders 15% of the losing clan’s treasury (up to 50,000 Gold). Each participant may strike each rival up to 3 times (5h cooldown per target).",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Equalized War Lineups (Fair Roster Matching): When two clans of different sizes go to war, both sides are equalized to the smaller clan’s member count. The smaller clan locks immediately, while the larger clan’s Leader or Co-Leader has a 2-hour warm-up window to pick their fighters. Confirming starts the full 24h war immediately; if the warm-up expires without a manual pick, the server automatically selects the highest-level members.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Rally Strikes (Inactive-Teammate Catch-Up): After 4 hours of combat, if your clan is strictly trailing in both war score and total attacks and has inactive (or fewer active) fighters in its lineup, active fighters unlock Rally Strikes — up to +3 bonus strikes per target (6 max) with a shorter 2h cooldown. The instant inactive teammates join and close the deficit or the score ties, Rally Strikes turn off automatically so no unfair lead can be gained.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "VIP & Web App",
+   "tag": "pair:HelpPage:badge"
+  },
+  {
+   "s": "Go to Treasury",
+   "tag": "pair:HelpPage:routeLabel"
+  },
+  {
+   "s": "7. VIP Blood Pact (14 Days), Closed-Browser Push Notifications (PWA) & Quick Controls",
+   "tag": "pair:HelpPage:title"
+  }
+ ]
+}

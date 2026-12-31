@@ -1,0 +1,420 @@
+{
+ "items": [
+  {
+   "s": "No promo codes created yet.",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Uses:",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Until:",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Grant to Player",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Activate ${o.code} for a player (marks code as used + sends in-game mail)",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Hero username, email, or UID...",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Activate & Send",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Accounts that redeemed ${o.code} (${pe.length})",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "No accounts have redeemed this code yet.",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Guest Funnel & Drop-off Tracking",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Tracks how many visitors started as Guests, how many converted to registered accounts, and the exact Starter Guide step where guests drop off.",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Total Guest Starts",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Converted to Account",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Dropped / Expired",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Active Guests Now",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Starter Guide Step",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Active now",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Traffic Sources (UTM / Channels)",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Player Ratings & Feedback",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Loading…",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "No player ratings submitted yet.",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "(no comment)",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "Dragon Event Calendar",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "🗓️ Schedule NEW Season (Dragon 1/15) for these dates",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "🟢 Start (03:00 Sofia):",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "🔴 End (23:59 Sofia):",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "No end date",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "💾 Save for current season",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "🕵️‍♂️ Shadow",
+   "tag": "tern:AdminDashboard"
+  },
+  {
+   "s": "✓ Interactive spotlight guides reset! You can also replay any page tour via the \"?\" button in the top bar.",
+   "tag": "tern:HelpPage"
+  },
+  {
+   "s": "Vaelorath Codex & Game Encyclopedia",
+   "tag": "tern:HelpPage"
+  },
+  {
+   "s": "Complete reference guide with exact combat formulas, loot tables, beast genetics, dungeons, and PvP.",
+   "tag": "tern:HelpPage"
+  },
+  {
+   "s": "Reset Interactive Page Tours (?)",
+   "tag": "tern:HelpPage"
+  },
+  {
+   "s": "Quick Start: 5 Key Steps for a Powerful Hero",
+   "tag": "tern:HelpPage"
+  },
+  {
+   "s": "Search the Codex (e.g. intelligence, mythic, tempering, gelding, dragon, VIP, PWA)...",
+   "tag": "tern:HelpPage"
+  },
+  {
+   "s": "No codex sections matched your search. Try another keyword.",
+   "tag": "tern:HelpPage"
+  },
+  {
+   "s": "Pro Tip:",
+   "tag": "tern:HelpPage"
+  },
+  {
+   "s": "Your guest session expired after 16 hours and progress was cleared. You can start a new hero or log in to your account.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "All species",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Only JPG and PNG files are allowed.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Original file cannot exceed 12 MB.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Failed to load image.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Your browser does not support image processing.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Skins can only be applied to adult beasts (1y 6m+).",
+   "tag": "tern:index"
+  },
+  {
+   "s": "🎨 Skin \"${Q.nameEn}\" applied to ${P.name}! (+5% stats, +2% gold)",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Enter a name (at least 3 chars).",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Upload a JPG or PNG skin image.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "✅ Skin submitted for ${rn(V,!1)}! Once approved, it joins that species' palette and earns you +1 [GEM] per sale.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Beast Skins & Palette",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Species Palette",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Upload Skin (JPG/PNG)",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Select adult beast:",
+   "tag": "tern:index"
+  },
+  {
+   "s": "No beasts yet. Browse by species:",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Baby — locked",
+   "tag": "tern:index"
+  },
+  {
+   "s": "No skin",
+   "tag": "tern:index"
+  },
+  {
+   "s": "🔒 Adult beasts only (1y 6m+)",
+   "tag": "tern:index"
+  },
+  {
+   "s": "${P.name} is still a baby (${P.ageMonths??0} mo). Skins can only be applied to adult beasts (1y 6m / 18+ months).",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Loading palette...",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Community Skins for ${rn(J,!1)}",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Upload skin for this species",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Sold Out",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Official Starter Coats (all adult species)",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Your Skin",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Change Image",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Choose JPG / PNG",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Upload any hand-drawn or AI-generated JPG/PNG image. Auto-cropped to 512×512. Approved skins join that species palette; rejected ones are permanently deleted.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Target adult beast species:",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Skin Name (BG) *",
+   "tag": "tern:index"
+  },
+  {
+   "s": "e.g. Moon Guardian",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Name (EN, optional)",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Adult beasts only (1y 6m+).",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Rejected or inappropriate submissions are permanently deleted.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "I confirm this artwork does not infringe third-party rights, grant Vaelorath a license to use it in-game, and accept the operator’s right to reject or delete it without refunding the gold fee.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Submit for Approval",
+   "tag": "tern:index"
+  },
+  {
+   "s": "My Submissions:",
+   "tag": "tern:index"
+  },
+  {
+   "s": "⏳ Pending",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Requires Level",
+   "tag": "tern:index"
+  },
+  {
+   "s": "⚔️ Vaelorath Notifications Active!",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Log in",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Already registered? Log in",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Log In to Existing Account",
+   "tag": "tern:index"
+  },
+  {
+   "s": "If you already have a Vaelorath account, sign in here. (Your temporary guest progress will not merge into an existing account.)",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Signing in...",
+   "tag": "tern:index"
+  },
+  {
+   "s": "This Google account is already linked to an existing hero! Pick another Google account or email to save this guest progress, or use the red top-left button to log into your existing account.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "This email is already registered! Use a different email to save this guest hero, or log into your existing account via the red top-left button.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Google sign-in popup was closed.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Password must be at least 6 characters.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Please enter a valid email address.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Failed to save progress. Please try again.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Please tick the box confirming you are 16+ and accept the Terms of Service.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "SAVE YOUR HERO’S PROGRESS",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Create your profile with Google or Email & Password to save your hero, gold, gear, and War Beast!",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Expires in",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Linking Google...",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Save with Google Account",
+   "tag": "tern:index"
+  },
+  {
+   "s": "or with Email & Password",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Your email address",
+   "tag": "tern:index"
+  },
+  {
+   "s": "New password (min 6 chars)",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Referral code (optional)",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Saving account...",
+   "tag": "tern:index"
+  },
+  {
+   "s": "🔒 Create Account & Save Hero",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Your exact current guest progress will be linked 1:1 to your new account.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Failed to record acceptance.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Updated Terms & Policies",
+   "tag": "tern:index"
+  }
+ ]
+}

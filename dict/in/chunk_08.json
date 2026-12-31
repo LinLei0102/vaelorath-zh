@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "Essential Only",
+   "tag": "i18n:cookie.decline"
+  },
+  {
+   "s": "We use cookies and local storage for authentication, preferences, and telemetry.",
+   "tag": "i18n:cookie.message"
+  },
+  {
+   "s": "Claim Reward",
+   "tag": "i18n:daily.claim"
+  },
+  {
+   "s": "Claimed",
+   "tag": "i18n:daily.claimed"
+  },
+  {
+   "s": "Today’s reward has been claimed!",
+   "tag": "i18n:daily.claimedToday"
+  },
+  {
+   "s": "Day",
+   "tag": "i18n:daily.day"
+  },
+  {
+   "s": "+{n}% Elixir",
+   "tag": "i18n:daily.elixir"
+  },
+  {
+   "s": "Jackpot",
+   "tag": "i18n:daily.jackpot"
+  },
+  {
+   "s": "Daily Streak",
+   "tag": "i18n:daily.openBtn"
+  },
+  {
+   "s": "+50 Adventure Points",
+   "tag": "i18n:daily.reward.ap"
+  },
+  {
+   "s": "24h +10% All Stats Elixir",
+   "tag": "i18n:daily.reward.elixir"
+  },
+  {
+   "s": "2 💎 Gems + 10 ⏳ Aging Points + 50 🔮 Shards + 250 ⭐ Experience",
+   "tag": "i18n:daily.reward.jackpot"
+  },
+  {
+   "s": "Arcane Shards",
+   "tag": "i18n:daily.reward.shards"
+  },
+  {
+   "s": "Return every UTC day for escalating rewards.",
+   "tag": "i18n:daily.subtitle"
+  },
+  {
+   "s": "Daily Bloodline Ritual",
+   "tag": "i18n:daily.title"
+  },
+  {
+   "s": "Active (No Time Limit)",
+   "tag": "i18n:dragonEvent.activeUnlimited"
+  },
+  {
+   "s": "Strike World Dragon",
+   "tag": "i18n:dragonEvent.attack"
+  },
+  {
+   "s": "Bonus Diamonds",
+   "tag": "i18n:dragonEvent.bonusGems"
+  },
+  {
+   "s": "Strike Now",
+   "tag": "i18n:dragonEvent.bypass"
+  },
+  {
+   "s": "Won",
+   "tag": "i18n:dragonEvent.claimed"
+  },
+  {
+   "s": "The united heroes of Vaelorath shattered Eliodracor’s curse for this season!",
+   "tag": "i18n:dragonEvent.conqueredBody"
+  },
+  {
+   "s": "All 15 World Dragons Vanquished!",
+   "tag": "i18n:dragonEvent.conqueredTitle"
+  },
+  {
+   "s": "Raid Cooldown (3h between strikes)",
+   "tag": "i18n:dragonEvent.cooldownTitle"
+  },
+  {
+   "s": "Dragon Level",
+   "tag": "i18n:dragonEvent.dragonLevel"
+  },
+  {
+   "s": "Dragon Power",
+   "tag": "i18n:dragonEvent.dragonPower"
+  },
+  {
+   "s": "#1 Top Damage Reward",
+   "tag": "i18n:dragonEvent.guaranteedTrophy"
+  },
+  {
+   "s": "No raid damage dealt yet in this season.",
+   "tag": "i18n:dragonEvent.leaderboardEmpty"
+  },
+  {
+   "s": "Live Damage Ranking on this Dragon (#1 wins trophy)",
+   "tag": "i18n:dragonEvent.liveDamageTitle"
+  },
+  {
+   "s": "Stage",
+   "tag": "i18n:dragonEvent.locked"
+  },
+  {
+   "s": "No hero has struck this dragon yet — claim the #1 spot!",
+   "tag": "i18n:dragonEvent.noDamageYet"
+  },
+  {
+   "s": "Season",
+   "tag": "i18n:dragonEvent.season"
+  },
+  {
+   "s": "2 Pieces: +22 Constitution & +10% Constitution",
+   "tag": "i18n:dragonEvent.setBonus2"
+  },
+  {
+   "s": "4 Pieces: +20% Arcane Shield (HP)",
+   "tag": "i18n:dragonEvent.setBonus4"
+  },
+  {
+   "s": "Arcane Dragon Set (4 Pieces)",
+   "tag": "i18n:dragonEvent.setTitle"
+  },
+  {
+   "s": "Slain World Dragons This Season",
+   "tag": "i18n:dragonEvent.slainHistoryTitle"
+  },
+  {
+   "s": "Realm-wide Group World Boss: all heroes unite! Attack every 3 hours — the #1 damage dealer on each dragon wins its Grand Reward!",
+   "tag": "i18n:dragonEvent.subtitle"
+  },
+  {
+   "s": "World Raid (15)",
+   "tag": "i18n:dragonEvent.tabBattle"
+  },
+  {
+   "s": "Top Damage (Season)",
+   "tag": "i18n:dragonEvent.tabLeaderboard"
+  },
+  {
+   "s": "Rewards & Chronicle",
+   "tag": "i18n:dragonEvent.tabRewards"
+  },
+  {
+   "s": "Dragon Storm · Mount Ildorn",
+   "tag": "i18n:dragonEvent.title"
+  },
+  {
+   "s": "All real players chip away at each dragon’s shared global HP (attack every 3h). When the dragon falls, the #1 Top Damage Dealer wins the Grand Reward!",
+   "tag": "i18n:dragonEvent.topDamageRule"
+  },
+  {
+   "s": "Boss Level",
+   "tag": "i18n:dungeon.bossLevel"
+  },
+  {
+   "s": "Boss Power",
+   "tag": "i18n:dungeon.bossPower"
+  },
+  {
+   "s": "Bypass Cooldown (2 Gems)",
+   "tag": "i18n:dungeon.bypass"
+  },
+  {
+   "s": "Challenge",
+   "tag": "i18n:dungeon.challenge"
+  },
+  {
+   "s": "All floors conquered!",
+   "tag": "i18n:dungeon.conquered"
+  },
+  {
+   "s": "Recovery Cooldown",
+   "tag": "i18n:dungeon.cooldown"
+  },
+  {
+   "s": "Enter Boss Chamber",
+   "tag": "i18n:dungeon.enterChamber"
+  },
+  {
+   "s": "Floor",
+   "tag": "i18n:dungeon.floor"
+  },
+  {
+   "s": "Gate",
+   "tag": "i18n:dungeon.gatekeeperBadge"
+  },
+  {
+   "s": "\"Halt, wanderer! None descend into the abyss below before crossing blades with the old Gatekeeper. Prove your worth!\"",
+   "tag": "i18n:dungeon.gatekeeperQuote"
+  },
+  {
+   "s": "Milestone Boss: 100% Guaranteed Rare/Epic/Mythic Gear + Arcane Shards!",
+   "tag": "i18n:dungeon.milestoneBadge"
+  },
+  {
+   "s": "Mythic Dungeon (Hardcore)",
+   "tag": "i18n:dungeon.mythicTitle"
+  },
+  {
+   "s": "Victory Rewards",
+   "tag": "i18n:dungeon.rewards"
+  },
+  {
+   "s": "The Abyssal Dungeon",
+   "tag": "i18n:dungeon.title"
+  },
+  {
+   "s": "Your Power",
+   "tag": "i18n:dungeon.yourPower"
+  },
+  {
+   "s": "Account is not linked to Google or email yet.",
+   "tag": "i18n:err.E_ACCOUNT_NOT_LINKED"
+  },
+  {
+   "s": "Already claimed.",
+   "tag": "i18n:err.E_ALREADY_CLAIMED"
+  },
+  {
+   "s": "You already attacked this player. Wait a bit.",
+   "tag": "i18n:err.E_ARENA_COOLDOWN"
+  },
+  {
+   "s": "Account is disabled.",
+   "tag": "i18n:err.E_AUTH_ACCOUNT_DISABLED"
+  },
+  {
+   "s": "Invalid email or password.",
+   "tag": "i18n:err.E_AUTH_BAD_CREDENTIALS"
+  },
+  {
+   "s": "This email is already registered.",
+   "tag": "i18n:err.E_AUTH_EMAIL_TAKEN"
+  },
+  {
+   "s": "Invalid Google account or token.",
+   "tag": "i18n:err.E_AUTH_GOOGLE_INVALID"
+  },
+  {
+   "s": "This Google account is linked to another profile.",
+   "tag": "i18n:err.E_AUTH_GOOGLE_TAKEN"
+  },
+  {
+   "s": "Google sign-in is not configured.",
+   "tag": "i18n:err.E_AUTH_GOOGLE_UNCONFIGURED"
+  },
+  {
+   "s": "Google email is not verified.",
+   "tag": "i18n:err.E_AUTH_GOOGLE_UNVERIFIED"
+  },
+  {
+   "s": "Invalid email address.",
+   "tag": "i18n:err.E_AUTH_INVALID_EMAIL"
+  },
+  {
+   "s": "Account has no email address.",
+   "tag": "i18n:err.E_AUTH_NO_EMAIL"
+  },
+  {
+   "s": "No active guest session.",
+   "tag": "i18n:err.E_AUTH_NO_GUEST"
+  },
+  {
+   "s": "Invalid or expired link.",
+   "tag": "i18n:err.E_AUTH_TOKEN_INVALID"
+  },
+  {
+   "s": "Token is missing.",
+   "tag": "i18n:err.E_AUTH_TOKEN_MISSING"
+  },
+  {
+   "s": "Password must be 6–128 characters.",
+   "tag": "i18n:err.E_AUTH_WEAK_PASSWORD"
+  },
+  {
+   "s": "Account is suspended.",
+   "tag": "i18n:err.E_BANNED"
+  },
+  {
+   "s": "This item only works on young beasts under 1y 6m.",
+   "tag": "i18n:err.E_BEAST_ALREADY_ADULT"
+  },
+  {
+   "s": "Beast is already a baby.",
+   "tag": "i18n:err.E_BEAST_ALREADY_BABY"
+  },
+  {
+   "s": "Beast already played at this age.",
+   "tag": "i18n:err.E_BEAST_ALREADY_PLAYED"
+  },
+  {
+   "s": "Gelded beasts cannot breed.",
+   "tag": "i18n:err.E_BEAST_GELDED"
+  },
+  {
+   "s": "Remove the beast from Market/Auction first.",
+   "tag": "i18n:err.E_BEAST_LISTED"
+  },
+  {
+   "s": "Name must be 2–20 characters.",
+   "tag": "i18n:err.E_BEAST_NAME_INVALID"
+  },
+  {
+   "s": "Beast must be at least 18 months old.",
+   "tag": "i18n:err.E_BEAST_NOT_ADULT"
+  },
+  {
+   "s": "Beast not found.",
+   "tag": "i18n:err.E_BEAST_NOT_FOUND"
+  },
+  {
+   "s": "You already own the Royal Pass this season.",
+   "tag": "i18n:err.E_BP_ALREADY_PREMIUM"
+  },
+  {
+   "s": "Invalid pass tier.",
+   "tag": "i18n:err.E_BP_INVALID_TIER"
+  },
+  {
+   "s": "You are already at max tier (20).",
+   "tag": "i18n:err.E_BP_MAX_TIER"
+  },
+  {
+   "s": "No rewards ready to claim.",
+   "tag": "i18n:err.E_BP_NO_REWARDS"
+  },
+  {
+   "s": "Royal Pass required.",
+   "tag": "i18n:err.E_BP_PREMIUM_REQUIRED"
+  },
+  {
+   "s": "You have not reached this tier yet.",
+   "tag": "i18n:err.E_BP_TIER_LOCKED"
+  },
+  {
+   "s": "Clan action cannot be completed.",
+   "tag": "i18n:err.E_CLAN_ACTION_FAILED"
+  },
+  {
+   "s": "You are already in a clan.",
+   "tag": "i18n:err.E_CLAN_ALREADY_IN"
+  },
+  {
+   "s": "Building is already at max level.",
+   "tag": "i18n:err.E_CLAN_BUILDING_MAX"
+  },
+  {
+   "s": "Message cannot be empty.",
+   "tag": "i18n:err.E_CLAN_CHAT_EMPTY"
+  },
+  {
+   "s": "Clan is full.",
+   "tag": "i18n:err.E_CLAN_FULL"
+  },
+  {
+   "s": "An active invite or application already exists.",
+   "tag": "i18n:err.E_CLAN_INVITE_EXISTS"
+  },
+  {
+   "s": "Leader must transfer leadership or disband the clan.",
+   "tag": "i18n:err.E_CLAN_LEADER_CANNOT_LEAVE"
+  },
+  {
+   "s": "Your level is too low for this clan.",
+   "tag": "i18n:err.E_CLAN_LEVEL_TOO_LOW"
+  },
+  {
+   "s": "Invalid clan name (3–24 characters).",
+   "tag": "i18n:err.E_CLAN_NAME_INVALID"
+  },
+  {
+   "s": "Clan not found.",
+   "tag": "i18n:err.E_CLAN_NOT_FOUND"
+  },
+  {
+   "s": "Insufficient clan rank for this action.",
+   "tag": "i18n:err.E_CLAN_PERMISSION"
+  },
+  {
+   "s": "You must belong to a clan.",
+   "tag": "i18n:err.E_CLAN_REQUIRED"
+  },
+  {
+   "s": "Clan Tag can only be chosen at birth and cannot be changed later.",
+   "tag": "i18n:err.E_CLAN_TAG_BIRTH_ONLY"
+  },
+  {
+   "s": "Not enough funds in clan treasury.",
+   "tag": "i18n:err.E_CLAN_TREASURY_LOW"
+  },
+  {
+   "s": "You already claimed today's Castle Blessing.",
+   "tag": "i18n:err.E_CLAN_TRIBUTE_CLAIMED"
+  },
+  {
+   "s": "Your clan is already in an active war.",
+   "tag": "i18n:err.E_CLAN_WAR_ALREADY_ACTIVE"
+  },
+  {
+   "s": "The 24-hour Clan War has ended and been resolved!",
+   "tag": "i18n:err.E_CLAN_WAR_ENDED"
+  },
+  {
+   "s": "That player is not a member of the rival clan.",
+   "tag": "i18n:err.E_CLAN_WAR_INVALID_TARGET"
+  },
+  {
+   "s": "The war lineup is already locked.",
+   "tag": "i18n:err.E_CLAN_WAR_LINEUP_ALREADY_LOCKED"
+  },
+  {
+   "s": "Invalid war lineup selection.",
+   "tag": "i18n:err.E_CLAN_WAR_LINEUP_INVALID"
+  },
+  {
+   "s": "Your clan is not selecting a lineup for this war.",
+   "tag": "i18n:err.E_CLAN_WAR_LINEUP_NOT_PENDING"
+  },
+  {
+   "s": "This war is still in lineup warm-up.",
+   "tag": "i18n:err.E_CLAN_WAR_LINEUP_PENDING"
+  },
+  {
+   "s": "There is no active Clan War.",
+   "tag": "i18n:err.E_CLAN_WAR_NOT_ACTIVE"
+  }
+ ]
+}

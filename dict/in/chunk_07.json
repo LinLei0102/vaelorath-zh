@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "Transfer clan leadership to this member?",
+   "tag": "i18n:clan.confirmTransfer"
+  },
+  {
+   "s": "Copied!",
+   "tag": "i18n:clan.copied"
+  },
+  {
+   "s": "Create Clan",
+   "tag": "i18n:clan.create"
+  },
+  {
+   "s": "New Clan",
+   "tag": "i18n:clan.createTitle"
+  },
+  {
+   "s": "Demote",
+   "tag": "i18n:clan.demote"
+  },
+  {
+   "s": "Donate",
+   "tag": "i18n:clan.donate"
+  },
+  {
+   "s": "View Clan",
+   "tag": "i18n:clan.inspect"
+  },
+  {
+   "s": "Invite to Clan",
+   "tag": "i18n:clan.invitePlayer"
+  },
+  {
+   "s": "Kick",
+   "tag": "i18n:clan.kick"
+  },
+  {
+   "s": "Leave Clan",
+   "tag": "i18n:clan.leave"
+  },
+  {
+   "s": "Clan motto...",
+   "tag": "i18n:clan.mottoPlaceholder"
+  },
+  {
+   "s": "Clan name",
+   "tag": "i18n:clan.namePlaceholder"
+  },
+  {
+   "s": "No pending applications.",
+   "tag": "i18n:clan.noApps"
+  },
+  {
+   "s": "No clans found.",
+   "tag": "i18n:clan.noClans"
+  },
+  {
+   "s": "Patron",
+   "tag": "i18n:clan.patron"
+  },
+  {
+   "s": "Promote",
+   "tag": "i18n:clan.promote"
+  },
+  {
+   "s": "Recruit",
+   "tag": "i18n:clan.recruit"
+  },
+  {
+   "s": "Recruit link:",
+   "tag": "i18n:clan.recruitLink"
+  },
+  {
+   "s": "Reject",
+   "tag": "i18n:clan.reject"
+  },
+  {
+   "s": "Leader",
+   "tag": "i18n:clan.role.leader"
+  },
+  {
+   "s": "Member",
+   "tag": "i18n:clan.role.member"
+  },
+  {
+   "s": "Officer",
+   "tag": "i18n:clan.role.officer"
+  },
+  {
+   "s": "Search clan...",
+   "tag": "i18n:clan.searchPlaceholder"
+  },
+  {
+   "s": "Settings",
+   "tag": "i18n:clan.settings"
+  },
+  {
+   "s": "Requests",
+   "tag": "i18n:clan.sub.apps"
+  },
+  {
+   "s": "Chat",
+   "tag": "i18n:clan.sub.chat"
+  },
+  {
+   "s": "Members",
+   "tag": "i18n:clan.sub.members"
+  },
+  {
+   "s": "Subtitle (optional)",
+   "tag": "i18n:clan.subtitlePlaceholder"
+  },
+  {
+   "s": "Castle",
+   "tag": "i18n:clan.tab.castle"
+  },
+  {
+   "s": "Wars",
+   "tag": "i18n:clan.tab.wars"
+  },
+  {
+   "s": "Tag (2–5)",
+   "tag": "i18n:clan.tagPlaceholder"
+  },
+  {
+   "s": "Abyssal Violet",
+   "tag": "i18n:clan.theme.abyssal_violet"
+  },
+  {
+   "s": "Crimson Blood",
+   "tag": "i18n:clan.theme.crimson_blood"
+  },
+  {
+   "s": "Emerald Wild",
+   "tag": "i18n:clan.theme.emerald_wild"
+  },
+  {
+   "s": "Gilded Gold",
+   "tag": "i18n:clan.theme.gilded_gold"
+  },
+  {
+   "s": "Glacial Ice",
+   "tag": "i18n:clan.theme.glacial_ice"
+  },
+  {
+   "s": "Transfer Leadership",
+   "tag": "i18n:clan.transfer"
+  },
+  {
+   "s": "Daily Blessing",
+   "tag": "i18n:clan.tribute"
+  },
+  {
+   "s": "Claimed today",
+   "tag": "i18n:clan.tributeClaimed"
+  },
+  {
+   "s": "Received +{gold} Gold, +{ap} AP & +5 Clan Honor!",
+   "tag": "i18n:clan.tributeRewardNotice"
+  },
+  {
+   "s": "Free daily castle reward (1×/day): +{gold} Gold, +{ap} AP & +5 Clan Honor.",
+   "tag": "i18n:clan.tributeTip"
+  },
+  {
+   "s": "Upgrade",
+   "tag": "i18n:clan.upgrade"
+  },
+  {
+   "s": "Active 24-Hour War",
+   "tag": "i18n:clan.war.activeTitle"
+  },
+  {
+   "s": "Used: {used}/{max}",
+   "tag": "i18n:clan.war.attacksUsed"
+  },
+  {
+   "s": "Declare 24h War",
+   "tag": "i18n:clan.war.declareBtn"
+  },
+  {
+   "s": "Draw",
+   "tag": "i18n:clan.war.draw"
+  },
+  {
+   "s": "Time expired",
+   "tag": "i18n:clan.war.ended"
+  },
+  {
+   "s": "Ends in",
+   "tag": "i18n:clan.war.endsIn"
+  },
+  {
+   "s": "Finalize War & Claim Plunder",
+   "tag": "i18n:clan.war.finalize"
+  },
+  {
+   "s": "Completed Wars",
+   "tag": "i18n:clan.war.historyTitle"
+  },
+  {
+   "s": "Auto-pick in {time}",
+   "tag": "i18n:clan.war.lineupAutoIn"
+  },
+  {
+   "s": "Confirm Lineup ({selected}/{size})",
+   "tag": "i18n:clan.war.lineupConfirm"
+  },
+  {
+   "s": "Select exactly {size} fighters for this war. Confirming starts the 24h battle immediately; otherwise the highest-level members are auto-selected when warm-up ends.",
+   "tag": "i18n:clan.war.lineupPickHint"
+  },
+  {
+   "s": "Equalized Lineup ({size}v{size})",
+   "tag": "i18n:clan.war.lineupTitle"
+  },
+  {
+   "s": "Waiting for your Leader or Co-Leader to select {size} fighters (or auto-pick when the timer expires).",
+   "tag": "i18n:clan.war.lineupWaitingLeader"
+  },
+  {
+   "s": "Waiting for the rival clan to select their {size} fighters (or auto-pick when the timer expires).",
+   "tag": "i18n:clan.war.lineupWaitingRival"
+  },
+  {
+   "s": "Defeat",
+   "tag": "i18n:clan.war.loss"
+  },
+  {
+   "s": "3/3 used",
+   "tag": "i18n:clan.war.maxedOut"
+  },
+  {
+   "s": "Only the Leader or an Officer can declare war.",
+   "tag": "i18n:clan.war.officerOnly"
+  },
+  {
+   "s": "Stakes: +75 Honor · up to {gold} Gold (15%)",
+   "tag": "i18n:clan.war.plunderPreview"
+  },
+  {
+   "s": "Up to {max}/target · budget {budget}",
+   "tag": "i18n:clan.war.rallyBadge"
+  },
+  {
+   "s": "Trailing with inactive teammates: active fighters get up to +{bonus} bonus strikes per target (max {max}, {cdHours}h cooldown). Turns off automatically once you catch up or teammates join.",
+   "tag": "i18n:clan.war.rallyDesc"
+  },
+  {
+   "s": "Rally Strikes Active!",
+   "tag": "i18n:clan.war.rallyTitle"
+  },
+  {
+   "s": "Recent War Battles",
+   "tag": "i18n:clan.war.recentBattles"
+  },
+  {
+   "s": "Shield ({time})",
+   "tag": "i18n:clan.war.rematchShield"
+  },
+  {
+   "s": "At War",
+   "tag": "i18n:clan.war.rivalBusy"
+  },
+  {
+   "s": "Rival Members",
+   "tag": "i18n:clan.war.rivalMembers"
+  },
+  {
+   "s": "24h War: every member may attack each rival up to 3 times (5h cooldown per target). The winner earns +75 Honor and plunders 15% of the losing clan’s bank (up to 50,000 Gold).",
+   "tag": "i18n:clan.war.rulesHint"
+  },
+  {
+   "s": "You are not in the selected {size}v{size} lineup for this war (spectator mode).",
+   "tag": "i18n:clan.war.spectatorBanner"
+  },
+  {
+   "s": "Victory",
+   "tag": "i18n:clan.war.win"
+  },
+  {
+   "s": "Blood Knight",
+   "tag": "i18n:class.blood_knight"
+  },
+  {
+   "s": "+10% HP · +12% Armor · +5% Lifesteal",
+   "tag": "i18n:class.perk.blood_knight"
+  },
+  {
+   "s": "+15% INT (Arcane Strike) · +6% HP · +10% XP",
+   "tag": "i18n:class.perk.runebinder"
+  },
+  {
+   "s": "+8% DEX · +7% Crit · +7% Evasion · +20% Crit DMG",
+   "tag": "i18n:class.perk.shadow_stalker"
+  },
+  {
+   "s": "Runebinder",
+   "tag": "i18n:class.runebinder"
+  },
+  {
+   "s": "Shadow Stalker",
+   "tag": "i18n:class.shadow_stalker"
+  },
+  {
+   "s": "Upgrade Constitution (CON), Armor/Forge upgrades, or drink an Alchemist Elixir before retrying.",
+   "tag": "i18n:combat.advice.armor_and_hp"
+  },
+  {
+   "s": "Enemy evaded often or landed heavy crits — upgrade Dexterity (DEX) for higher Crit% and Evasion%.",
+   "tag": "i18n:combat.advice.evasion_or_crit"
+  },
+  {
+   "s": "Enemy dealt heavy Arcane Strike damage — upgrade Intelligence (INT) to reduce or flip magic strikes.",
+   "tag": "i18n:combat.advice.magic_gap"
+  },
+  {
+   "s": "What to upgrade to win:",
+   "tag": "i18n:combat.advice.title"
+  },
+  {
+   "s": "Close",
+   "tag": "i18n:combat.close"
+  },
+  {
+   "s": "DEFEAT",
+   "tag": "i18n:combat.defeat"
+  },
+  {
+   "s": "Wild hatchling found",
+   "tag": "i18n:combat.egg"
+  },
+  {
+   "s": "Equip Now",
+   "tag": "i18n:combat.equipNow"
+  },
+  {
+   "s": "missed (Evaded)",
+   "tag": "i18n:combat.evaded"
+  },
+  {
+   "s": "hit for",
+   "tag": "i18n:combat.hitFor"
+  },
+  {
+   "s": "Battle...",
+   "tag": "i18n:combat.inProgress"
+  },
+  {
+   "s": "Level up!",
+   "tag": "i18n:combat.levelUp"
+  },
+  {
+   "s": "Combat Log",
+   "tag": "i18n:combat.logTitle"
+  },
+  {
+   "s": "Loot",
+   "tag": "i18n:combat.loot"
+  },
+  {
+   "s": "No rewards.",
+   "tag": "i18n:combat.noLoot"
+  },
+  {
+   "s": "Round",
+   "tag": "i18n:combat.round"
+  },
+  {
+   "s": "Salvage (+{n} Shards)",
+   "tag": "i18n:combat.salvageNow"
+  },
+  {
+   "s": "Salvaged (+{n} Shards)!",
+   "tag": "i18n:combat.salvagedNow"
+  },
+  {
+   "s": "Skip",
+   "tag": "i18n:combat.skip"
+  },
+  {
+   "s": "Skip Animation",
+   "tag": "i18n:combat.skipAnim"
+  },
+  {
+   "s": "Critical Hits",
+   "tag": "i18n:combat.summary.crits"
+  },
+  {
+   "s": "Total Damage",
+   "tag": "i18n:combat.summary.damage"
+  },
+  {
+   "s": "Enemy",
+   "tag": "i18n:combat.summary.enemy"
+  },
+  {
+   "s": "Evades",
+   "tag": "i18n:combat.summary.evades"
+  },
+  {
+   "s": "Magic Power",
+   "tag": "i18n:combat.summary.magic"
+  },
+  {
+   "s": "Arcane Strike",
+   "tag": "i18n:combat.summary.magicLabel"
+  },
+  {
+   "s": "Combat Breakdown ({rounds} rounds)",
+   "tag": "i18n:combat.summary.title"
+  },
+  {
+   "s": "Combat ended from reflected Thorns damage.",
+   "tag": "i18n:combat.thornsNote"
+  },
+  {
+   "s": "VICTORY",
+   "tag": "i18n:combat.victory"
+  },
+  {
+   "s": "You",
+   "tag": "i18n:combat.you"
+  },
+  {
+   "s": "Something went wrong.",
+   "tag": "i18n:common.error"
+  },
+  {
+   "s": "Loading...",
+   "tag": "i18n:common.loading"
+  },
+  {
+   "s": "Sound",
+   "tag": "i18n:common.mute"
+  },
+  {
+   "s": "Accept All",
+   "tag": "i18n:cookie.accept"
+  }
+ ]
+}

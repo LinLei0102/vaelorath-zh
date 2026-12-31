@@ -1,0 +1,254 @@
+[
+ {
+  "chunk": "01",
+  "n": 110,
+  "chars": 1952,
+  "tags": [
+   "i18n"
+  ]
+ },
+ {
+  "chunk": "02",
+  "n": 110,
+  "chars": 2317,
+  "tags": [
+   "i18n"
+  ]
+ },
+ {
+  "chunk": "03",
+  "n": 110,
+  "chars": 2834,
+  "tags": [
+   "i18n"
+  ]
+ },
+ {
+  "chunk": "04",
+  "n": 110,
+  "chars": 2237,
+  "tags": [
+   "i18n"
+  ]
+ },
+ {
+  "chunk": "05",
+  "n": 110,
+  "chars": 2649,
+  "tags": [
+   "i18n"
+  ]
+ },
+ {
+  "chunk": "06",
+  "n": 110,
+  "chars": 3925,
+  "tags": [
+   "i18n"
+  ]
+ },
+ {
+  "chunk": "07",
+  "n": 110,
+  "chars": 2613,
+  "tags": [
+   "i18n"
+  ]
+ },
+ {
+  "chunk": "08",
+  "n": 110,
+  "chars": 3409,
+  "tags": [
+   "i18n"
+  ]
+ },
+ {
+  "chunk": "09",
+  "n": 110,
+  "chars": 3353,
+  "tags": [
+   "i18n"
+  ]
+ },
+ {
+  "chunk": "10",
+  "n": 110,
+  "chars": 3249,
+  "tags": [
+   "i18n"
+  ]
+ },
+ {
+  "chunk": "11",
+  "n": 104,
+  "chars": 4183,
+  "tags": [
+   "i18n"
+  ]
+ },
+ {
+  "chunk": "12",
+  "n": 110,
+  "chars": 2611,
+  "tags": [
+   "i18n"
+  ]
+ },
+ {
+  "chunk": "13",
+  "n": 110,
+  "chars": 2804,
+  "tags": [
+   "i18n"
+  ]
+ },
+ {
+  "chunk": "14",
+  "n": 110,
+  "chars": 3160,
+  "tags": [
+   "i18n"
+  ]
+ },
+ {
+  "chunk": "15",
+  "n": 110,
+  "chars": 3344,
+  "tags": [
+   "i18n"
+  ]
+ },
+ {
+  "chunk": "16",
+  "n": 109,
+  "chars": 4161,
+  "tags": [
+   "i18n",
+   "pair"
+  ]
+ },
+ {
+  "chunk": "17",
+  "n": 72,
+  "chars": 4021,
+  "tags": [
+   "pair"
+  ]
+ },
+ {
+  "chunk": "18",
+  "n": 13,
+  "chars": 4094,
+  "tags": [
+   "pair"
+  ]
+ },
+ {
+  "chunk": "19",
+  "n": 43,
+  "chars": 4095,
+  "tags": [
+   "pair"
+  ]
+ },
+ {
+  "chunk": "20",
+  "n": 63,
+  "chars": 4199,
+  "tags": [
+   "pair"
+  ]
+ },
+ {
+  "chunk": "21",
+  "n": 110,
+  "chars": 3604,
+  "tags": [
+   "pair"
+  ]
+ },
+ {
+  "chunk": "22",
+  "n": 100,
+  "chars": 4197,
+  "tags": [
+   "pair",
+   "bgen"
+  ]
+ },
+ {
+  "chunk": "23",
+  "n": 110,
+  "chars": 1537,
+  "tags": [
+   "bgen"
+  ]
+ },
+ {
+  "chunk": "24",
+  "n": 110,
+  "chars": 2118,
+  "tags": [
+   "bgen",
+   "tern"
+  ]
+ },
+ {
+  "chunk": "25",
+  "n": 104,
+  "chars": 4072,
+  "tags": [
+   "tern"
+  ]
+ },
+ {
+  "chunk": "26",
+  "n": 110,
+  "chars": 3684,
+  "tags": [
+   "tern",
+   "extra"
+  ]
+ },
+ {
+  "chunk": "27",
+  "n": 100,
+  "chars": 4093,
+  "tags": [
+   "extra"
+  ]
+ },
+ {
+  "chunk": "28",
+  "n": 38,
+  "chars": 4079,
+  "tags": [
+   "extra"
+  ]
+ },
+ {
+  "chunk": "29",
+  "n": 84,
+  "chars": 4187,
+  "tags": [
+   "extra"
+  ]
+ },
+ {
+  "chunk": "30",
+  "n": 110,
+  "chars": 2534,
+  "tags": [
+   "extra"
+  ]
+ },
+ {
+  "chunk": "31",
+  "n": 24,
+  "chars": 568,
+  "tags": [
+   "extra"
+  ]
+ }
+]

@@ -1,0 +1,404 @@
+{
+ "items": [
+  {
+   "s": "+3 ⏳ Aging Pts",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "Twin Elixir",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "👑 Blood Mythic Chest",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "Gold (×350/lv)",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+50 🔮 Shards",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+80 ⚡ Adventure Points",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+10 ⏳ Aging Pts",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+45 🔮 Shards",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "+5 💎 Gems",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "👑 Royal Frame + 12 💎",
+   "tag": "pair:index:label"
+  },
+  {
+   "s": "Clan Citadel",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Increases clan member capacity from 10 up to 30 (+2 per level) and grants up to +20% Max HP to all members.",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "War Hall",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Grants +2% per level (up to +20%) to Strength, Dexterity, and Intelligence for all members.",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "Golden Treasury",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Boosts Gold and XP from all quests and dungeons by +3% per level (up to +30%).",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "Clan Breeding Sanctuary",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Unlocks the Clan Breeding Affix and smoothly grants +1 to +8 bonus GP to newborn beasts (8 prestige levels).",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "Arcane Sanctum",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Adds +1.5% per level (up to +15%) bonus success chance when forging items (+4 to +10).",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "Blood Altar",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Grants +5 per level (up to +50) extra Max Adventure Points to all clan members.",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "Beast is too old for Juvenile Play (ages 0–16 months only).",
+   "tag": "pair:index:reason"
+  },
+  {
+   "s": "Already played at this age. Age the beast (⏳) or wait for the next day!",
+   "tag": "pair:index:reason"
+  },
+  {
+   "s": "Step 1: Complete Your First Tavern Mission",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "Go to the Tavern and launch your first mission (only 7 seconds!). Defeat the monster to earn experience, gold, and your first item.",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "⚔️ +250 Gold + 25 Adventure Points",
+   "tag": "pair:index:rewardText"
+  },
+  {
+   "s": "Step 2: Claim 7 Days Free Starter VIP",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "Reward for your first victory: 7 Days Free VIP! Doubles Adventure Points to 200, regenerates +1 every 10m (instead of 15m), and grants +25% Gold & Experience.",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "👑 7 Days VIP + 200/200 Adventure Points + 150 Gold",
+   "tag": "pair:index:rewardText"
+  },
+  {
+   "s": "Step 3: Train Your Hero (+3 Stat Points)",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "On the Hero page, click the \"+\" button next to your stats to train at least 3 points with gold. Focus on your class Primary Stat and Constitution (for Health).",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "🪙 +200 Gold + 10 Arcane Shards 🔮",
+   "tag": "pair:index:rewardText"
+  },
+  {
+   "s": "Step 4: Equip an Item & Forge it to +1",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "Click an item in your backpack (in Hero) to equip it, then visit \"Merchant → Blacksmith\" and upgrade it to at least +1 (100% success rate up to +3!).",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "🔨 +300 Gold + 15 Arcane Shards 🔮",
+   "tag": "pair:index:rewardText"
+  },
+  {
+   "s": "Step 5: Acquire Your First Mount in the Stables",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "Mounts slash travel time on all Tavern missions (-10% to -80%). Visit the Stables and purchase the Field Pony for 250 Gold.",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "🐎 +350 Gold + 5 Aging Points",
+   "tag": "pair:index:rewardText"
+  },
+  {
+   "s": "Step 6: Adopt & Equip Your First War Beast",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "Your very first starter War Beast arrives full-grown (1y 6m), ready for combat right away! Visit the Breeding Pits, adopt it (500 Gold), and equip it. All future pups grow from 0m!",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "🐺 +400 Gold + 24h Blood of Ancients (+20% All Stats)",
+   "tag": "pair:index:rewardText"
+  },
+  {
+   "s": "Step 7: Defeat the Dungeon Gatekeeper",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "You are now geared, trained, and accompanied by a War Beast! Enter the Dungeon and defeat the Gatekeeper to unlock the 100 boss floors!",
+   "tag": "pair:index:desc"
+  },
+  {
+   "s": "🏆 +10 💎 Bloodstones + 500 Gold + Rare Item",
+   "tag": "pair:index:rewardText"
+  },
+  {
+   "s": "Snow Imp",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Frost Hound",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Icicle Goblin",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Blizzard Troll",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Frozen Wraith",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Glacier Golem",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Eternal Frost Demon",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Golden Krampus",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "❄️ Snow Sniper",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "👑 Lord of Winter",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "❄️ Citadel Gatekeeper",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "👑 Supreme Gnome-Slayer",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "🌟 Yule Pioneer",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "🎁 Yule Seeker",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "🎄 Yule Celebrant",
+   "tag": "pair:index:title"
+  },
+  {
+   "s": "Winter Frost",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Royal Champion",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Crimson Sovereign",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Obsidian Emperor",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Astral Warden",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Gnome-Slayer Wreath",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Obsidian Sovereign",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Crimson Eclipse",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Dragonfire Halo",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Bloodforged Crown",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Yule Starlight",
+   "tag": "pair:index:name"
+  },
+  {
+   "s": "Terms of Service — Vaelorath",
+   "tag": "pair:LegalPages:title"
+  },
+  {
+   "s": "Final Payments & Digital Goods Policy — Vaelorath",
+   "tag": "pair:LegalPages:title"
+  },
+  {
+   "s": "Privacy Policy (GDPR) — Vaelorath",
+   "tag": "pair:LegalPages:title"
+  },
+  {
+   "s": "Account & Data Deletion — Vaelorath",
+   "tag": "pair:LegalPages:title"
+  },
+  {
+   "s": "🐛 Bug",
+   "tag": "bgen:AdminDashboard"
+  },
+  {
+   "s": "📱 UI",
+   "tag": "bgen:AdminDashboard"
+  },
+  {
+   "s": "⚖️ Balance",
+   "tag": "bgen:AdminDashboard"
+  },
+  {
+   "s": "💳 Payment",
+   "tag": "bgen:AdminDashboard"
+  },
+  {
+   "s": "💬 Other",
+   "tag": "bgen:AdminDashboard"
+  },
+  {
+   "s": "All Topics",
+   "tag": "bgen:HelpPage"
+  },
+  {
+   "s": "Hero & Classes",
+   "tag": "bgen:HelpPage"
+  },
+  {
+   "s": "Gear & Forge",
+   "tag": "bgen:HelpPage"
+  },
+  {
+   "s": "Tavern, Mounts & Mines",
+   "tag": "bgen:HelpPage"
+  },
+  {
+   "s": "Dungeons & Dragons",
+   "tag": "bgen:HelpPage"
+  },
+  {
+   "s": "Breeding & Genetics",
+   "tag": "bgen:HelpPage"
+  },
+  {
+   "s": "Arena, Mail & Clans",
+   "tag": "bgen:HelpPage"
+  },
+  {
+   "s": "VIP & Notifications (PWA)",
+   "tag": "bgen:HelpPage"
+  },
+  {
+   "s": "en",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Forged from black volcanic glass and condensed nightfall for the silent assassins of the Shadow.",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Cast from living magma in the volcano’s heart, scorching any foe who dares draw near.",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Carved from eternal polar ice that never thaws and freezes the very blood of enemies.",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Woven from living ancient roots and emerald thorns pulsing with the untamed might of the wild.",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Charged with the fury of celestial tempests—every contour crackles with blinding lightning.",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Steeped in ancient vampiric blood from the black citadels, draining life from every wound.",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Spectral bone relic wreathed in necromantic flame that reaps the souls of the fallen.",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Blessed with the golden radiance of the First Sun—a sacred bulwark against the dark.",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Clad in serpent scales and lethal venom from the forgotten temples of the Viper.",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Forged in the crushing depths of the oceanic abyss, bearing the might of leviathans.",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Born from the rifts of the Void where the laws of matter unravel into pure arcane chaos.",
+   "tag": "bgen:index"
+  }
+ ]
+}

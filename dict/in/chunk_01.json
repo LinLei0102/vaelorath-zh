@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "Dismiss",
+   "tag": "i18n:activityDone.dismiss"
+  },
+  {
+   "s": "Return to the Tavern to fight the encounter and claim your reward.",
+   "tag": "i18n:activityDone.questBody"
+  },
+  {
+   "s": "Finish Quest",
+   "tag": "i18n:activityDone.questCta"
+  },
+  {
+   "s": "Quest Complete!",
+   "tag": "i18n:activityDone.questTitle"
+  },
+  {
+   "s": "Your wages are ready to be collected in the Gold Mines.",
+   "tag": "i18n:activityDone.workBody"
+  },
+  {
+   "s": "Collect Reward",
+   "tag": "i18n:activityDone.workCta"
+  },
+  {
+   "s": "Mine Shift Complete!",
+   "tag": "i18n:activityDone.workTitle"
+  },
+  {
+   "s": "Ban",
+   "tag": "i18n:admin.ban"
+  },
+  {
+   "s": "Economy Monitor",
+   "tag": "i18n:admin.economy"
+  },
+  {
+   "s": "Disable Event",
+   "tag": "i18n:admin.events.disable"
+  },
+  {
+   "s": "Duration",
+   "tag": "i18n:admin.events.duration"
+  },
+  {
+   "s": "Enable Event",
+   "tag": "i18n:admin.events.enable"
+  },
+  {
+   "s": "New Season (Reset 1–15)",
+   "tag": "i18n:admin.events.newSeason"
+  },
+  {
+   "s": "Reset My 3h Cooldown",
+   "tag": "i18n:admin.events.resetMine"
+  },
+  {
+   "s": "OFF",
+   "tag": "i18n:admin.events.statusOff"
+  },
+  {
+   "s": "ACTIVE",
+   "tag": "i18n:admin.events.statusOn"
+  },
+  {
+   "s": "World Events Control (Dragon Storm)",
+   "tag": "i18n:admin.events.title"
+  },
+  {
+   "s": "Unlimited",
+   "tag": "i18n:admin.events.unlimited"
+  },
+  {
+   "s": "Conversion Funnel",
+   "tag": "i18n:admin.funnel"
+  },
+  {
+   "s": "+100 Gems",
+   "tag": "i18n:admin.grantGems"
+  },
+  {
+   "s": "+10k Gold",
+   "tag": "i18n:admin.grantGold"
+  },
+  {
+   "s": "Player Inspector",
+   "tag": "i18n:admin.inspector"
+  },
+  {
+   "s": "Package Click Breakdown (€)",
+   "tag": "i18n:admin.packageClicks"
+  },
+  {
+   "s": "Refresh Data",
+   "tag": "i18n:admin.refresh"
+  },
+  {
+   "s": "Total Revenue (€)",
+   "tag": "i18n:admin.revenue"
+  },
+  {
+   "s": "Search",
+   "tag": "i18n:admin.search"
+  },
+  {
+   "s": "Search by username, email, or UID...",
+   "tag": "i18n:admin.searchPlaceholder"
+  },
+  {
+   "s": "Admin Command Console",
+   "tag": "i18n:admin.title"
+  },
+  {
+   "s": "Highest Core Essence",
+   "tag": "i18n:admin.topEssence"
+  },
+  {
+   "s": "Total Beasts",
+   "tag": "i18n:admin.totalBeasts"
+  },
+  {
+   "s": "Total Gem Supply",
+   "tag": "i18n:admin.totalGems"
+  },
+  {
+   "s": "Total Gold Supply",
+   "tag": "i18n:admin.totalGold"
+  },
+  {
+   "s": "Unban",
+   "tag": "i18n:admin.unban"
+  },
+  {
+   "s": "Arcane Barrier (+45% Armor)",
+   "tag": "i18n:affix.arcane_barrier"
+  },
+  {
+   "s": "Armor-Pierce (-50% Armor)",
+   "tag": "i18n:affix.armor_pierce"
+  },
+  {
+   "s": "Enrage (+35% DMG after R6)",
+   "tag": "i18n:affix.enrage"
+  },
+  {
+   "s": "Regeneration (+3% HP/round)",
+   "tag": "i18n:affix.regen"
+  },
+  {
+   "s": "Active",
+   "tag": "i18n:alchemist.active"
+  },
+  {
+   "s": "Active Hero Buffs",
+   "tag": "i18n:alchemist.activeBuffs"
+  },
+  {
+   "s": "Brew / Buy",
+   "tag": "i18n:alchemist.buy"
+  },
+  {
+   "s": "Combat Elixirs (24h)",
+   "tag": "i18n:alchemist.elixirsTitle"
+  },
+  {
+   "s": "Breeding Mutagens",
+   "tag": "i18n:alchemist.mutagensTitle"
+  },
+  {
+   "s": "No active elixirs.",
+   "tag": "i18n:alchemist.noBuffs"
+  },
+  {
+   "s": "Select beast for gender shift",
+   "tag": "i18n:alchemist.pickBeast"
+  },
+  {
+   "s": "ASCENSION guaranteed - both parents at 100% Tempering!",
+   "tag": "i18n:altar.ascension"
+  },
+  {
+   "s": "Gestation has begun!",
+   "tag": "i18n:altar.bred"
+  },
+  {
+   "s": "Breed",
+   "tag": "i18n:altar.breed"
+  },
+  {
+   "s": "Activate Twins",
+   "tag": "i18n:altar.buyTwinsBtn"
+  },
+  {
+   "s": "Stud fee",
+   "tag": "i18n:altar.cost"
+  },
+  {
+   "s": "WARNING: under-tempered - the bloodline will dilute!",
+   "tag": "i18n:altar.dilution"
+  },
+  {
+   "s": "Expected Core Essence",
+   "tag": "i18n:altar.expected"
+  },
+  {
+   "s": "Female",
+   "tag": "i18n:altar.female"
+  },
+  {
+   "s": "Parents avg GP: {avgGp} GP · Avg Tempering: {avgTemp}% (♂ {maleTemp}% / ♀ {femaleTemp}%)",
+   "tag": "i18n:altar.gpBreakdown"
+  },
+  {
+   "s": "Tempering Scale: 100% (both) = +10 GP | 80–99% = +5 GP | 50–79% = +2 GP | 20–49% = 0 GP | <20% = -5 GP",
+   "tag": "i18n:altar.gpScale"
+  },
+  {
+   "s": "Male",
+   "tag": "i18n:altar.male"
+  },
+  {
+   "s": "25% chance",
+   "tag": "i18n:altar.mutChance"
+  },
+  {
+   "s": "Possible mutations",
+   "tag": "i18n:altar.mutations"
+  },
+  {
+   "s": "No available females.",
+   "tag": "i18n:altar.noFemales"
+  },
+  {
+   "s": "No mutations possible",
+   "tag": "i18n:altar.noMutations"
+  },
+  {
+   "s": "My males",
+   "tag": "i18n:altar.ownMales"
+  },
+  {
+   "s": "Select a female",
+   "tag": "i18n:altar.pickFemale"
+  },
+  {
+   "s": "Select a male",
+   "tag": "i18n:altar.pickMale"
+  },
+  {
+   "s": "Genetic Predictor",
+   "tag": "i18n:altar.predictor"
+  },
+  {
+   "s": "Pure-Blood Sigil ACTIVE (Max Roll Guaranteed)",
+   "tag": "i18n:altar.purityActive"
+  },
+  {
+   "s": "Only beasts of the same species can breed.",
+   "tag": "i18n:altar.sameSpeciesOnly"
+  },
+  {
+   "s": "Stable bloodline - reach 100% Tempering on both for growth.",
+   "tag": "i18n:altar.stable"
+  },
+  {
+   "s": "From Stud Market",
+   "tag": "i18n:altar.studMales"
+  },
+  {
+   "s": "Blood Echo ACTIVE",
+   "tag": "i18n:altar.twinActive"
+  },
+  {
+   "s": "Attack",
+   "tag": "i18n:arena.attack"
+  },
+  {
+   "s": "Attack (1 Gem)",
+   "tag": "i18n:arena.attackGem"
+  },
+  {
+   "s": "Hall of Bloodlines",
+   "tag": "i18n:arena.bloodlines"
+  },
+  {
+   "s": "Breeder",
+   "tag": "i18n:arena.breeder"
+  },
+  {
+   "s": "Hall of Champions",
+   "tag": "i18n:arena.champions"
+  },
+  {
+   "s": "Balanced",
+   "tag": "i18n:arena.diff.balanced"
+  },
+  {
+   "s": "Weaker",
+   "tag": "i18n:arena.diff.easy"
+  },
+  {
+   "s": "Elite",
+   "tag": "i18n:arena.diff.elite"
+  },
+  {
+   "s": "Stronger",
+   "tag": "i18n:arena.diff.strong"
+  },
+  {
+   "s": "No entries yet.",
+   "tag": "i18n:arena.emptyBoard"
+  },
+  {
+   "s": "Free attacks today",
+   "tag": "i18n:arena.freeLeft"
+  },
+  {
+   "s": "Gold stolen",
+   "tag": "i18n:arena.goldStolen"
+  },
+  {
+   "s": "Honor",
+   "tag": "i18n:arena.honor"
+  },
+  {
+   "s": "View Profile",
+   "tag": "i18n:arena.inspect"
+  },
+  {
+   "s": "Beasts",
+   "tag": "i18n:arena.lb.beasts"
+  },
+  {
+   "s": "Clans",
+   "tag": "i18n:arena.lb.clans"
+  },
+  {
+   "s": "Heroes",
+   "tag": "i18n:arena.lb.heroes"
+  },
+  {
+   "s": "No beast",
+   "tag": "i18n:arena.noBeast"
+  },
+  {
+   "s": "No opponents found.",
+   "tag": "i18n:arena.noOpponents"
+  },
+  {
+   "s": "Gladiator",
+   "tag": "i18n:arena.npc"
+  },
+  {
+   "s": "Player",
+   "tag": "i18n:arena.player"
+  },
+  {
+   "s": "#",
+   "tag": "i18n:arena.rank"
+  },
+  {
+   "s": "New opponents",
+   "tag": "i18n:arena.refresh"
+  },
+  {
+   "s": "Hall of Fame",
+   "tag": "i18n:arena.tab.fame"
+  },
+  {
+   "s": "Fight",
+   "tag": "i18n:arena.tab.fight"
+  },
+  {
+   "s": "Coliseum",
+   "tag": "i18n:arena.title"
+  },
+  {
+   "s": "Buy Beast",
+   "tag": "i18n:auction.buyBtn"
+  },
+  {
+   "s": "Cancel Listing",
+   "tag": "i18n:auction.cancelBtn"
+  },
+  {
+   "s": "No beasts on auction.",
+   "tag": "i18n:auction.empty"
+  },
+  {
+   "s": "Min Essence",
+   "tag": "i18n:auction.filterMinEssence"
+  },
+  {
+   "s": "Min Gen",
+   "tag": "i18n:auction.filterMinGen"
+  },
+  {
+   "s": "Trait",
+   "tag": "i18n:auction.filterTrait"
+  },
+  {
+   "s": "List on Auction",
+   "tag": "i18n:auction.listBtn"
+  },
+  {
+   "s": "List Your Beast for Sale",
+   "tag": "i18n:auction.listTitle"
+  },
+  {
+   "s": "On Auction",
+   "tag": "i18n:auction.listedTag"
+  },
+  {
+   "s": "Price",
+   "tag": "i18n:auction.price"
+  },
+  {
+   "s": "Select available beast",
+   "tag": "i18n:auction.selectBeast"
+  },
+  {
+   "s": "Seller",
+   "tag": "i18n:auction.seller"
+  },
+  {
+   "s": "10% market tax applied on sale.",
+   "tag": "i18n:auction.taxNote"
+  },
+  {
+   "s": "Beast Auction House",
+   "tag": "i18n:auction.title"
+  },
+  {
+   "s": "Choose your hero",
+   "tag": "i18n:auth.avatar"
+  },
+  {
+   "s": "← Back to Login",
+   "tag": "i18n:auth.backToLogin"
+  }
+ ]
+}

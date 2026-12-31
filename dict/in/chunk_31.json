@@ -1,0 +1,100 @@
+{
+ "items": [
+  {
+   "s": "+500 Arcane Shards",
+   "tag": "extra:index"
+  },
+  {
+   "s": " All Stats",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Dungeon cooldown reset",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Reset Dungeon Cooldown",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Dungeon advanced +5 floors",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Advance Dungeon +5 Floors",
+   "tag": "extra:index"
+  },
+  {
+   "s": "AP & Arena refilled",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Refill 100 AP & 10 Arena Attacks",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Active timer completed",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Instant Complete Active Quest / Work Timer",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Set Equipped Beast 100% Tempering & Instant Birth",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Free Twins (Debug)",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Instant Breeding Age (18 mo.)",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Toggled leaderboard visibility",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Toggle Leaderboard Visibility (Currently: ",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Super Admin: Level & Maxed Mythic Set",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Target Level",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Set Level",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Mythic Set",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Equip Full Set (+15 · 120%)",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Spawn Custom Beast",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Beast name",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Spawn & Equip Beast",
+   "tag": "extra:index"
+  },
+  {
+   "s": "Loading Vaelorath...",
+   "tag": "extra:index"
+  }
+ ]
+}

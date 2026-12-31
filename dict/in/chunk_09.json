@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "You are not in the locked lineup for this war.",
+   "tag": "i18n:err.E_CLAN_WAR_NOT_IN_LINEUP"
+  },
+  {
+   "s": "Only the Leader or an Officer can declare a Clan War.",
+   "tag": "i18n:err.E_CLAN_WAR_OFFICER_ONLY"
+  },
+  {
+   "s": "That clan is protected by a 24-hour rematch shield.",
+   "tag": "i18n:err.E_CLAN_WAR_REMATCH_SHIELD"
+  },
+  {
+   "s": "That clan is already engaged in another war.",
+   "tag": "i18n:err.E_CLAN_WAR_RIVAL_BUSY"
+  },
+  {
+   "s": "Cannot attack your own clan.",
+   "tag": "i18n:err.E_CLAN_WAR_SELF"
+  },
+  {
+   "s": "Wait 5 hours before attacking the same rival again.",
+   "tag": "i18n:err.E_CLAN_WAR_TARGET_COOLDOWN"
+  },
+  {
+   "s": "You already attacked this rival 3/3 times in this war.",
+   "tag": "i18n:err.E_CLAN_WAR_TARGET_MAX_ATTACKS"
+  },
+  {
+   "s": "Coats can only be applied to adult beasts (18m+).",
+   "tag": "i18n:err.E_COAT_ADULT_ONLY"
+  },
+  {
+   "s": "Coat name must be 3–28 characters.",
+   "tag": "i18n:err.E_COAT_NAME_LENGTH"
+  },
+  {
+   "s": "This coat is not approved yet.",
+   "tag": "i18n:err.E_COAT_NOT_APPROVED"
+  },
+  {
+   "s": "Pending coat submission limit reached.",
+   "tag": "i18n:err.E_COAT_PENDING_LIMIT"
+  },
+  {
+   "s": "This limited coat is sold out.",
+   "tag": "i18n:err.E_COAT_SOLD_OUT"
+  },
+  {
+   "s": "Select a specific beast species for the coat.",
+   "tag": "i18n:err.E_COAT_SPECIES_REQUIRED"
+  },
+  {
+   "s": "This coat is for a different species.",
+   "tag": "i18n:err.E_COAT_WRONG_SPECIES"
+  },
+  {
+   "s": "Wait for cooldown before next attack.",
+   "tag": "i18n:err.E_DRAGON_COOLDOWN"
+  },
+  {
+   "s": "World Dragon event is not active.",
+   "tag": "i18n:err.E_DRAGON_INACTIVE"
+  },
+  {
+   "s": "Verify your email address first.",
+   "tag": "i18n:err.E_EMAIL_VERIFY_REQUIRED"
+  },
+  {
+   "s": "Per-run tactical boost limit reached.",
+   "tag": "i18n:err.E_GNOME_BOOST_LIMIT"
+  },
+  {
+   "s": "The Mutant Gnomes event is not active right now.",
+   "tag": "i18n:err.E_GNOME_EVENT_INACTIVE"
+  },
+  {
+   "s": "Invalid battle telemetry.",
+   "tag": "i18n:err.E_GNOME_INVALID_KILLS"
+  },
+  {
+   "s": "Not enough Xmas Runes.",
+   "tag": "i18n:err.E_GNOME_NOT_ENOUGH_RUNES"
+  },
+  {
+   "s": "No runs remaining today. Earn a bonus run from Tavern quests or buy a ticket.",
+   "tag": "i18n:err.E_GNOME_NO_RUNS"
+  },
+  {
+   "s": "Daily rune pack purchase limit reached.",
+   "tag": "i18n:err.E_GNOME_RUNEPACK_LIMIT"
+  },
+  {
+   "s": "Daily extra run purchase limit reached.",
+   "tag": "i18n:err.E_GNOME_TICKET_LIMIT"
+  },
+  {
+   "s": "Run finished too quickly.",
+   "tag": "i18n:err.E_GNOME_TOO_FAST"
+  },
+  {
+   "s": "Save your account to unlock this feature.",
+   "tag": "i18n:err.E_GUEST_ACCOUNT_REQUIRED"
+  },
+  {
+   "s": "Guest session expired. Create an account or sign in.",
+   "tag": "i18n:err.E_GUEST_EXPIRED"
+  },
+  {
+   "s": "Your hero is currently busy.",
+   "tag": "i18n:err.E_HERO_BUSY"
+  },
+  {
+   "s": "Your hero is on a Tavern quest.",
+   "tag": "i18n:err.E_HERO_BUSY_TAVERN"
+  },
+  {
+   "s": "Your hero is working in the Gold Mine.",
+   "tag": "i18n:err.E_HERO_BUSY_WORK"
+  },
+  {
+   "s": "Invalid input.",
+   "tag": "i18n:err.E_INVALID_INPUT"
+  },
+  {
+   "s": "Inventory is full.",
+   "tag": "i18n:err.E_INVENTORY_FULL"
+  },
+  {
+   "s": "Your level is too low for this item.",
+   "tag": "i18n:err.E_ITEM_LEVEL_REQUIRED"
+  },
+  {
+   "s": "Item is at max upgrade level.",
+   "tag": "i18n:err.E_ITEM_MAX_UPGRADE"
+  },
+  {
+   "s": "Level {level} required.",
+   "tag": "i18n:err.E_LEVEL_REQUIRED"
+  },
+  {
+   "s": "Mail not found.",
+   "tag": "i18n:err.E_MAIL_NOT_FOUND"
+  },
+  {
+   "s": "You cannot send mail to yourself.",
+   "tag": "i18n:err.E_MAIL_SELF"
+  },
+  {
+   "s": "Not enough aging points.",
+   "tag": "i18n:err.E_NOT_ENOUGH_AGING_POINTS"
+  },
+  {
+   "s": "Not enough adventure points.",
+   "tag": "i18n:err.E_NOT_ENOUGH_AP"
+  },
+  {
+   "s": "Not enough gems (need: {need}).",
+   "tag": "i18n:err.E_NOT_ENOUGH_GEMS"
+  },
+  {
+   "s": "Not enough gold (need: {need}).",
+   "tag": "i18n:err.E_NOT_ENOUGH_GOLD"
+  },
+  {
+   "s": "Not enough arcane shards (need: {need}).",
+   "tag": "i18n:err.E_NOT_ENOUGH_SHARDS"
+  },
+  {
+   "s": "Record not found.",
+   "tag": "i18n:err.E_NOT_FOUND"
+  },
+  {
+   "s": "Payment is unavailable right now.",
+   "tag": "i18n:err.E_PAYMENT_UNAVAILABLE"
+  },
+  {
+   "s": "You do not have permission for this action.",
+   "tag": "i18n:err.E_PERMISSION_DENIED"
+  },
+  {
+   "s": "Player not found.",
+   "tag": "i18n:err.E_PLAYER_NOT_FOUND"
+  },
+  {
+   "s": "You already redeemed this promo code.",
+   "tag": "i18n:err.E_PROMO_ALREADY_REDEEMED"
+  },
+  {
+   "s": "This promo code has expired.",
+   "tag": "i18n:err.E_PROMO_EXPIRED"
+  },
+  {
+   "s": "This promo code is no longer active.",
+   "tag": "i18n:err.E_PROMO_INACTIVE"
+  },
+  {
+   "s": "Invalid or expired promo code.",
+   "tag": "i18n:err.E_PROMO_INVALID"
+  },
+  {
+   "s": "Promo code limit reached.",
+   "tag": "i18n:err.E_PROMO_LIMIT"
+  },
+  {
+   "s": "Too many requests. Please wait a moment.",
+   "tag": "i18n:err.E_RATE_LIMITED"
+  },
+  {
+   "s": "Milestone requirement not met yet.",
+   "tag": "i18n:err.E_REFERRAL_NOT_READY"
+  },
+  {
+   "s": "Beast rejuvenation has been removed. Beasts can only be aged forward.",
+   "tag": "i18n:err.E_REJUVENATE_DISABLED"
+  },
+  {
+   "s": "Stat respec is disabled.",
+   "tag": "i18n:err.E_RESPEC_DISABLED"
+  },
+  {
+   "s": "You already purchased the Starter Pack.",
+   "tag": "i18n:err.E_STARTER_PACK_OWNED"
+  },
+  {
+   "s": "Complete the step requirement first.",
+   "tag": "i18n:err.E_STARTER_STEP_INCOMPLETE"
+  },
+  {
+   "s": "Confirm age 16+ and accept Terms of Service.",
+   "tag": "i18n:err.E_TERMS_REQUIRED"
+  },
+  {
+   "s": "Please sign in first.",
+   "tag": "i18n:err.E_UNAUTHENTICATED"
+  },
+  {
+   "s": "Username must be 3–20 characters.",
+   "tag": "i18n:err.E_USERNAME_INVALID"
+  },
+  {
+   "s": "This username is already taken.",
+   "tag": "i18n:err.E_USERNAME_TAKEN"
+  },
+  {
+   "s": "Winter Siege action unavailable.",
+   "tag": "i18n:err.E_WINTER_ACTION_FAILED"
+  },
+  {
+   "s": "Daily snowball purchase limit reached.",
+   "tag": "i18n:err.E_WINTER_BUY_LIMIT"
+  },
+  {
+   "s": "Winter Siege is not active right now.",
+   "tag": "i18n:err.E_WINTER_INACTIVE"
+  },
+  {
+   "s": "No snowballs left.",
+   "tag": "i18n:err.E_WINTER_NO_SNOWBALLS"
+  },
+  {
+   "s": "Something went wrong. Please try again.",
+   "tag": "i18n:err.generic"
+  },
+  {
+   "s": "Dragon Artifacts",
+   "tag": "i18n:event.dragonRewards"
+  },
+  {
+   "s": "Open World Map",
+   "tag": "i18n:event.goToMap"
+  },
+  {
+   "s": "Play Winter Siege",
+   "tag": "i18n:event.playWinter"
+  },
+  {
+   "s": "Battle",
+   "tag": "i18n:event.tab.battle"
+  },
+  {
+   "s": "What did you enjoy or find confusing? (optional)",
+   "tag": "i18n:feedback.commentPlaceholder"
+  },
+  {
+   "s": "Thank-you bonus on submit: +{gold}",
+   "tag": "i18n:feedback.rewardHint"
+  },
+  {
+   "s": "Please choose a rating from 1 to 5 stars.",
+   "tag": "i18n:feedback.selectRating"
+  },
+  {
+   "s": "Submit Rating",
+   "tag": "i18n:feedback.submit"
+  },
+  {
+   "s": "How are you enjoying the game so far? Your rating and short note directly help us improve Vaelorath!",
+   "tag": "i18n:feedback.subtitle"
+  },
+  {
+   "s": "Thank you for your feedback! Here is your bonus:",
+   "tag": "i18n:feedback.thanks"
+  },
+  {
+   "s": "Rate Vaelorath",
+   "tag": "i18n:feedback.title"
+  },
+  {
+   "s": "Current Level",
+   "tag": "i18n:forge.currentLevel"
+  },
+  {
+   "s": "Equipped Gear",
+   "tag": "i18n:forge.equipped"
+  },
+  {
+   "s": "Inventory (Click to upgrade or salvage)",
+   "tag": "i18n:forge.inventory"
+  },
+  {
+   "s": "Luck Rune",
+   "tag": "i18n:forge.luckRune"
+  },
+  {
+   "s": "Max Level Reached (+10)",
+   "tag": "i18n:forge.maxLevel"
+  },
+  {
+   "s": "Next Level",
+   "tag": "i18n:forge.nextLevel"
+  },
+  {
+   "s": "Item is at maximum forge level.",
+   "tag": "i18n:forge.previewMax"
+  },
+  {
+   "s": "Levels +11 to +15 are for Ancient and Mythic items only.",
+   "tag": "i18n:forge.previewMythicLocked"
+  },
+  {
+   "s": "Upgrade +{from} → +{to}",
+   "tag": "i18n:forge.previewTitle"
+  },
+  {
+   "s": "Salvage for Shards",
+   "tag": "i18n:forge.salvageBtn"
+  },
+  {
+   "s": "Salvaged for",
+   "tag": "i18n:forge.salvageDone"
+  },
+  {
+   "s": "Select an equipped or inventory item.",
+   "tag": "i18n:forge.selectPrompt"
+  },
+  {
+   "s": "Success Chance",
+   "tag": "i18n:forge.successChance"
+  },
+  {
+   "s": "Arcane Blacksmith Forge",
+   "tag": "i18n:forge.title"
+  },
+  {
+   "s": "Forge Upgrade",
+   "tag": "i18n:forge.upgradeBtn"
+  },
+  {
+   "s": "Forging failed! Materials were consumed, item remains intact.",
+   "tag": "i18n:forge.upgradeFail"
+  },
+  {
+   "s": "Forging succeeded! Item is now",
+   "tag": "i18n:forge.upgradeSuccess"
+  },
+  {
+   "s": "Act {n}",
+   "tag": "i18n:gnome.act"
+  },
+  {
+   "s": "All 10 Milestones Unlocked!",
+   "tag": "i18n:gnome.allMilestonesDone"
+  },
+  {
+   "s": "Loot Chests",
+   "tag": "i18n:gnome.announce.chests"
+  },
+  {
+   "s": "Wreath Frame",
+   "tag": "i18n:gnome.announce.frame"
+  },
+  {
+   "s": "Join Defense",
+   "tag": "i18n:gnome.announceCta"
+  },
+  {
+   "s": "Best Run",
+   "tag": "i18n:gnome.bestRun"
+  },
+  {
+   "s": "Krampus-Gnome Overlord Incoming!",
+   "tag": "i18n:gnome.board.bannerBoss"
+  },
+  {
+   "s": "Early Clear Bonus! +15 ✨",
+   "tag": "i18n:gnome.board.bannerEarlyClear"
+  },
+  {
+   "s": "Prep Phase — plant mana defenders!",
+   "tag": "i18n:gnome.board.bannerPrep"
+  },
+  {
+   "s": "Wave {n} Incoming!",
+   "tag": "i18n:gnome.board.bannerWave"
+  },
+  {
+   "s": "Wave {n} in {sec}s",
+   "tag": "i18n:gnome.board.nextWaveCountdown"
+  },
+  {
+   "s": "Wave 1 in {sec}s",
+   "tag": "i18n:gnome.board.prepCountdown"
+  },
+  {
+   "s": "Frost Nova",
+   "tag": "i18n:gnome.boost.frost_nova"
+  },
+  {
+   "s": "Gate Revive",
+   "tag": "i18n:gnome.boost.gate_revive"
+  },
+  {
+   "s": "+200 Starlight",
+   "tag": "i18n:gnome.boost.starlight_surge"
+  },
+  {
+   "s": "Unlock",
+   "tag": "i18n:gnome.buyPass"
+  }
+ ]
+}

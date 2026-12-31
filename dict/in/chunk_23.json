@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "en-GB",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Shortsword",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Notched Blade",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Iron Gladius",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Spiked Club",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Spiked Cudgel",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Nail-Studded Maul",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Hatchet",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Hand Axe",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Woodsman Axe",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Battleaxe",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Bearded Axe",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Raider Axe",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Broadsword",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Arming Sword",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Steel Blade",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Spiked Mace",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Morningstar",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Flanged Mace",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Twin-Blade Axe",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Double Battleaxe",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Greataxe",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Heavy War Axe",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Curved Dirk",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Shadow Dagger",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Assassin Dirk",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Halberd",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Poleaxe",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Crystal Staff",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Rune Staff",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Arcane Staff",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Longsword",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Knight Sword",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Gilded Greatsword",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Royal Claymore",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Warhammer",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Rune Hammer",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Titan Maul",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Executioner Greataxe",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "War Cleaver Axe",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Obsidian Greatsword",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Dreadblade",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Wooden Buckler",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Oak Round Shield",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Heater Shield",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Footman Kite Shield",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Oval Plank Shield",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Timber Targe",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Crimson Heater Shield",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "War Kite Shield",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Iron Buckler",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Steel Targe",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Tower Shield",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Pavise Bulwark",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Banded Wheel Shield",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Spoked Round Shield",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Heraldic Kite Shield",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Templar Aegis",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Braced Plank Shield",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Barricade Ward",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Riveted Iron Shield",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Steel Bastion",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Rawhide Round Shield",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Beast-Pelt Targe",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Battle-Scarred Bulwark",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Iron-Bound Kite Shield",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Patched Hood",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Stitched Cowl",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Nasal Helm",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Iron Skullcap",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Kettle Helm",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Brimmed Iron Hat",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Morion Helm",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Crested Sallet",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Chainmail Coif",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Mail Hood",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Steel Barbute",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Knight Visor",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Horned Helm",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Viking Warhelm",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Gilded Barbute",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Templar Barbute",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Crusader Greathelm",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Iron Greathelm",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Shadow Cowl",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Assassin Hood",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Gladiator Visor",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Arena War Mask",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Bronze Gladiator Helm",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Champion Visor",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Sapphire Circlet",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Silver Crownlet",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Spiked Dreadhelm",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Dark Crown Greathelm",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Winged Valkyrie Helm",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Winged Greathelm",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Golden Seraph Helm",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Royal Winged Greathelm",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Leather Jerkin",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Buckled Vest",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Padded Gambeson",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Quilted Tunic",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Chainmail Hauberk",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Ringmail Shirt",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Iron Breastplate",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Footman Cuirass",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Studded Leather Cuirass",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Riveted Jerkin",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Steel Plate Cuirass",
+   "tag": "bgen:index"
+  },
+  {
+   "s": "Tempered Breastplate",
+   "tag": "bgen:index"
+  }
+ ]
+}

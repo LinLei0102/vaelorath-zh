@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "+{n} Runes",
+   "tag": "i18n:gnome.buyRunes"
+  },
+  {
+   "s": "Buy Run",
+   "tag": "i18n:gnome.buyTicket"
+  },
+  {
+   "s": "Iron Chest",
+   "tag": "i18n:gnome.chest.iron_chest"
+  },
+  {
+   "s": "Mythic Chest",
+   "tag": "i18n:gnome.chest.mythic_chest"
+  },
+  {
+   "s": "Silver Chest",
+   "tag": "i18n:gnome.chest.silver_chest"
+  },
+  {
+   "s": "Arcane Bell-Bomb",
+   "tag": "i18n:gnome.def.bellbomb"
+  },
+  {
+   "s": "Cryo Crystal",
+   "tag": "i18n:gnome.def.cryo"
+  },
+  {
+   "s": "Brimstone Mortar",
+   "tag": "i18n:gnome.def.mortar"
+  },
+  {
+   "s": "Defense Ended",
+   "tag": "i18n:gnome.defeat"
+  },
+  {
+   "s": "Endless Wave {cur}",
+   "tag": "i18n:gnome.endlessWave"
+  },
+  {
+   "s": "Defender Pass",
+   "tag": "i18n:gnome.eventPass"
+  },
+  {
+   "s": "Premium milestones + Gnome-Slayer Wreath frame + 1 free daily run + 25% runes",
+   "tag": "i18n:gnome.eventPassDesc"
+  },
+  {
+   "s": "Pass Active",
+   "tag": "i18n:gnome.eventPassOwned"
+  },
+  {
+   "s": "Leave Battle",
+   "tag": "i18n:gnome.exit.btn"
+  },
+  {
+   "s": "Continue Battle",
+   "tag": "i18n:gnome.exit.cancel"
+  },
+  {
+   "s": "Finish & Exit",
+   "tag": "i18n:gnome.exit.confirm"
+  },
+  {
+   "s": "Battle is paused. Leaving now records your run and awards points & runes for gnomes slain so far.",
+   "tag": "i18n:gnome.exit.desc"
+  },
+  {
+   "s": "End Battle Early?",
+   "tag": "i18n:gnome.exit.title"
+  },
+  {
+   "s": "First Win Bonus!",
+   "tag": "i18n:gnome.firstWin.badge"
+  },
+  {
+   "s": "CLAIMED TODAY",
+   "tag": "i18n:gnome.firstWin.claimed"
+  },
+  {
+   "s": "+50% Score, +50% Xmas Runes & +10 Arcane Shards on your first victory today!",
+   "tag": "i18n:gnome.firstWin.desc"
+  },
+  {
+   "s": "BONUS READY",
+   "tag": "i18n:gnome.firstWin.ready"
+  },
+  {
+   "s": "First Win of the Day",
+   "tag": "i18n:gnome.firstWin.title"
+  },
+  {
+   "s": "Frame",
+   "tag": "i18n:gnome.frameLabel"
+  },
+  {
+   "s": "How to Play",
+   "tag": "i18n:gnome.help.btn"
+  },
+  {
+   "s": "Got it, to battle!",
+   "tag": "i18n:gnome.help.cta"
+  },
+  {
+   "s": "Stop waves of mutant gnomes before they breach the Frost Gate on the left. The event spans 4 Acts (5 days each), with Endless Mode unlocking in Act 4.",
+   "tag": "i18n:gnome.help.goalBody"
+  },
+  {
+   "s": "1. Battle Goal",
+   "tag": "i18n:gnome.help.goalTitle"
+  },
+  {
+   "s": "You have a 15-second prep phase before Wave 1 — plant 2–3 Runebinders in column 1 first! Tap glowing orbs for 100% Starlight (missed orbs safely auto-collect 50%). Pick a defender and tap an open tile, or use the Shovel to remove one.",
+   "tag": "i18n:gnome.help.playBody"
+  },
+  {
+   "s": "2. Starlight & Placement",
+   "tag": "i18n:gnome.help.playTitle"
+  },
+  {
+   "s": "Pulsing red arrows warn you 3s before gnomes enter a lane. Clearing a wave early awards +15 ✨ bonus Starlight, and your First Win of the Day grants +50% score, +50% runes & +10 shards. Each lane also has a one-time Frost Sweeper on the left.",
+   "tag": "i18n:gnome.help.tacticsBody"
+  },
+  {
+   "s": "4. Gate Defense & Upgrades",
+   "tag": "i18n:gnome.help.tacticsTitle"
+  },
+  {
+   "s": "Gnome Invasion Guide",
+   "tag": "i18n:gnome.help.title"
+  },
+  {
+   "s": "Armed frost proximity mine — waits on the tile and blasts 3×3 when a gnome approaches.",
+   "tag": "i18n:gnome.help.unit.bellbomb"
+  },
+  {
+   "s": "Heavy frontline tank — blocks gnomes and cleaves them up close.",
+   "tag": "i18n:gnome.help.unit.blood_knight_m"
+  },
+  {
+   "s": "Fires frost lances that slow enemies marching down the lane.",
+   "tag": "i18n:gnome.help.unit.cryo"
+  },
+  {
+   "s": "Lobs arcing fire shells that deal AoE splash damage to packs.",
+   "tag": "i18n:gnome.help.unit.mortar"
+  },
+  {
+   "s": "Generates Starlight orbs — place her safely in the back columns.",
+   "tag": "i18n:gnome.help.unit.runebinder_f"
+  },
+  {
+   "s": "Rapid ranged shooter — fires shadow bolts down the entire lane.",
+   "tag": "i18n:gnome.help.unit.shadow_stalker_f"
+  },
+  {
+   "s": "3. Your Heroes & Constructs",
+   "tag": "i18n:gnome.help.unitsTitle"
+  },
+  {
+   "s": "Plant in a gnome lane — arms and detonates 3×3 when gnomes approach!",
+   "tag": "i18n:gnome.hint.bomb"
+  },
+  {
+   "s": "Place in back (col 1) — generates Starlight orbs.",
+   "tag": "i18n:gnome.hint.generator"
+  },
+  {
+   "s": "Ranged shooter — place behind melee, fires down the lane.",
+   "tag": "i18n:gnome.hint.shooter"
+  },
+  {
+   "s": "Shovel mode — tap a placed defender to remove it.",
+   "tag": "i18n:gnome.hint.shovel"
+  },
+  {
+   "s": "Ranged frost pylon — shoots and slows gnomes in the lane.",
+   "tag": "i18n:gnome.hint.slow"
+  },
+  {
+   "s": "Ranged mortar — lobs fire shells that splash packs.",
+   "tag": "i18n:gnome.hint.splash"
+  },
+  {
+   "s": "Melee shield — place in front to block and cleave gnomes!",
+   "tag": "i18n:gnome.hint.tank"
+  },
+  {
+   "s": "This seasonal event is currently inactive. Watch for the next January launch!",
+   "tag": "i18n:gnome.inactive"
+  },
+  {
+   "s": "Locked",
+   "tag": "i18n:gnome.locked"
+  },
+  {
+   "s": "MAX",
+   "tag": "i18n:gnome.maxLv"
+  },
+  {
+   "s": "Frost Gale (+20% Score)",
+   "tag": "i18n:gnome.mod.frost_gale_day"
+  },
+  {
+   "s": "Standard conditions",
+   "tag": "i18n:gnome.mod.none"
+  },
+  {
+   "s": "+20% Attack Speed",
+   "tag": "i18n:gnome.mod.rapid_fire_day"
+  },
+  {
+   "s": "+30% Starlight",
+   "tag": "i18n:gnome.mod.starlight_surge_day"
+  },
+  {
+   "s": "Next Milestone: {cur} / {target}",
+   "tag": "i18n:gnome.nextMilestone"
+  },
+  {
+   "s": "Play Again",
+   "tag": "i18n:gnome.result.playAgain"
+  },
+  {
+   "s": "Xmas Runes",
+   "tag": "i18n:gnome.result.runes"
+  },
+  {
+   "s": "Score",
+   "tag": "i18n:gnome.result.score"
+  },
+  {
+   "s": "Shards",
+   "tag": "i18n:gnome.result.shards"
+  },
+  {
+   "s": "Upgrade Squad",
+   "tag": "i18n:gnome.result.upgradeReady"
+  },
+  {
+   "s": "Waves Cleared",
+   "tag": "i18n:gnome.result.waves"
+  },
+  {
+   "s": "End Run",
+   "tag": "i18n:gnome.reviveDecline"
+  },
+  {
+   "s": "Restore Frost Sweepers and blast frontline gnomes to save your run and victory bonus.",
+   "tag": "i18n:gnome.reviveDesc"
+  },
+  {
+   "s": "The Gate Was Breached!",
+   "tag": "i18n:gnome.reviveTitle"
+  },
+  {
+   "s": "Citadel Siege",
+   "tag": "i18n:gnome.roadmap.act1"
+  },
+  {
+   "s": "Lobber Gnomes",
+   "tag": "i18n:gnome.roadmap.act2"
+  },
+  {
+   "s": "Daily Modifiers + Nutcracker",
+   "tag": "i18n:gnome.roadmap.act3"
+  },
+  {
+   "s": "Krampus Boss + Endless Mode",
+   "tag": "i18n:gnome.roadmap.act4"
+  },
+  {
+   "s": "Season Roadmap (4 Acts)",
+   "tag": "i18n:gnome.roadmap.title"
+  },
+  {
+   "s": "Bomb",
+   "tag": "i18n:gnome.role.bomb"
+  },
+  {
+   "s": "Mana",
+   "tag": "i18n:gnome.role.generator"
+  },
+  {
+   "s": "Ranged",
+   "tag": "i18n:gnome.role.shooter"
+  },
+  {
+   "s": "Slow",
+   "tag": "i18n:gnome.role.slow"
+  },
+  {
+   "s": "Splash",
+   "tag": "i18n:gnome.role.splash"
+  },
+  {
+   "s": "Melee",
+   "tag": "i18n:gnome.role.tank"
+  },
+  {
+   "s": "+{score} pts · +{runes} runes · +{gold} Gold",
+   "tag": "i18n:gnome.runSummary"
+  },
+  {
+   "s": "Runs left today: {n}",
+   "tag": "i18n:gnome.runsLeft"
+  },
+  {
+   "s": "Season Ended",
+   "tag": "i18n:gnome.seasonEnded"
+  },
+  {
+   "s": "Season Progress",
+   "tag": "i18n:gnome.seasonProgress"
+  },
+  {
+   "s": "Shovel",
+   "tag": "i18n:gnome.shovel"
+  },
+  {
+   "s": "Speed",
+   "tag": "i18n:gnome.speed"
+  },
+  {
+   "s": "Ready to upgrade!",
+   "tag": "i18n:gnome.squad.readyHint"
+  },
+  {
+   "s": "Starlight",
+   "tag": "i18n:gnome.starlight"
+  },
+  {
+   "s": "Defense + Endless Mode",
+   "tag": "i18n:gnome.startEndless"
+  },
+  {
+   "s": "Start Defense",
+   "tag": "i18n:gnome.startRun"
+  },
+  {
+   "s": "Defend the Citadel gates against 5 waves of corrupted holiday gnomes!",
+   "tag": "i18n:gnome.subtitle"
+  },
+  {
+   "s": "Defense",
+   "tag": "i18n:gnome.tab.play"
+  },
+  {
+   "s": "Rewards",
+   "tag": "i18n:gnome.tab.rewards"
+  },
+  {
+   "s": "Squad",
+   "tag": "i18n:gnome.tab.squad"
+  },
+  {
+   "s": "Top 10",
+   "tag": "i18n:gnome.tab.top"
+  },
+  {
+   "s": "The Invasion of the Xmas Mutant Gnomes",
+   "tag": "i18n:gnome.title"
+  },
+  {
+   "s": "Title",
+   "tag": "i18n:gnome.titleLabel"
+  },
+  {
+   "s": "Top 10 Prize Pool (Season Finale)",
+   "tag": "i18n:gnome.top.prizesTitle"
+  },
+  {
+   "s": "#1 Place",
+   "tag": "i18n:gnome.top.rank1"
+  },
+  {
+   "s": "#2 Place",
+   "tag": "i18n:gnome.top.rank2"
+  },
+  {
+   "s": "#3 Place",
+   "tag": "i18n:gnome.top.rank3"
+  },
+  {
+   "s": "#4–10 Place",
+   "tag": "i18n:gnome.top.rank4to10"
+  },
+  {
+   "s": "Live Standings",
+   "tag": "i18n:gnome.top.standingsTitle"
+  },
+  {
+   "s": "{n} ready",
+   "tag": "i18n:gnome.unclaimedBadge"
+  },
+  {
+   "s": "Victories",
+   "tag": "i18n:gnome.victories"
+  },
+  {
+   "s": "Victory! Citadel Saved!",
+   "tag": "i18n:gnome.victory"
+  },
+  {
+   "s": "Wave {cur}/{max}",
+   "tag": "i18n:gnome.wave"
+  },
+  {
+   "s": "Hero Name",
+   "tag": "i18n:guest.save.heroName"
+  },
+  {
+   "s": "Free to change now",
+   "tag": "i18n:guest.save.heroNameFree"
+  },
+  {
+   "s": "Hero name must be between 3 and 20 characters.",
+   "tag": "i18n:guest.save.heroNameInvalid"
+  },
+  {
+   "s": "Enter hero name (3–20 chars)",
+   "tag": "i18n:guest.save.heroNamePlaceholder"
+  },
+  {
+   "s": "That hero name is already taken. Please choose another one!",
+   "tag": "i18n:guest.save.heroNameTaken"
+  },
+  {
+   "s": "Choose",
+   "tag": "i18n:guide.pickBtn"
+  },
+  {
+   "s": "Step 4 (1/2): Equip an item on Hero",
+   "tag": "i18n:guide.step4Equip"
+  },
+  {
+   "s": "Step 4 (2/2): Upgrade an item at the Forge",
+   "tag": "i18n:guide.step4Forge"
+  }
+ ]
+}

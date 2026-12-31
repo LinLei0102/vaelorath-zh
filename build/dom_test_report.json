@@ -1,0 +1,46 @@
+{
+ "res": {
+  "exact": {
+   "total": 3166,
+   "ok": 3166,
+   "bad": []
+  },
+  "tpl": {
+   "total": 172,
+   "ok": 172,
+   "bad": []
+  },
+  "split": {
+   "total": 172,
+   "ok": 172,
+   "bad": []
+  },
+  "lang": "zh",
+  "version": "1.0.0",
+  "dictSize": 3338,
+  "tplCount": 169,
+  "menu": [
+   "语言：中文（点击切换到 English）",
+   "重新翻译当前界面 (Alt+R)",
+   "查看汉化状态"
+  ]
+ },
+ "enCheck": {
+  "total": 3510,
+  "ok": 3510,
+  "bad": [],
+  "title": "dom test"
+ },
+ "zhCheck": {
+  "total": 3510,
+  "ok": 3510,
+  "bad": []
+ },
+ "dyn": {
+  "afterAdd": "领取奖励",
+  "afterChange": "领取奖励",
+  "afterSplit": "领取奖励"
+ },
+ "errors": [],
+ "pass": true
+}

@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "Locations",
+   "tag": "i18n:shell.locations"
+  },
+  {
+   "s": "Mail",
+   "tag": "i18n:shell.mail"
+  },
+  {
+   "s": "Your guest session expired. Save your hero to continue.",
+   "tag": "i18n:shell.mandatorySaveReason"
+  },
+  {
+   "s": "Menu",
+   "tag": "i18n:shell.menu"
+  },
+  {
+   "s": "More",
+   "tag": "i18n:shell.more"
+  },
+  {
+   "s": "Battle Pass",
+   "tag": "i18n:shell.pass"
+  },
+  {
+   "s": "Notifications",
+   "tag": "i18n:shell.push"
+  },
+  {
+   "s": "Refreshed!",
+   "tag": "i18n:shell.refreshedOk"
+  },
+  {
+   "s": "Resend",
+   "tag": "i18n:shell.resend"
+  },
+  {
+   "s": "Save Account",
+   "tag": "i18n:shell.saveAccount"
+  },
+  {
+   "s": "Sent!",
+   "tag": "i18n:shell.sentOk"
+  },
+  {
+   "s": "Shards: {n}",
+   "tag": "i18n:shell.shardsTip"
+  },
+  {
+   "s": "Tour",
+   "tag": "i18n:shell.tour"
+  },
+  {
+   "s": "Verify your email ({email}) to unlock all features.",
+   "tag": "i18n:shell.verifyBanner"
+  },
+  {
+   "s": "VIP status active",
+   "tag": "i18n:shell.vipTip"
+  },
+  {
+   "s": "VIP active · {days} days left (until {date})",
+   "tag": "i18n:shell.vipTipDays"
+  },
+  {
+   "s": "VIP active · {hours}h {minutes}m left",
+   "tag": "i18n:shell.vipTipHours"
+  },
+  {
+   "s": "Winter Siege is active!",
+   "tag": "i18n:shell.winterActive"
+  },
+  {
+   "s": "Level {level} · {xp} / {need} XP · {rem} XP left",
+   "tag": "i18n:shell.xpTip"
+  },
+  {
+   "s": "Activate",
+   "tag": "i18n:shop.activate"
+  },
+  {
+   "s": "+100% Bonus",
+   "tag": "i18n:shop.bonus.100"
+  },
+  {
+   "s": "+15% Bonus",
+   "tag": "i18n:shop.bonus.15"
+  },
+  {
+   "s": "+35% Bonus",
+   "tag": "i18n:shop.bonus.40"
+  },
+  {
+   "s": "+65% Bonus",
+   "tag": "i18n:shop.bonus.65"
+  },
+  {
+   "s": "+7d VIP · +10⏳ · +40 [SHARD]",
+   "tag": "i18n:shop.bonus.starter"
+  },
+  {
+   "s": "Chest of Crimson Diamonds",
+   "tag": "i18n:shop.bundle.chest"
+  },
+  {
+   "s": "Pouch of Bloodstones",
+   "tag": "i18n:shop.bundle.pouch"
+  },
+  {
+   "s": "Blood Starter Pack (1×)",
+   "tag": "i18n:shop.bundle.starter"
+  },
+  {
+   "s": "Emperor's Bloodline Treasury",
+   "tag": "i18n:shop.bundle.treasury"
+  },
+  {
+   "s": "Warlord's Vault",
+   "tag": "i18n:shop.bundle.vault"
+  },
+  {
+   "s": "Secure checkout via Tebex Limited (Merchant of Record · Card / PayPal / Apple & Google Pay)",
+   "tag": "i18n:shop.checkoutSub"
+  },
+  {
+   "s": "Confirm Secure Payment (Tebex)",
+   "tag": "i18n:shop.checkoutTitle"
+  },
+  {
+   "s": "Chest Opened",
+   "tag": "i18n:shop.chestOpened"
+  },
+  {
+   "s": "Treasury Chests",
+   "tag": "i18n:shop.chestsTitle"
+  },
+  {
+   "s": "I request immediate delivery of the digital goods and expressly acknowledge that I waive my 14-day EU right of withdrawal (Directive 2011/83/EU, Art. 16(m)). I understand that this payment via Tebex Limited is final and strictly non-refundable.",
+   "tag": "i18n:shop.euWaiver"
+  },
+  {
+   "s": "Extend",
+   "tag": "i18n:shop.extend"
+  },
+  {
+   "s": "Your purchase interest has been recorded! Live card checkout is currently in Early Access preview.",
+   "tag": "i18n:shop.gatewayBody"
+  },
+  {
+   "s": "Selected package",
+   "tag": "i18n:shop.gatewayRecorded"
+  },
+  {
+   "s": "Early Access Payment Gateway Preview",
+   "tag": "i18n:shop.gatewayTitle"
+  },
+  {
+   "s": "Gems",
+   "tag": "i18n:shop.gems"
+  },
+  {
+   "s": "Save your account to unlock the Shop.",
+   "tag": "i18n:shop.guestLocked"
+  },
+  {
+   "s": "Payments are processed by Tebex Limited (official Merchant of Record · EU VAT & invoicing). All digital purchases are final and non-refundable (EU Directive 2011/83/EU, Art. 16(m)). Support:",
+   "tag": "i18n:shop.merchantDisclosure"
+  },
+  {
+   "s": "Not enough Blood Diamonds!",
+   "tag": "i18n:shop.notEnoughGems"
+  },
+  {
+   "s": "Open",
+   "tag": "i18n:shop.open"
+  },
+  {
+   "s": "Open (Free)",
+   "tag": "i18n:shop.openFree"
+  },
+  {
+   "s": "Payment was cancelled.",
+   "tag": "i18n:shop.payCancelled"
+  },
+  {
+   "s": "Pay Now",
+   "tag": "i18n:shop.payNow"
+  },
+  {
+   "s": "Payment received! Gems are being credited.",
+   "tag": "i18n:shop.paySuccess"
+  },
+  {
+   "s": "Payments are temporarily paused.",
+   "tag": "i18n:shop.paymentsPaused"
+  },
+  {
+   "s": "Most Popular",
+   "tag": "i18n:shop.popular"
+  },
+  {
+   "s": "Royal Bundle",
+   "tag": "i18n:shop.royalBundle"
+  },
+  {
+   "s": "{days}d VIP + Battle Pass + {vouchers} skin voucher.",
+   "tag": "i18n:shop.royalBundleDesc"
+  },
+  {
+   "s": "You already own the Premium Pass this season.",
+   "tag": "i18n:shop.royalBundleOwned"
+  },
+  {
+   "s": "Starter Pack",
+   "tag": "i18n:shop.starterPack"
+  },
+  {
+   "s": "One-time Starter Pack: 80 Blood Diamonds + 7 Days VIP (200 Adventure Points, -20% quest time, +25% gold & XP, 2× beast tempering) + 10 Beast Aging Points + 40 Arcane Shards for the Forge.",
+   "tag": "i18n:shop.starterPackTooltip"
+  },
+  {
+   "s": "Support the realm and unlock instant dark rituals.",
+   "tag": "i18n:shop.subtitle"
+  },
+  {
+   "s": "Tebex Terms",
+   "tag": "i18n:shop.tebexTerms"
+  },
+  {
+   "s": "Blood Diamonds Treasury",
+   "tag": "i18n:shop.title"
+  },
+  {
+   "s": "Ember of Ascendant Temper",
+   "tag": "i18n:shop.util.elixir"
+  },
+  {
+   "s": "Sets your active Beast to 100% Tempering immediately.",
+   "tag": "i18n:shop.util.elixirDesc"
+  },
+  {
+   "s": "Ember of Tempering",
+   "tag": "i18n:shop.util.elixir_fertility"
+  },
+  {
+   "s": "Tempers your equipped beast to 100%.",
+   "tag": "i18n:shop.util.elixir_fertility_desc"
+  },
+  {
+   "s": "Sack of Gold",
+   "tag": "i18n:shop.util.gold"
+  },
+  {
+   "s": "Level-scaled instant Gold injection.",
+   "tag": "i18n:shop.util.goldDesc"
+  },
+  {
+   "s": "Points already full",
+   "tag": "i18n:shop.util.reasonApFull"
+  },
+  {
+   "s": "Already 100% tempered",
+   "tag": "i18n:shop.util.reasonMaxTemper"
+  },
+  {
+   "s": "No equipped beast",
+   "tag": "i18n:shop.util.reasonNoBeast"
+  },
+  {
+   "s": "Refill Full Adventure Points",
+   "tag": "i18n:shop.util.refillAp"
+  },
+  {
+   "s": "Restores your Adventure Points to full capacity (100 or 200 for VIP) immediately.",
+   "tag": "i18n:shop.util.refillApDesc"
+  },
+  {
+   "s": "Refill Adventure Points",
+   "tag": "i18n:shop.util.refill_ap"
+  },
+  {
+   "s": "Restores your Adventure Points to full ({max}).",
+   "tag": "i18n:shop.util.refill_ap_desc"
+  },
+  {
+   "s": "+{gold} gold (level × {perLevel}).",
+   "tag": "i18n:shop.util.sack_of_gold_desc"
+  },
+  {
+   "s": "Direct Gem Utility Sinks",
+   "tag": "i18n:shop.utilitiesTitle"
+  },
+  {
+   "s": "VIP {days} days",
+   "tag": "i18n:shop.vipChip"
+  },
+  {
+   "s": "-{timePct}% quest time · {mult}× faster beast tempering · free instant birth · up to {workHours}h mine shifts.",
+   "tag": "i18n:shop.vipPerks"
+  },
+  {
+   "s": "{days}d left",
+   "tag": "i18n:shop.vipRemaining"
+  },
+  {
+   "s": "{hours}h left",
+   "tag": "i18n:shop.vipRemainingHours"
+  },
+  {
+   "s": "Arcane Shield",
+   "tag": "i18n:skill.arcane_shield"
+  },
+  {
+   "s": "Crit Damage",
+   "tag": "i18n:skill.crit_damage"
+  },
+  {
+   "s": "Execute (<35% HP)",
+   "tag": "i18n:skill.execute"
+  },
+  {
+   "s": "Gold Greed",
+   "tag": "i18n:skill.gold_greed"
+  },
+  {
+   "s": "Lifesteal",
+   "tag": "i18n:skill.lifesteal"
+  },
+  {
+   "s": "Thorns",
+   "tag": "i18n:skill.thorns"
+  },
+  {
+   "s": "Arcane Shield: boosts max Combat HP by +{pct}%.",
+   "tag": "i18n:skill.tip.arcane_shield"
+  },
+  {
+   "s": "Crit Damage: increases critical hit damage by +{pct}%.",
+   "tag": "i18n:skill.tip.crit_damage"
+  },
+  {
+   "s": "Evasion: +{pct}% chance to dodge incoming attacks.",
+   "tag": "i18n:skill.tip.evasion"
+  },
+  {
+   "s": "Execute: +{pct}% bonus damage against foes below 35% HP.",
+   "tag": "i18n:skill.tip.execute"
+  },
+  {
+   "s": "Gold Greed: +{pct}% gold from Tavern quests.",
+   "tag": "i18n:skill.tip.gold_greed"
+  },
+  {
+   "s": "Lifesteal: heals for {pct}% of damage dealt.",
+   "tag": "i18n:skill.tip.lifesteal"
+  },
+  {
+   "s": "Thorns: reflects {pct}% of damage taken back to attacker.",
+   "tag": "i18n:skill.tip.thorns"
+  },
+  {
+   "s": "XP Wisdom: +{pct}% XP from Tavern quests.",
+   "tag": "i18n:skill.tip.xp_wisdom"
+  },
+  {
+   "s": "XP Wisdom",
+   "tag": "i18n:skill.xp_wisdom"
+  },
+  {
+   "s": "Amulet",
+   "tag": "i18n:slot.amulet"
+  },
+  {
+   "s": "Boots",
+   "tag": "i18n:slot.boots"
+  },
+  {
+   "s": "Gloves",
+   "tag": "i18n:slot.gloves"
+  },
+  {
+   "s": "Helmet",
+   "tag": "i18n:slot.helmet"
+  },
+  {
+   "s": "Ring",
+   "tag": "i18n:slot.ring"
+  },
+  {
+   "s": "Shield",
+   "tag": "i18n:slot.shield"
+  },
+  {
+   "s": "Weapon",
+   "tag": "i18n:slot.weapon"
+  },
+  {
+   "s": "Arcane Basilisk",
+   "tag": "i18n:species.arcane_basilisk"
+  },
+  {
+   "s": "Ash Wyvern",
+   "tag": "i18n:species.ash_wyvern"
+  },
+  {
+   "s": "Blood Hound",
+   "tag": "i18n:species.blood_hound"
+  },
+  {
+   "s": "Frost Panther",
+   "tag": "i18n:species.frost_panther"
+  },
+  {
+   "s": "Ironhide Bear",
+   "tag": "i18n:species.ironhide_bear"
+  },
+  {
+   "s": "Obsidian Golem",
+   "tag": "i18n:species.obsidian_golem"
+  },
+  {
+   "s": "Shadow Wolf",
+   "tag": "i18n:species.shadow_wolf"
+  },
+  {
+   "s": "Storm Phoenix",
+   "tag": "i18n:species.storm_phoenix"
+  },
+  {
+   "s": "Venom Manticore",
+   "tag": "i18n:species.venom_manticore"
+  },
+  {
+   "s": "The Breeding Altar",
+   "tag": "i18n:stables.tab.altar"
+  },
+  {
+   "s": "Beast Auction",
+   "tag": "i18n:stables.tab.auction"
+  }
+ ]
+}

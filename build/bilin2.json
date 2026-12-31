@@ -1,0 +1,6557 @@
+{
+ "pairs": [
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 32534,
+   "base": "label",
+   "en": [
+    "0. Before Hero Picker"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 32630,
+   "base": "label",
+   "en": [
+    "1. First Tavern Quest (7s)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 32717,
+   "base": "label",
+   "en": [
+    "2. Claim Free VIP"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 32806,
+   "base": "label",
+   "en": [
+    "3. Train Stats (+3)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 32897,
+   "base": "label",
+   "en": [
+    "4. Equip & Forge +1"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 32979,
+   "base": "label",
+   "en": [
+    "5. Buy First Mount"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 33063,
+   "base": "label",
+   "en": [
+    "6. First War Beast"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 33153,
+   "base": "label",
+   "en": [
+    "7. Save Account Gate"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 890,
+   "base": "title",
+   "en": [
+    "Claim 7 Days Free VIP"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 1041,
+   "base": "desc",
+   "en": [
+    "Claim your starter gift in the Treasury: 7 days Free VIP, 200/200 Adventure Points, and +150 Gold."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 1230,
+   "base": "title",
+   "en": [
+    "Train Core Attributes"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 1373,
+   "base": "desc",
+   "en": [
+    "Upgrade your class Primary Stat + Constitution (HP) and Intelligence (opening magic strike & ward)."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 1567,
+   "base": "title",
+   "en": [
+    "Quests & First Mount"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 1708,
+   "base": "desc",
+   "en": [
+    "Run Tavern quests for XP & loot and buy the Field Pony (-10% quest time) in Stables for 250 Gold."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 1903,
+   "base": "title",
+   "en": [
+    "Defeat the Elder Gatekeeper"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 2036,
+   "base": "desc",
+   "en": [
+    "Unlock the 100-floor Dungeon — every 5th floor drops guaranteed milestone gear!"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 2217,
+   "base": "title",
+   "en": [
+    "Adopt & Raise a War Beast"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 2391,
+   "base": "desc",
+   "en": [
+    "Adopt a 0m baby beast in Breeding Pits, raise it to adulthood (1y 6m / 18m+) to equip for combat, and breed higher-GP bloodlines!"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 2650,
+   "base": "badge",
+   "en": [
+    "Hero Fundamentals"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 2717,
+   "base": "routeLabel",
+   "en": [
+    "Go to Hero"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 2813,
+   "base": "title",
+   "en": [
+    "1. Heroes, 3 Classes, Attributes (20 + 5n) & Combat Formula"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 2985,
+   "base": "summary",
+   "en": [
+    "Each class features a distinct primary stat, starting attributes (50 total), and permanent class perks."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 4356,
+   "base": "bullets",
+   "en": [
+    "Attribute Upgrade Cost: Starts at 20 Gold and increases by +5 Gold per point (20, 25, 30...) up to 50 points, then scales smoothly. Every level-up also grants +2 Primary Stat and +1 to all other stats automatically!",
+    "Primary Stat (STR, DEX, or INT by class) determines base weapon damage: Min = Primary × 1.4 + WeaponMin, Max = Primary × 2.2 + WeaponMax.",
+    "Dexterity (DEX): Determines turn initiative, Critical Hit chance (up to 50% base, ×1.75 crit damage), and Evasion (up to 30% base + class/skill bonuses).",
+    "Constitution (CON): Max HP = CON × 25 × (1 + Level × 0.1) × class, beast, clan, and Arcane Shield multipliers.",
+    "Intelligence (INT) — Opening Arcane Strike: At the start of every round, whichever fighter has higher Intelligence deals unblockable magic damage equal to |INT_A − INT_B|!",
+    "Armor & Luck (LCK): Armor mitigates physical damage up to 60%. Luck boosts item drop rate and high-rarity weights in Fortuna RNG.",
+    "Class Switch: Gender swap within your class is free. Switching classes costs 25 [GEM] (all purchased points are kept)."
+   ],
+   "bgCount": 7,
+   "enCount": 7
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 5528,
+   "base": "headers",
+   "en": [
+    "Class",
+    "Primary Stat",
+    "Base Stats (STR/DEX/CON/INT/LCK)",
+    "Signature Class Perks"
+   ],
+   "bgCount": 4,
+   "enCount": 4
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 5966,
+   "base": "rows",
+   "en": [
+    "🛡️ Blood Knight",
+    "Strength (STR)",
+    "+10% Max HP, +12% Armor, +5% Lifesteal",
+    "🗡️ Shadow Stalker",
+    "Dexterity (DEX)",
+    "+8% DEX, +7% Crit Chance, +7% Evasion, +20% Crit DMG",
+    "✨ Runebinder",
+    "Intelligence (INT)",
+    "+15% INT, +6% Max HP, +10% Bonus XP"
+   ],
+   "bgCount": 12,
+   "enCount": 12
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 6438,
+   "base": "tip",
+   "en": [
+    "Never neglect Intelligence even on Blood Knight or Shadow Stalker — it shields you against enemy Opening Arcane Strikes each round!"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 6678,
+   "base": "badge",
+   "en": [
+    "Equipment & Forging"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 6757,
+   "base": "routeLabel",
+   "en": [
+    "Go to Forge"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 6860,
+   "base": "title",
+   "en": [
+    "2. Fortuna RNG, 7 Rarity Tiers, 11 Mythic Sets & Forge (+10)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 7065,
+   "base": "summary",
+   "en": [
+    "396 unique illustrated items with quality rolls (84%–132%), passive skills, and 2/4/6/8-piece Set Bonuses."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 8247,
+   "base": "bullets",
+   "en": [
+    "Quality Roll by Source: Tavern (84%–105%), Merchant (88%–110%), Standard Dungeon (95%–120%), Mythic Dungeon (105%–132%).",
+    "8 Passive Relic Skills: Lifesteal, Thorns, Crit Damage, Evasion, Execute (bonus DMG below 35% foe HP), Gold Greed, XP Wisdom, and Arcane Shield (+% Max HP).",
+    "11 Complete 8-Piece Mythic Sets: Grant escalating bonuses at 2, 4, 6, and 8 equipped pieces (+15% to +18% All Stats at 8/8!).",
+    "Arcane Forge (+1 to +10): Upgrade any item up to +10 using Gold and Arcane Shards. Failed upgrades never destroy your item! Use 1-Click Auto-Salvage in Inventory to melt Common/Uncommon gear into shards.",
+    "Alchemist: Brews 24-hour combat elixirs (+10% stat for Gold or +20% All Stats) and breeding mutagens."
+   ],
+   "bgCount": 5,
+   "enCount": 5
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 9058,
+   "base": "headers",
+   "en": [
+    "Rarity Tier",
+    "Min Level",
+    "Stat Multiplier",
+    "Drop Sources"
+   ],
+   "bgCount": 4,
+   "enCount": 4
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 9830,
+   "base": "rows",
+   "en": [
+    "⚪ Common",
+    "Level 1",
+    "Tavern, Merchant, Dungeons",
+    "🟢 Uncommon",
+    "Level 4",
+    "Tavern, Merchant, Dungeons",
+    "🔵 Rare",
+    "Level 10",
+    "Tavern (Lv 10+), Merchant, Dungeons (guaranteed Floor 5, 10)",
+    "🟣 Epic",
+    "Level 20",
+    "Tavern (Lv 20+), Merchant, Dungeons Floor 15+ & World Dragon V",
+    "🟠 Legendary",
+    "Level 35",
+    "Tavern (~1% Lv 35+), Merchant, Dungeons Floor 36+ & Dragons VIII/XII",
+    "🔴 Ancient",
+    "Level 50",
+    "Merchant (rare Lv 50+), Dungeons Floor 65+",
+    "🌟 Mythic Set",
+    "Level 70",
+    "Dungeon Floor 85+ (100% guaranteed on Floor 100!), Mythic Dungeon & Dragon XV"
+   ],
+   "bgCount": 28,
+   "enCount": 28
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 10556,
+   "base": "badge",
+   "en": [
+    "Daily Progression"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 10630,
+   "base": "routeLabel",
+   "en": [
+    "Go to Stables"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 10750,
+   "base": "title",
+   "en": [
+    "3. Tavern, Adventure Points, Stables (Mounts) & Gold Mines (1–16h)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 10994,
+   "base": "summary",
+   "en": [
+    "Manage your Adventure Points, cut quest durations by up to -85% with Mounts & VIP, and run Mine shifts (up to 10h, or 16h with VIP) while away."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 12630,
+   "base": "bullets",
+   "en": [
+    "Adventure Points: Base cap is 100 Adventure Points (+1 every 15 min). Active VIP doubles the cap to 200 Adventure Points (+1 every 10 min), plus up to +50 from Clan Blood Altar. Also refills on daily UTC reset!",
+    "3 Tavern Quest Tiers: Short (8 Adventure Points, 28% base item drop), Medium (20 Adventure Points, 38% drop), and Long (40 Adventure Points, 50% drop; 25% consolation Gold & Experience on close defeats). Every quest victory also has a 0.5% chance to drop a free breeding mutagen!",
+    "Daily Bounties, Battle Pass & 7-Day Streak: Complete the 3 Daily Bounties in the Tavern for bonus Gold, ⏳ Beast Aging Points (+1/+2/+1), and ⭐ Battle Pass points (which unlock tiers along the 20-tier monthly Royal Battle Pass track, up to 700/day). Claim your 7-Day Streak calendar reward (Day 7 awards +2 [GEM], +10 ⏳ Aging Points, +50 [SHARD] Shards & +250 ⭐ Battle Pass!). Nightly resets for Adventure Points, Merchant stock, Arena attacks, and Beast aging occur automatically at 00:00 UTC with live countdowns.",
+    "Gold Mines (1 to 10 hours, up to 16 hours with VIP): Earn guaranteed passive wages of 20 × Level Gold per hour without spending Adventure Points. Every consecutive hour in a shift also grants a +0.2% chance to unearth a [GEM] Blood Diamond (up to 2.0% at 10h and 3.2% at 16h with VIP)! Cancelling a shift early forfeits that shift’s gold and diamond chance."
+   ],
+   "bgCount": 4,
+   "enCount": 4
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 14110,
+   "base": "headers",
+   "en": [
+    "Riding Mount (Stables)",
+    "Category",
+    "Quest Time Reduction",
+    "Price"
+   ],
+   "bgCount": 4,
+   "enCount": 4
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 14781,
+   "base": "rows",
+   "en": [
+    "🐴 Field Pony",
+    "Horse",
+    "-10% quest time",
+    "250 Gold",
+    "🐎 Armored Warhorse",
+    "Horse",
+    "-20% quest time",
+    "3,500 Gold",
+    "🦂 Dune Skitterer",
+    "Crawler",
+    "-30% quest time",
+    "45 [GEM]",
+    "🦅 Dread Griffin",
+    "Flying Mythic",
+    "-45% quest time",
+    "110 [GEM]",
+    "🐉 Abyssal Skywyrm",
+    "Flying Mythic",
+    "-60% quest time",
+    "220 [GEM]",
+    "🔥 Three-Headed Nightmare",
+    "Horse (Apex)",
+    "-70% quest time",
+    "380 [GEM]",
+    "🦁 Astral Seraph Lion",
+    "Flying (Apex)",
+    "-70% quest time",
+    "380 [GEM]",
+    "🌌 Void Leviathan",
+    "Crawler (Apex)",
+    "-70% quest time",
+    "380 [GEM]",
+    "👑 Jade Sovereign Dragon",
+    "Imperial Apex",
+    "-80% quest time",
+    "520 [GEM]"
+   ],
+   "bgCount": 36,
+   "enCount": 36
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 15506,
+   "base": "badge",
+   "en": [
+    "Bosses & World Raid"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 15576,
+   "base": "routeLabel",
+   "en": [
+    "Go to World Map"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 15683,
+   "base": "title",
+   "en": [
+    "4. Dungeons (100 + 500 Floors) & World Event \"The Dragon Storm\""
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 15911,
+   "base": "summary",
+   "en": [
+    "Conquer 100 Standard Dungeon floors, unlock the 500-floor Mythic Dungeon, and join the server-wide raid against 15 World Dragons at Mount Ildorn."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 17367,
+   "base": "bullets",
+   "en": [
+    "Elder Gatekeeper & Standard Dungeon (Floors 1–100): Defeat the Gatekeeper first to unlock Floor 1. Every 5th floor guarantees a milestone item drop, and Floor 100 guarantees a Mythic Set piece!",
+    "Dungeon Cooldowns: Floors 1–10 (10m win / 15m loss); Floors 11–30 (25m / 45m); Floor 31+ (1h / 2h). Bypass anytime for 2 [GEM].",
+    "Mythic Dungeon (500 Floors): Unlocks after Floor 100. Bosses carry deadly affixes: Enrage (+35% DMG after R6), Regeneration (+0.5% HP/round for first 10 rounds), Armor-Pierce (-50% armor), or Arcane Barrier (+45% armor).",
+    "World Map & The Dragon Storm (Mount Ildorn): When active or scheduled (auto-starts at 03:00 Europe/Sofia with a Royal Mail announcement), tap the glowing medallion on the World Map. All players unite to damage the active World Dragon (Stages 1–15) every 3 hours (bypass for 5 [GEM]).",
+    "Dragon Rewards: Every strike grants Gold & XP. When a dragon falls, the #1 top damage dealer claims the grand trophy — including the 4 exclusive Arcane Dragon Set pieces on Stages V, VIII, XII, and XV!"
+   ],
+   "bgCount": 5,
+   "enCount": 5
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 18522,
+   "base": "badge",
+   "en": [
+    "Genetics & Beast Care"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 18602,
+   "base": "routeLabel",
+   "en": [
+    "Go to Breeding Pits"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 18738,
+   "base": "title",
+   "en": [
+    "5. Breeding Pits: Raising from Baby (0m), Juvenile Play, 4 Tempering Pillars & Passport Hub"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 19028,
+   "base": "summary",
+   "en": [
+    "Adopt or breed a 0-month baby beast, raise it with Juvenile Play to adulthood (1y 6m), manage all Black Market & Alchemist upgrades from its Passport, and scale GP across generations."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 23819,
+   "base": "bullets",
+   "en": [
+    "9 War Beast Species (each grants 2 hero combat stats): Shadow Wolf (DEX/STR), Ironhide Bear (CON/STR), Ash Wyvern (STR/INT), Frost Panther (DEX/LCK), Obsidian Golem (CON/INT), Blood Hound (STR/LCK), Arcane Basilisk (INT/DEX), Venom Manticore (DEX/CON), Storm Phoenix (INT/LCK). Beasts are acquired exclusively by adopting a 0-month pup, breeding, or buying from the Auction House.",
+    "Stage 1 — First Beast vs. Baby Phase (0m to 1y 5m / 0–17m): Your very first adopted War Beast (500 Gold, 500 GP) arrives full-grown at 1y 6m (18m) ready for combat right away! Every subsequent adopted beast and all bred newborns start at 0 months (Baby). You can equip a baby from 0m to earn Tempering from quests and Arena wins, while its combat stats remain inactive until 1y 6m (18m). Between ages 0 and 16 months, play Juvenile Games (🎾 in the Passport, 35 Gold, 1 per new age — via daily aging or ⏳ Aging Points). The first 6 sessions fill 20% Tempering, and EVERY session permanently adds GP-scaled bonus Ferocity & Swiftness above base potential! Normally you can fit up to 9 sessions, or up to 17 sessions with Vial of Slow Embers (+1m/step) for nearly 2× bonus stats!",
+    "Stage 2 — Adulthood at 1 Year & 6 Months (18+ months): At 18 months the beast transforms into its full-grown adult form, activates its full combat stats in battles (Tavern, Dungeons, Arena, World Dragons), and unlocks Breeding at the Altar, Stud Market listing, Gelding (adult males: +12% permanent combat stats!), and Skins.",
+    "4 Pillars of Tempering (0%–100% for beasts raised from 0m): 1) 6 Juvenile Play sessions at ages 0–16m (20% share + permanent bonus stats on every play through 16m!), 2) 15 Tavern quests equipped (30%), 3) 20 Gold trainings (35%), 4) 5 Arena wins equipped (15%). VIP doubles quest/training/arena tempering speed (2x)!",
+    "Aging & Aging Points (⏳): Beasts age +2m/step naturally (+1m/step with Vial of Slow Embers, letting you stack up to 17 Juvenile Play sessions between 0 and 16 months for maximum bonus stats!). You get +2 free Aging Points daily at 00:00 UTC, plus +10 ⏳ + 2 [GEM] + 50 [SHARD] + 250 ⭐ Pass XP on Day 7 of the Daily Streak.",
+    "All-in-One Beast Passport Hub (📜 Passport): Open any beast’s profile to rename, equip, train with Gold (0/20), play Juvenile Games (0/6), age, and use ALL Black Market Artifacts + Moonturn Gender Shift Stone (15 [GEM]), Blood Echo Twin Elixir (25 [GEM]), and Pure-Blood Sigil (15 [GEM]) right from one place! Clan Tag is chosen permanently at birth only.",
+    "GP Inheritance: Offspring inherit Average(Sire GP, Dam GP) + Tempering Bonus (+10 GP when both parents are 100% tempered + up to +8 GP from Clan Breeding Sanctuary!).",
+    "Rare Mutations (max 1 per newborn): Unlocked ONLY when BOTH parents are ${n.beast.mutation.requiredTempering}% tempered! Neither parent mutated (or only 1 mutated): ${Math.round(n.beast.mutation.newChance*100)}% chance for a random rare mutation. Both parents with the SAME mutation: ${Math.round(n.beast.mutation.sameParentsChance*100)}% chance to inherit it + ${Math.round(n.beast.mutation.sameParentsOtherChance*100)}% for a different one. Both parents with DIFFERENT mutations: ${Math.round(n.beast.mutation.differentParentsEachChance*200)}% chance for one of the two + ${Math.round(n.beast.mutation.differentParentsOtherChance*100)}% for a different one. The 4 mutations are: Magma Mutation (+15% all stats & +10% gold), Void Runner (-8% quest time & +10% crit), Aegis Hide (+12% armor & +8% HP), and Blood Frenzy (+10% damage & +6% crit). Exact odds appear in the Breeding Altar, and active mutations are shown in the Beast Passport.",
+    "🎨 Beast Skins & Palette (ADULT beasts 1y 6m+ ONLY): Open \"🎨 Skins & Palette\" in the Breeding Pits to apply a skin to any adult beast for 10 [GEM] (or a voucher) for +5% combat stats & +2% quest gold. Baby beasts cannot wear skins and skins are NEVER inherited! Alongside the 12 official starter coats, players can upload custom hand-drawn or AI-generated JPG/PNG skins for a specific species (250 Gold fee). Approved skins join that species palette and earn the creator +1 [GEM] royalty on every sale; rejected uploads are permanently deleted."
+   ],
+   "bgCount": 9,
+   "enCount": 9
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 28069,
+   "base": "headers",
+   "en": [
+    "Artifact / Mutagen in Beast Passport",
+    "Cost",
+    "Effect on Beast"
+   ],
+   "bgCount": 3,
+   "enCount": 3
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 29126,
+   "base": "rows",
+   "en": [
+    "💧 Vial of Slow Embers",
+    "8 [GEM]",
+    "Ages +1 month instead of +2 — allows up to 17 Juvenile Play sessions (instead of 9) for nearly 2× bonus Ferocity & Swiftness!",
+    "📦 Coffer of the Reaper",
+    "12 [GEM]",
+    "Mystery chest: Gold, Gems, Aging Points & chance for mutagen",
+    "⚧️ Moonturn Stone",
+    "15 [GEM]",
+    "Flips the selected beast’s gender (♂ Male ↔ ♀ Female)",
+    "⚗️ Pure-Blood Sigil",
+    "15 [GEM]",
+    "Guarantees max genetic roll on your next breeding",
+    "❤️ Bonewand of the Lineage",
+    "20 [GEM]",
+    "Adds +2 max breeds to the beast (up to 3 times per beast)",
+    "🧬 Blood Echo (Twins)",
+    "25 [GEM]",
+    "Next birth yields 2 sibling baby beasts",
+    "⏳ Sands of Ages",
+    "25 [GEM]",
+    "Unlimited free manual aging without spending Aging Points (⏳)",
+    "❤️‍🔥 Bloodheart Stone",
+    "30 [GEM]",
+    "Permanent +10% bonus to this beast’s two species combat stats",
+    "🔥 Rune of the Last Ember",
+    "50 [GEM]",
+    "Instantly raises the selected beast’s Tempering to 100%"
+   ],
+   "bgCount": 27,
+   "enCount": 27
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 30158,
+   "base": "badge",
+   "en": [
+    "PvP, Mail & Clans"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 30228,
+   "base": "routeLabel",
+   "en": [
+    "Go to Arena"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 30330,
+   "base": "title",
+   "en": [
+    "6. Coliseum (Arena), Royal Mail & Revenge, and Clan Fortresses"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 30567,
+   "base": "summary",
+   "en": [
+    "Fight for Honor and Gold in the Arena, track attackers via Royal Mail with 1-click Revenge, inspect public Clan Profiles, and build a 60-level Clan Castle."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 33366,
+   "base": "bullets",
+   "en": [
+    "Coliseum (PvP Arena) & Balanced Ladder: You get 10 free attacks daily (1 [GEM] afterwards). Each hero level has a natural Honor bracket (1000 + (Level - 1) × 35). Bots grant modest Honor with diminishing returns above your level bracket, while climbing higher summons high-level Elite Arena Gatekeepers.",
+    "In-Game Alerts & Royal Mail (1-Click Revenge!): Whenever someone attacks you (even while offline!), you receive a prominent In-Game Alert Banner and a detailed report in Royal Mail. Click \"⚔️ Revenge in Arena!\" to pin the attacker at the top of your Arena list!",
+    "Clan Leaderboard & Public Clan Profiles: Browse the Clan Leaderboard in Clans or Arena Hall of Fame. Clicking any clan (or any player’s Clan Badge) opens the Public Clan Profile showing all clan members, their roles, castle buildings, and war history.",
+    "Applications, Leader & Co-Leaders: Players can join a clan ONLY when approved (or invited) by the 👑 Leader or a promoted ⚜️ Co-Leader. All members can donate to the treasury, while only the Leader and Co-Leaders can upgrade castle buildings.",
+    "Daily Castle Blessing & 24h Clan Wars: Every clan member can claim a Daily Castle Blessing once per day (+Gold, +Adventure Points, and +5 Clan Honor scaling with total castle upgrades X/60). In 24-hour Clan Wars, the winner earns +75 Honor and plunders 15% of the losing clan’s treasury (up to 50,000 Gold). Each participant may strike each rival up to 3 times (5h cooldown per target).",
+    "Equalized War Lineups (Fair Roster Matching): When two clans of different sizes go to war, both sides are equalized to the smaller clan’s member count. The smaller clan locks immediately, while the larger clan’s Leader or Co-Leader has a 2-hour warm-up window to pick their fighters. Confirming starts the full 24h war immediately; if the warm-up expires without a manual pick, the server automatically selects the highest-level members.",
+    "Rally Strikes (Inactive-Teammate Catch-Up): After 4 hours of combat, if your clan is strictly trailing in both war score and total attacks and has inactive (or fewer active) fighters in its lineup, active fighters unlock Rally Strikes — up to +3 bonus strikes per target (6 max) with a shorter 2h cooldown. The instant inactive teammates join and close the deficit or the score ties, Rally Strikes turn off automatically so no unfair lead can be gained."
+   ],
+   "bgCount": 7,
+   "enCount": 7
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 35820,
+   "base": "badge",
+   "en": [
+    "VIP & Web App"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 35892,
+   "base": "routeLabel",
+   "en": [
+    "Go to Treasury"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 36021,
+   "base": "title",
+   "en": [
+    "7. VIP Blood Pact (14 Days), Closed-Browser Push Notifications (PWA) & Quick Controls"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 36250,
+   "base": "summary",
+   "en": [
+    "Everything about the 14-day VIP status, installing Vaelorath as a PWA for 24/7 background alerts, and top bar shortcuts."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 38972,
+   "base": "bullets",
+   "en": [
+    "VIP Blood Pact (14 Days for 50 [GEM] + 7-Day Free Starter Gift): Grants 200 Max Adventure Points (2x), faster regen (+1 Adventure Point every 10m instead of 15m), -20% quest time, +25% quest Experience & Gold, up to 16h Gold Mine shifts, 2x faster beast tempering, and 1 free instant birth per day!",
+    "Royal Battle Pass (20 Tiers / Monthly UTC Season): Earn ⭐ Pass Experience from Daily Bounties, Quests, Arena, and Dungeons (up to 700/day). Unlock the Premium track for 100 [GEM] (includes 25 [GEM] cashback + Epic Chest, 2× Blood of Ancients, mutagens & 👑 Royal Frame) or skip a tier for 10 [GEM]! Claim rewards before 00:00 UTC on the 1st of each month.",
+    "One-Time Starter Pack, Forge Luck Rune & Inventory Expansion: Claim the 1× Starter Blood Pack in the Treasury (80 [GEM] + 7d VIP + 10 ⏳ + 40 [SHARD]). At the Blacksmith (+5 and above), toggle the Arcane Luck Rune (12 [GEM], +20% success chance up to 95%), and permanently expand your Hero Backpack from 12 up to 24 slots (15/25/35 [GEM] for +4 slots each).",
+    "🤝 Referral Program (Invite Friends): Tap the blinking \"Invite Friend\" button in the top bar to copy your unique link. When a referred friend reaches Level 8 (with verified email), you earn 350 × your level in Gold (1,500–25,000 Gold, up to 15 gold rewards) and they receive +1,500 Gold, +10 [SHARD], and +3 ⏳! Plus, you automatically earn +5% Blood Diamonds on each friend’s first 3 real purchases (unlimited referrals!) and bonus Chest milestones at 3 and 10 Level 8 recruits.",
+    "Closed-Browser Push Notifications (Background Web Push): Tap the Bell icon 🔔 in the top bar and enable notifications. When showing \"🟢 Background\", Vaelorath’s server dispatches push alerts for finished quests, mines, dungeon cooldowns, beast births, and Arena attacks even when the browser is closed!",
+    "Install as App (PWA) & Mobile Navigation: Open the Bell icon 🔔 menu and tap \"📲 Install App (PWA)\" on Android/Desktop (or Share → Add to Home Screen on iOS). On phones, use the fixed bottom bar and the \"☰ Menu\" button to reach World Map, Dungeon, Merchant, Mines, Stables, Clans, Logs, and Treasury.",
+    "Compact Top Bar Controls: Hover/tap the Level ring for exact Experience; tap the footsteps ring for exact Adventure Points, next-point timer, and time remaining until 100% full; on mobile, the ⚙ Quick Settings button gathers Sound, Push/PWA, Language, Tour, and Bug Report cleanly in one popover."
+   ],
+   "bgCount": 7,
+   "enCount": 7
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 526763,
+   "base": "name",
+   "en": [
+    "Gore-Rat Berserker"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 526877,
+   "base": "name",
+   "en": [
+    "Caustic Ooze Amalgam"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 527002,
+   "base": "name",
+   "en": [
+    "Broodmother Arachnid"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 527123,
+   "base": "name",
+   "en": [
+    "Sludge Maw Wyrm"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 527233,
+   "base": "name",
+   "en": [
+    "Mire Crab Fiend"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 527344,
+   "base": "name",
+   "en": [
+    "Bio-Fungal Spore Fiend"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 527473,
+   "base": "name",
+   "en": [
+    "Necro-Shell Tortoise"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 527591,
+   "base": "name",
+   "en": [
+    "Sewer Tentacle Drake"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 527708,
+   "base": "name",
+   "en": [
+    "Putrid Sludge Monstrosity"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 527830,
+   "base": "name",
+   "en": [
+    "Chained Lycanthrope"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 527953,
+   "base": "name",
+   "en": [
+    "Blind Cage Ogre"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 528063,
+   "base": "name",
+   "en": [
+    "Dungeon Cleaver Butcher"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 528186,
+   "base": "name",
+   "en": [
+    "Two-Headed Cave Ogre"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 528303,
+   "base": "name",
+   "en": [
+    "Ironclad Sledge Executioner"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 528430,
+   "base": "name",
+   "en": [
+    "Suture-Flesh Goliath"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 528560,
+   "base": "name",
+   "en": [
+    "Iron-Masked Chainbeast"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 528685,
+   "base": "name",
+   "en": [
+    "Flesh Amalgam Horror"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 528804,
+   "base": "name",
+   "en": [
+    "Steel-Jaw Trap Berserker"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 528924,
+   "base": "name",
+   "en": [
+    "Spiked Flail Crusher"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 529045,
+   "base": "name",
+   "en": [
+    "Crypt Coffin Titan"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 529171,
+   "base": "name",
+   "en": [
+    "Subterranean Mine Burrower"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 529305,
+   "base": "name",
+   "en": [
+    "Deep-Earth Tunnel Mole"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 529432,
+   "base": "name",
+   "en": [
+    "Chained Cavern Croc"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 529551,
+   "base": "name",
+   "en": [
+    "Amethyst Spire Basilisk"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 529684,
+   "base": "name",
+   "en": [
+    "Prismatic Grotto Slug"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 529808,
+   "base": "name",
+   "en": [
+    "Acidic Mire Drake"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 529926,
+   "base": "name",
+   "en": [
+    "Obsidian Magma Scarab"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 530046,
+   "base": "name",
+   "en": [
+    "Sunken Moss Troll"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 530168,
+   "base": "name",
+   "en": [
+    "Abyssal Chasm Sandworm"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 530296,
+   "base": "name",
+   "en": [
+    "Royal Golden Hornet Queen"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 530429,
+   "base": "name",
+   "en": [
+    "Bibliotheca Grimoire Golem"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 530559,
+   "base": "name",
+   "en": [
+    "Shadow Ink Wraith"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 530680,
+   "base": "name",
+   "en": [
+    "Archive Vault Beholder"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 530805,
+   "base": "name",
+   "en": [
+    "Occult Void Ink Horror"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 530933,
+   "base": "name",
+   "en": [
+    "Rune Parchment Automaton"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 531063,
+   "base": "name",
+   "en": [
+    "Tome Prism Bibliotheca Construct"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 531192,
+   "base": "name",
+   "en": [
+    "Celestial Orrery Astrologer"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 531325,
+   "base": "name",
+   "en": [
+    "Marionette Chain Witch"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 531451,
+   "base": "name",
+   "en": [
+    "Sinister Jester Puppeteer"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 531577,
+   "base": "name",
+   "en": [
+    "Void Monolith Obelisk"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 531700,
+   "base": "name",
+   "en": [
+    "Clockface Cogwork Automaton"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 531825,
+   "base": "name",
+   "en": [
+    "Steamwork Buzzsaw Golem"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 531953,
+   "base": "name",
+   "en": [
+    "Furnace Core Drill Juggernaut"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 532084,
+   "base": "name",
+   "en": [
+    "Brick Kiln Furnace Golem"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 532212,
+   "base": "name",
+   "en": [
+    "Blazing Millstone Juggernaut"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 532339,
+   "base": "name",
+   "en": [
+    "Siege Tower Mimic"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 532454,
+   "base": "name",
+   "en": [
+    "Timber Siege Warwolf"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 532574,
+   "base": "name",
+   "en": [
+    "Urn Spirit Colossus"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 532693,
+   "base": "name",
+   "en": [
+    "Hourglass Chrono Golem"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 532821,
+   "base": "name",
+   "en": [
+    "Impaled Blade Dreadnought"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 532948,
+   "base": "name",
+   "en": [
+    "Moss Fungal Treant"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 533069,
+   "base": "name",
+   "en": [
+    "Bioluminescent Spore Colossus"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 533200,
+   "base": "name",
+   "en": [
+    "Rotwood Bog Behemoth"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 533326,
+   "base": "name",
+   "en": [
+    "Bog Warden Flailmaster"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 533453,
+   "base": "name",
+   "en": [
+    "Moss Treant Cleaver"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 533577,
+   "base": "name",
+   "en": [
+    "Corrupted Siege Ram"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 533700,
+   "base": "name",
+   "en": [
+    "Green-Horned Moss Ram"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 533821,
+   "base": "name",
+   "en": [
+    "Leshy Wendigo Shaman"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 533941,
+   "base": "name",
+   "en": [
+    "Ancient Bramble Tyrant"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 534070,
+   "base": "name",
+   "en": [
+    "Plague Wasp Hive-Mother"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 534195,
+   "base": "name",
+   "en": [
+    "Heretic Inquisitor"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 534321,
+   "base": "name",
+   "en": [
+    "Reliquary Birdcage Hierophant"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 534460,
+   "base": "name",
+   "en": [
+    "Bell Chime Spectre"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 534580,
+   "base": "name",
+   "en": [
+    "Stained Glass Phantom Knight"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 534709,
+   "base": "name",
+   "en": [
+    "Prism Stained-Glass Assassin"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 534834,
+   "base": "name",
+   "en": [
+    "Cathedral Pipe Organ Horror"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 534967,
+   "base": "name",
+   "en": [
+    "Ghostly Requiem Golem"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 535083,
+   "base": "name",
+   "en": [
+    "Dark Hierophant Patriarch"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 535206,
+   "base": "name",
+   "en": [
+    "Crypt Necromancer Queen"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 535340,
+   "base": "name",
+   "en": [
+    "Spectral Banshee Sovereign"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 535472,
+   "base": "name",
+   "en": [
+    "Deep-Sea Angler Deep-One"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 535599,
+   "base": "name",
+   "en": [
+    "Deep-Water Naga Champion"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 535727,
+   "base": "name",
+   "en": [
+    "Abyssal Siren Gorgon"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 535858,
+   "base": "name",
+   "en": [
+    "Medusa Gorgon Queen"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 535981,
+   "base": "name",
+   "en": [
+    "Arachne Broodmother"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 536103,
+   "base": "name",
+   "en": [
+    "Shipwreck Flotsam Dragon"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 536237,
+   "base": "name",
+   "en": [
+    "Ancient Abyssal Crab Titan"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 536370,
+   "base": "name",
+   "en": [
+    "Void Tentacle Leviathan"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 536495,
+   "base": "name",
+   "en": [
+    "Storm Trident Sovereign"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 536620,
+   "base": "name",
+   "en": [
+    "Glacial Frost Titan"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 536746,
+   "base": "name",
+   "en": [
+    "Infernal Forge Knight"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 536870,
+   "base": "name",
+   "en": [
+    "Fiery Minotaur Blacksmith"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 536996,
+   "base": "name",
+   "en": [
+    "Labyrinth Minotaur Champion"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 537127,
+   "base": "name",
+   "en": [
+    "Frost Yeti Berserker"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 537248,
+   "base": "name",
+   "en": [
+    "Magma-Chained Hellspawn"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 537375,
+   "base": "name",
+   "en": [
+    "Volcanic Magma Golem"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 537502,
+   "base": "name",
+   "en": [
+    "Winged Brimstone Demon Centaur"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 537636,
+   "base": "name",
+   "en": [
+    "Belfry Gargoyle Demon"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 537762,
+   "base": "name",
+   "en": [
+    "Winged Scorpion Manticore"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 537900,
+   "base": "name",
+   "en": [
+    "Magma Phoenix of Ruin"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 538026,
+   "base": "name",
+   "en": [
+    "Blood Countess of the Night"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 538160,
+   "base": "name",
+   "en": [
+    "Vampire Count of the Crypt"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 538291,
+   "base": "name",
+   "en": [
+    "Raven Harpy Sovereign"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 538417,
+   "base": "name",
+   "en": [
+    "Armored Imperial Griffin-Lord"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 538549,
+   "base": "name",
+   "en": [
+    "Three-Headed Chimera Monarch"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 538683,
+   "base": "name",
+   "en": [
+    "Lich Summoner Hierophant"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 538803,
+   "base": "name",
+   "en": [
+    "Nether Lich Void Ascendant"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 538930,
+   "base": "name",
+   "en": [
+    "Ember Lich Sovereign"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 539063,
+   "base": "name",
+   "en": [
+    "Death Knight Nightmare Rider"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 539197,
+   "base": "name",
+   "en": [
+    "Sovereign of the Frozen Throne"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 539333,
+   "base": "name",
+   "en": [
+    "Vault Gold Mimic"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 539442,
+   "base": "name",
+   "en": [
+    "Usurper Throne Mimic"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 539565,
+   "base": "name",
+   "en": [
+    "Alchemical Flask Golem"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 539700,
+   "base": "name",
+   "en": [
+    "Spectral Sovereign of Ruin"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 539828,
+   "base": "name",
+   "en": [
+    "Winged Archive Chimera"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 539945,
+   "base": "name",
+   "en": [
+    "Tapestry Loom Devourer"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 540074,
+   "base": "name",
+   "en": [
+    "Fossil Bone Drake"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 540199,
+   "base": "name",
+   "en": [
+    "Poison Cauldron Witch"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 540321,
+   "base": "name",
+   "en": [
+    "Plague Doctor Aberration"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 540453,
+   "base": "name",
+   "en": [
+    "Underdark Black Dragon"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 540579,
+   "base": "name",
+   "en": [
+    "Crimson Thread Weaver"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 540703,
+   "base": "name",
+   "en": [
+    "Nightmare Loom Devourer"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 569505,
+   "base": "desc",
+   "en": [
+    "${$y[u]} ${Cc[o]}"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 582410,
+   "base": "desc",
+   "en": [
+    "${c.en} ${Cc[u]}"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 582499,
+   "base": "name",
+   "en": [
+    "Dragon Ring"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 582852,
+   "base": "desc",
+   "en": [
+    "A blazing ring cast from the blood and gold of Mount Ildorn—an ancient draconic talisman worn only by conquerors of the Dragon Storm."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 583049,
+   "base": "name",
+   "en": [
+    "Dragon Fang Amulet"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 583394,
+   "base": "desc",
+   "en": [
+    "A severed obsidian fang of an elder wyrm bound in arcane runes that siphon vitality from every foe."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 583559,
+   "base": "name",
+   "en": [
+    "Arcane Dragon Shield"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 583912,
+   "base": "desc",
+   "en": [
+    "A legendary bulwark of tempered volcanic steel and arcane seals capable of deflecting ancient dragonfire."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 584081,
+   "base": "name",
+   "en": [
+    "Arcane Dragon Armor"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 584428,
+   "base": "desc",
+   "en": [
+    "The supreme relic of Eliodracor—impenetrable dragonscale plate pulsing with molten magma and pure arcane fury."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 586799,
+   "base": "name",
+   "en": [
+    "Feral Forest Lion"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 586853,
+   "base": "biome",
+   "en": [
+    "near Ravenwood"
+   ],
+   "bgCount": 0,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 586929,
+   "base": "name",
+   "en": [
+    "Wolf-Headed Stalker"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 586987,
+   "base": "biome",
+   "en": [
+    "in the Whispering Woods"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 587069,
+   "base": "name",
+   "en": [
+    "Fanged Cave Burrower"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 587127,
+   "base": "biome",
+   "en": [
+    "near Redfang Cavern"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 587221,
+   "base": "name",
+   "en": [
+    "Darkwood Horned Aurochs"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 587285,
+   "base": "biome",
+   "en": [
+    "in Mistvale Thicket"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 587369,
+   "base": "name",
+   "en": [
+    "Bloated Bog Toad"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 587423,
+   "base": "biome",
+   "en": [
+    "in the Whispering Bog"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 587505,
+   "base": "name",
+   "en": [
+    "Barn Cellar Gremlin"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 587564,
+   "base": "biome",
+   "en": [
+    "around Thornkeep Granary"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 587669,
+   "base": "name",
+   "en": [
+    "Crystalback Ruin Toad"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 587737,
+   "base": "biome",
+   "en": [
+    "beneath Iron Crypt"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 587819,
+   "base": "name",
+   "en": [
+    "Deadwood Briar Leshy"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 587878,
+   "base": "biome",
+   "en": [
+    "in Wraithmoor Woods"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 587962,
+   "base": "name",
+   "en": [
+    "Horned Mire Salamander"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 588030,
+   "base": "biome",
+   "en": [
+    "in Sunken Fen"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 588109,
+   "base": "name",
+   "en": [
+    "Ancient Moss Treant"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 588170,
+   "base": "biome",
+   "en": [
+    "deep in Elderwood"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 588246,
+   "base": "name",
+   "en": [
+    "Crooked Night Hag"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 588303,
+   "base": "biome",
+   "en": [
+    "at Gallow’s Ridge"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 588378,
+   "base": "name",
+   "en": [
+    "Swamp Stump Imp"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 588429,
+   "base": "biome",
+   "en": [
+    "across Mire of Sighs"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 588520,
+   "base": "name",
+   "en": [
+    "Millpond Vodyanoy"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 588581,
+   "base": "biome",
+   "en": [
+    "at Duskwater Mill"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 588673,
+   "base": "name",
+   "en": [
+    "Twin-Headed Cave Serpent"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 588737,
+   "base": "biome",
+   "en": [
+    "inside Bone Hollow"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 588817,
+   "base": "name",
+   "en": [
+    "Graveyard Crypt Ghoul"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 588877,
+   "base": "biome",
+   "en": [
+    "beneath Dread Vault"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 588960,
+   "base": "name",
+   "en": [
+    "Fuming Forest Catoblepas"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 589028,
+   "base": "biome",
+   "en": [
+    "at Ashfall Crag"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 589107,
+   "base": "name",
+   "en": [
+    "Abyssal Sea-Monk"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 589163,
+   "base": "biome",
+   "en": [
+    "along Blackspire Coast"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 589251,
+   "base": "name",
+   "en": [
+    "Winged Cave Lindworm"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 589314,
+   "base": "biome",
+   "en": [
+    "at Deadman’s Cavern"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 589398,
+   "base": "name",
+   "en": [
+    "Rooftop Horned Chort"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 589454,
+   "base": "biome",
+   "en": [
+    "above Blood Road Village"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 589552,
+   "base": "name",
+   "en": [
+    "Flame-Capped Bog Sprite"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 589619,
+   "base": "biome",
+   "en": [
+    "in the Cursed Marshes"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 589711,
+   "base": "name",
+   "en": [
+    "Cave Goblin Raider"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 589771,
+   "base": "biome",
+   "en": [
+    "in Redfang Tunnels"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 589859,
+   "base": "name",
+   "en": [
+    "Blood-Scarred Razorback"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 589919,
+   "base": "biome",
+   "en": [
+    "in Darkwood Briars"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 590010,
+   "base": "name",
+   "en": [
+    "Drowned Swamp Walker"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 590071,
+   "base": "biome",
+   "en": [
+    "in Pale Wastes Mire"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 590157,
+   "base": "name",
+   "en": [
+    "Giant Venomous Tarantula"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 590223,
+   "base": "biome",
+   "en": [
+    "inside Webbed Hollow"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 590307,
+   "base": "name",
+   "en": [
+    "Rabid Direwolf"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 590351,
+   "base": "biome",
+   "en": [
+    "near Ravenwood"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 590431,
+   "base": "name",
+   "en": [
+    "Crypt Executioner"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 590485,
+   "base": "biome",
+   "en": [
+    "beneath Iron Crypt"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 590569,
+   "base": "name",
+   "en": [
+    "Highway Marauder"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 590620,
+   "base": "biome",
+   "en": [
+    "along the Blood Road"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 590697,
+   "base": "name",
+   "en": [
+    "Plague Ogre"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 590738,
+   "base": "biome",
+   "en": [
+    "in the Cursed Marshes"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 590825,
+   "base": "name",
+   "en": [
+    "Abyssal Drake"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 590873,
+   "base": "biome",
+   "en": [
+    "at Ashfall Crag"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 590940,
+   "base": "name",
+   "en": [
+    "Three-Headed Lamya"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 590991,
+   "base": "biome",
+   "en": [
+    "at the Locked Springs"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 591056,
+   "base": "questTitle",
+   "en": [
+    "Unseal the Waters from the Three-Headed Lamya"
+   ],
+   "bgCount": 0,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 591178,
+   "base": "name",
+   "en": [
+    "Hailstorm Hala"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 591227,
+   "base": "biome",
+   "en": [
+    "above the Ruined Harvest"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 591292,
+   "base": "questTitle",
+   "en": [
+    "Dispel the Hailstorm Hala over the Fields"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 591420,
+   "base": "name",
+   "en": [
+    "Night Karakondzhul"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 591475,
+   "base": "biome",
+   "en": [
+    "on the Dirty Days Ridge"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 591546,
+   "base": "questTitle",
+   "en": [
+    "Survive the Dirty Days: Ambush of the Karakondzhul"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 591690,
+   "base": "name",
+   "en": [
+    "Shadow Talasam"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 591739,
+   "base": "biome",
+   "en": [
+    "in the Walled-In Ruins"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 591811,
+   "base": "questTitle",
+   "en": [
+    "Banish the Walled-In Shadow of the Talasam"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 591934,
+   "base": "name",
+   "en": [
+    "Blood-Swollen Upir"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 591994,
+   "base": "biome",
+   "en": [
+    "at the Unhallowed Graveyard"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 592063,
+   "base": "questTitle",
+   "en": [
+    "Destroy the Blood-Swollen Upir Before Day 40"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 592192,
+   "base": "name",
+   "en": [
+    "Eclipse Varkolak"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 592245,
+   "base": "biome",
+   "en": [
+    "under the Devoured Moon"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 592308,
+   "base": "questTitle",
+   "en": [
+    "Hunt the Varkolak Beneath the Lunar Eclipse"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 592432,
+   "base": "name",
+   "en": [
+    "Shrieking Navi"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 592478,
+   "base": "biome",
+   "en": [
+    "outside the Birth Chamber"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 592552,
+   "base": "questTitle",
+   "en": [
+    "Drive the Shrieking Navi from the Cradle"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 592670,
+   "base": "name",
+   "en": [
+    "Nightmare Mora"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 592719,
+   "base": "biome",
+   "en": [
+    "in the Sleepless Cottage"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 592784,
+   "base": "questTitle",
+   "en": [
+    "Break the Suffocating Grip of the Mora"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 592911,
+   "base": "name",
+   "en": [
+    "Night Witch Brodnitsa"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 592967,
+   "base": "biome",
+   "en": [
+    "over the Withered Pastures"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 593038,
+   "base": "questTitle",
+   "en": [
+    "Shatter the Harvest Curse of the Brodnitsa"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 593165,
+   "base": "name",
+   "en": [
+    "Baba Yaga (Forest Mother)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 593233,
+   "base": "biome",
+   "en": [
+    "deep in the Iron-Toothed Woods"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 593305,
+   "base": "questTitle",
+   "en": [
+    "Escape the Chicken-Legged Hut of Baba Yaga"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 593438,
+   "base": "name",
+   "en": [
+    "Mountain Samodiva"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 593493,
+   "base": "biome",
+   "en": [
+    "at the Moonlit Glade"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 593557,
+   "base": "questTitle",
+   "en": [
+    "Defy the Enchanted Horo of the Samodiva"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 593681,
+   "base": "name",
+   "en": [
+    "Whirlpool Yuda"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 593726,
+   "base": "biome",
+   "en": [
+    "in the Raging Gorge"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 593789,
+   "base": "questTitle",
+   "en": [
+    "Break the Deadly Whirlpool of the Yuda"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 593913,
+   "base": "name",
+   "en": [
+    "Luring Rusalka"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 593961,
+   "base": "biome",
+   "en": [
+    "during Rusalka Week"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 594024,
+   "base": "questTitle",
+   "en": [
+    "Resist the Fatal Dance of the Rusalka"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 594146,
+   "base": "name",
+   "en": [
+    "Vodnik (Water Bull)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 594203,
+   "base": "biome",
+   "en": [
+    "at the Bottomless Pool"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 594269,
+   "base": "questTitle",
+   "en": [
+    "Slay the Roaring Water Bull of the Black Pool"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 594394,
+   "base": "name",
+   "en": [
+    "One-Eyed Psoglavets"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 594449,
+   "base": "biome",
+   "en": [
+    "inside the Bone-Strewn Cave"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 594515,
+   "base": "questTitle",
+   "en": [
+    "Hunt the Iron-Clawed Psoglavets in Its Lair"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 594646,
+   "base": "name",
+   "en": [
+    "The Black Plague"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 594694,
+   "base": "biome",
+   "en": [
+    "at the Marked Village Gates"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 594773,
+   "base": "questTitle",
+   "en": [
+    "Drive the Black Plague from the Marked Village"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 594906,
+   "base": "name",
+   "en": [
+    "The Three Orisnitsi"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 594959,
+   "base": "biome",
+   "en": [
+    "on the Third Night of Fate"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 595029,
+   "base": "questTitle",
+   "en": [
+    "Challenge the Dark Decree of the Three Orisnitsi"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 595163,
+   "base": "name",
+   "en": [
+    "Subterranean Dzhin"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 595223,
+   "base": "biome",
+   "en": [
+    "in the Haunted Crossroads"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 595294,
+   "base": "questTitle",
+   "en": [
+    "Exorcise the Shapeshifting Dzhin from the Village"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 595422,
+   "base": "name",
+   "en": [
+    "Golden-Winged Zmey"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 595474,
+   "base": "biome",
+   "en": [
+    "over the Burning Peaks"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 595536,
+   "base": "questTitle",
+   "en": [
+    "Rescue the Stolen Maiden from the Golden-Winged Zmey"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 595678,
+   "base": "name",
+   "en": [
+    "Night Kikimora"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 595726,
+   "base": "biome",
+   "en": [
+    "behind the Creaking Hearth"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 595797,
+   "base": "questTitle",
+   "en": [
+    "Banish the Hair-Tangling Kikimora from the House"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 596488,
+   "base": "name",
+   "en": [
+    "[Mythic ${o}] ${g.nameEn}"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 596779,
+   "base": "name",
+   "en": [
+    "Floor ${o} Boss"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 597518,
+   "base": "status",
+   "en": [
+    "Independent Developer (Individual Operator of Vaelorath)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 597635,
+   "base": "country",
+   "en": [
+    "Republic of Bulgaria (European Union)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 612896,
+   "base": "name",
+   "en": [
+    "Cinderling"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 612966,
+   "base": "title",
+   "en": [
+    "World Dragon I · Foothill Sentry"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 613127,
+   "base": "lore",
+   "en": [
+    "A massive ember drake descending the slopes of Mount Ildorn. Join forces across the realm to break its hide!"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 613372,
+   "base": "name",
+   "en": [
+    "Coalwing"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 613433,
+   "base": "title",
+   "en": [
+    "World Dragon II · The Kindled"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 613573,
+   "base": "lore",
+   "en": [
+    "Its wings blanket entire valleys in glowing ash. Only a concerted siege can bring it down."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 613804,
+   "base": "name",
+   "en": [
+    "Sparkspitter"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 613872,
+   "base": "title",
+   "en": [
+    "World Dragon III · Ashfang"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 613996,
+   "base": "lore",
+   "en": [
+    "A colossus from the basalt caverns whose jaws pour torrents of molten sparks."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 614211,
+   "base": "name",
+   "en": [
+    "Pyroclast"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 614277,
+   "base": "title",
+   "en": [
+    "World Dragon IV · Magma-Scaled"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 614394,
+   "base": "lore",
+   "en": [
+    "A colossus plated in molten stone, risen from the volcanic rifts below the crater."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 614621,
+   "base": "name",
+   "en": [
+    "Ignis of the Crater"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 614700,
+   "base": "title",
+   "en": [
+    "World Dragon V · Keeper of the Ring"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 614860,
+   "base": "lore",
+   "en": [
+    "Commander of the vanguard brood. The top damage hero wins the forged Dragon Ring!"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 615140,
+   "base": "name",
+   "en": [
+    "Brimstoneback"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 615206,
+   "base": "title",
+   "en": [
+    "World Dragon VI · Sulfur Breath"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 615327,
+   "base": "lore",
+   "en": [
+    "A gigantic volcanic wyvern leaving seas of boiling sulfur in its wake."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 615538,
+   "base": "name",
+   "en": [
+    "Obsidianus"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 615604,
+   "base": "title",
+   "en": [
+    "World Dragon VII · Blackrock Tyrant"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 615742,
+   "base": "lore",
+   "en": [
+    "Its volcanic-glass hide demands the combined strikes of dozens of heroes to crack."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 615962,
+   "base": "name",
+   "en": [
+    "Cindermaw"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 616032,
+   "base": "title",
+   "en": [
+    "World Dragon VIII · Lord of the Fang"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 616185,
+   "base": "lore",
+   "en": [
+    "Its white-hot breath pierces heavy shields—the #1 damage dealer wins the Dragon Fang Amulet!"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 616511,
+   "base": "name",
+   "en": [
+    "Ashen Sun"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 616572,
+   "base": "title",
+   "en": [
+    "World Dragon IX · White-Hot Flame"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 616690,
+   "base": "lore",
+   "en": [
+    "The white-hot glow of its blazing chest illuminates the entire continent by night."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 616919,
+   "base": "name",
+   "en": [
+    "Stormscale"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 616984,
+   "base": "title",
+   "en": [
+    "World Dragon X · Sky Thunder"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 617103,
+   "base": "lore",
+   "en": [
+    "An ancient storm dragon calling violet lightning down across the battlefield."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 617335,
+   "base": "name",
+   "en": [
+    "Arcanewing"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 617410,
+   "base": "title",
+   "en": [
+    "World Dragon XI · Cursed Elder"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 617548,
+   "base": "lore",
+   "en": [
+    "Ancient runic blood shields its hide—the whole realm must rally to fell it."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 617781,
+   "base": "name",
+   "en": [
+    "Vulcan Bastion"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 617861,
+   "base": "title",
+   "en": [
+    "World Dragon XII · Warden of the Arcane Shield"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 618015,
+   "base": "lore",
+   "en": [
+    "Living fortress of the inner sanctum. The top damage dealer wins the Arcane Dragon Shield!"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 618346,
+   "base": "name",
+   "en": [
+    "Crimson Cataclysm"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 618425,
+   "base": "title",
+   "en": [
+    "World Dragon XIII · Herald of Ruin"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 618567,
+   "base": "lore",
+   "en": [
+    "Its fury scorches the heavens, and its fall heralds the final siege."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 618799,
+   "base": "name",
+   "en": [
+    "Abyssal Dreadwyrm"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 618882,
+   "base": "title",
+   "en": [
+    "World Dragon XIV · Hand of Eliodracor"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 619032,
+   "base": "lore",
+   "en": [
+    "Final guardian before the Dragon King’s throne—every strike from the realm counts!"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 619276,
+   "base": "name",
+   "en": [
+    "Eliodracor"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 619357,
+   "base": "title",
+   "en": [
+    "World Boss XV · Ancient Sovereign of Mount Ildorn"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 619545,
+   "base": "lore",
+   "en": [
+    "Titanic Sovereign of all dragons! Whoever deals the highest total damage claims the Arcane Dragon Armor and +25 💎!"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 621449,
+   "base": "name",
+   "en": [
+    "Mercenary Iron Chest"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 621596,
+   "base": "subtitle",
+   "en": [
+    "Level-scaled item + 8 🔮 Arcane Shards (Common/Uncommon base, 22% Rare/Epic jackpot)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 621921,
+   "base": "name",
+   "en": [
+    "Royal Silver Chest"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 622051,
+   "base": "subtitle",
+   "en": [
+    "Level-scaled item + 22 🔮 Arcane Shards (25% chance for Epic / Legendary / Ancient)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 622369,
+   "base": "name",
+   "en": [
+    "Blood Mythic Chest"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 622520,
+   "base": "subtitle",
+   "en": [
+    "Elite level-scaled item + 55 🔮 Arcane Shards (Uncommon+ guaranteed, Ancient & Mythic Set jackpot!)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 623281,
+   "base": "title",
+   "en": [
+    "Recruiter of Vaelorath"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 623572,
+   "base": "name",
+   "en": [
+    "Blood Moon"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 623826,
+   "base": "name",
+   "en": [
+    "Frost Phantom"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 624089,
+   "base": "name",
+   "en": [
+    "Golden Emperor"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 624345,
+   "base": "name",
+   "en": [
+    "Obsidian Magma"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 624610,
+   "base": "name",
+   "en": [
+    "Astral Starfall"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 624873,
+   "base": "name",
+   "en": [
+    "Emerald Venom"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 625128,
+   "base": "name",
+   "en": [
+    "Silver Albino"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 625385,
+   "base": "name",
+   "en": [
+    "Storm Lightning"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 625653,
+   "base": "name",
+   "en": [
+    "Shadow Wraith"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 625916,
+   "base": "name",
+   "en": [
+    "Solar Crown"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 626175,
+   "base": "name",
+   "en": [
+    "Amethyst Rune"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 626432,
+   "base": "name",
+   "en": [
+    "Ashen Phoenix"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 627559,
+   "base": "label",
+   "en": [
+    "Gold (×150/lv)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 627668,
+   "base": "label",
+   "en": [
+    "+3 💎 Gems"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 627789,
+   "base": "label",
+   "en": [
+    "+40 ⚡ Adventure Points"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 627905,
+   "base": "label",
+   "en": [
+    "+25 🔮 Shards"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 628026,
+   "base": "label",
+   "en": [
+    "+15 🔮 Shards"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 628139,
+   "base": "label",
+   "en": [
+    "+4 ⏳ Aging Pts"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 628254,
+   "base": "label",
+   "en": [
+    "+2 ⏳ Aging Pts"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 628375,
+   "base": "label",
+   "en": [
+    "🥈 Royal Silver Chest"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 628502,
+   "base": "label",
+   "en": [
+    "📦 Iron Chest"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 628636,
+   "base": "label",
+   "en": [
+    "Blood of Ancients (+20%)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 628768,
+   "base": "label",
+   "en": [
+    "Gold (×200/lv)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 628879,
+   "base": "label",
+   "en": [
+    "+30 🔮 Shards"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 629006,
+   "base": "label",
+   "en": [
+    "+50 ⚡ Adventure Points"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 629120,
+   "base": "label",
+   "en": [
+    "+5 ⏳ Aging Pts"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 629237,
+   "base": "label",
+   "en": [
+    "+20 🔮 Shards"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 629350,
+   "base": "label",
+   "en": [
+    "+4 💎 Gems"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 629463,
+   "base": "label",
+   "en": [
+    "+2 ⏳ Aging Pts"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 629591,
+   "base": "label",
+   "en": [
+    "Purity Catalyst"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 629716,
+   "base": "label",
+   "en": [
+    "📦 Iron Chest"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 629827,
+   "base": "label",
+   "en": [
+    "+6 💎 Gems"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 629946,
+   "base": "label",
+   "en": [
+    "Gold (×250/lv)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 630067,
+   "base": "label",
+   "en": [
+    "🥈 Royal Silver Chest"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 630194,
+   "base": "label",
+   "en": [
+    "+60 ⚡ Adventure Points"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 630308,
+   "base": "label",
+   "en": [
+    "+6 ⏳ Aging Pts"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 630426,
+   "base": "label",
+   "en": [
+    "+25 🔮 Shards"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 630544,
+   "base": "label",
+   "en": [
+    "Gold (×600/lv)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 630660,
+   "base": "label",
+   "en": [
+    "+3 ⏳ Aging Pts"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 630779,
+   "base": "label",
+   "en": [
+    "Twin Elixir"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 630899,
+   "base": "label",
+   "en": [
+    "🥈 Royal Silver Chest"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 631027,
+   "base": "label",
+   "en": [
+    "👑 Blood Mythic Chest"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 631158,
+   "base": "label",
+   "en": [
+    "Gold (×350/lv)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 631269,
+   "base": "label",
+   "en": [
+    "+50 🔮 Shards"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 631397,
+   "base": "label",
+   "en": [
+    "+80 ⚡ Adventure Points"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 631513,
+   "base": "label",
+   "en": [
+    "+10 ⏳ Aging Pts"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 631630,
+   "base": "label",
+   "en": [
+    "+4 ⏳ Aging Pts"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 631762,
+   "base": "label",
+   "en": [
+    "Blood of Ancients (+20%)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 631892,
+   "base": "label",
+   "en": [
+    "+45 🔮 Shards"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 632021,
+   "base": "label",
+   "en": [
+    "👑 Blood Mythic Chest"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 632147,
+   "base": "label",
+   "en": [
+    "+5 💎 Gems"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 632272,
+   "base": "label",
+   "en": [
+    "👑 Royal Frame + 12 💎"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 638480,
+   "base": "name",
+   "en": [
+    "Clan Citadel"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 638618,
+   "base": "desc",
+   "en": [
+    "Increases clan member capacity from 10 up to 30 (+2 per level) and grants up to +20% Max HP to all members."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 638994,
+   "base": "name",
+   "en": [
+    "War Hall"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 639104,
+   "base": "desc",
+   "en": [
+    "Grants +2% per level (up to +20%) to Strength, Dexterity, and Intelligence for all members."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 639449,
+   "base": "name",
+   "en": [
+    "Golden Treasury"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 639566,
+   "base": "desc",
+   "en": [
+    "Boosts Gold and XP from all quests and dungeons by +3% per level (up to +30%)."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 639888,
+   "base": "name",
+   "en": [
+    "Clan Breeding Sanctuary"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 640050,
+   "base": "desc",
+   "en": [
+    "Unlocks the Clan Breeding Affix and smoothly grants +1 to +8 bonus GP to newborn beasts (8 prestige levels)."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 640568,
+   "base": "name",
+   "en": [
+    "Arcane Sanctum"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 640685,
+   "base": "desc",
+   "en": [
+    "Adds +1.5% per level (up to +15%) bonus success chance when forging items (+4 to +10)."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 641039,
+   "base": "name",
+   "en": [
+    "Blood Altar"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 641152,
+   "base": "desc",
+   "en": [
+    "Grants +5 per level (up to +50) extra Max Adventure Points to all clan members."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 642268,
+   "base": "reason",
+   "en": [
+    "Beast is too old for Juvenile Play (ages 0–16 months only)."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 642457,
+   "base": "reason",
+   "en": [
+    "Already played at this age. Age the beast (⏳) or wait for the next day!"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 643667,
+   "base": "title",
+   "en": [
+    "Step 1: Complete Your First Tavern Mission"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 643855,
+   "base": "desc",
+   "en": [
+    "Go to the Tavern and launch your first mission (only 7 seconds!). Defeat the monster to earn experience, gold, and your first item."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 644048,
+   "base": "rewardText",
+   "en": [
+    "⚔️ +250 Gold + 25 Adventure Points"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 644195,
+   "base": "title",
+   "en": [
+    "Step 2: Claim 7 Days Free Starter VIP"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 644410,
+   "base": "desc",
+   "en": [
+    "Reward for your first victory: 7 Days Free VIP! Doubles Adventure Points to 200, regenerates +1 every 10m (instead of 15m), and grants +25% Gold & Experience."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 644646,
+   "base": "rewardText",
+   "en": [
+    "👑 7 Days VIP + 200/200 Adventure Points + 150 Gold"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 644817,
+   "base": "title",
+   "en": [
+    "Step 3: Train Your Hero (+3 Stat Points)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 645051,
+   "base": "desc",
+   "en": [
+    "On the Hero page, click the \"+\" button next to your stats to train at least 3 points with gold. Focus on your class Primary Stat and Constitution (for Health)."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 645273,
+   "base": "rewardText",
+   "en": [
+    "🪙 +200 Gold + 10 Arcane Shards 🔮"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 645432,
+   "base": "title",
+   "en": [
+    "Step 4: Equip an Item & Forge it to +1"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 645649,
+   "base": "desc",
+   "en": [
+    "Click an item in your backpack (in Hero) to equip it, then visit \"Merchant → Blacksmith\" and upgrade it to at least +1 (100% success rate up to +3!)."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 645861,
+   "base": "rewardText",
+   "en": [
+    "🔨 +300 Gold + 15 Arcane Shards 🔮"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 646023,
+   "base": "title",
+   "en": [
+    "Step 5: Acquire Your First Mount in the Stables"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 646223,
+   "base": "desc",
+   "en": [
+    "Mounts slash travel time on all Tavern missions (-10% to -80%). Visit the Stables and purchase the Field Pony for 250 Gold."
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 646404,
+   "base": "rewardText",
+   "en": [
+    "🐎 +350 Gold + 5 Aging Points"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 646562,
+   "base": "title",
+   "en": [
+    "Step 6: Adopt & Equip Your First War Beast"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 646810,
+   "base": "desc",
+   "en": [
+    "Your very first starter War Beast arrives full-grown (1y 6m), ready for combat right away! Visit the Breeding Pits, adopt it (500 Gold), and equip it. All future pups grow from 0m!"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 647070,
+   "base": "rewardText",
+   "en": [
+    "🐺 +400 Gold + 24h Blood of Ancients (+20% All Stats)"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 647239,
+   "base": "title",
+   "en": [
+    "Step 7: Defeat the Dungeon Gatekeeper"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 647438,
+   "base": "desc",
+   "en": [
+    "You are now geared, trained, and accompanied by a War Beast! Enter the Dungeon and defeat the Gatekeeper to unlock the 100 boss floors!"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 647651,
+   "base": "rewardText",
+   "en": [
+    "🏆 +10 💎 Bloodstones + 500 Gold + Rare Item"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 657155,
+   "base": "name",
+   "en": [
+    "Snow Imp"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 657334,
+   "base": "name",
+   "en": [
+    "Frost Hound"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 657512,
+   "base": "name",
+   "en": [
+    "Icicle Goblin"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 657699,
+   "base": "name",
+   "en": [
+    "Blizzard Troll"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 657891,
+   "base": "name",
+   "en": [
+    "Frozen Wraith"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 658079,
+   "base": "name",
+   "en": [
+    "Glacier Golem"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 658269,
+   "base": "name",
+   "en": [
+    "Eternal Frost Demon"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 658485,
+   "base": "name",
+   "en": [
+    "Golden Krampus"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 659458,
+   "base": "title",
+   "en": [
+    "❄️ Snow Sniper"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 659719,
+   "base": "title",
+   "en": [
+    "👑 Lord of Winter"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 663584,
+   "base": "title",
+   "en": [
+    "❄️ Citadel Gatekeeper"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 664333,
+   "base": "title",
+   "en": [
+    "👑 Supreme Gnome-Slayer"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 668805,
+   "base": "title",
+   "en": [
+    "🌟 Yule Pioneer"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 669515,
+   "base": "title",
+   "en": [
+    "🎁 Yule Seeker"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 670090,
+   "base": "title",
+   "en": [
+    "🎄 Yule Celebrant"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 703977,
+   "base": "name",
+   "en": [
+    "Winter Frost"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 704270,
+   "base": "name",
+   "en": [
+    "Royal Champion"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 704573,
+   "base": "name",
+   "en": [
+    "Crimson Sovereign"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 704878,
+   "base": "name",
+   "en": [
+    "Obsidian Emperor"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 705173,
+   "base": "name",
+   "en": [
+    "Astral Warden"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 705481,
+   "base": "name",
+   "en": [
+    "Gnome-Slayer Wreath"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 705792,
+   "base": "name",
+   "en": [
+    "Obsidian Sovereign"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 706097,
+   "base": "name",
+   "en": [
+    "Crimson Eclipse"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 706392,
+   "base": "name",
+   "en": [
+    "Dragonfire Halo"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 706698,
+   "base": "name",
+   "en": [
+    "Bloodforged Crown"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 706994,
+   "base": "name",
+   "en": [
+    "Yule Starlight"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "LegalPages-B9UErWF5.js",
+   "at": 4041,
+   "base": "title",
+   "en": [
+    "Terms of Service — Vaelorath"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "LegalPages-B9UErWF5.js",
+   "at": 13043,
+   "base": "title",
+   "en": [
+    "Final Payments & Digital Goods Policy — Vaelorath"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "LegalPages-B9UErWF5.js",
+   "at": 20163,
+   "base": "title",
+   "en": [
+    "Privacy Policy (GDPR) — Vaelorath"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  },
+  {
+   "f": "LegalPages-B9UErWF5.js",
+   "at": 25552,
+   "base": "title",
+   "en": [
+    "Account & Data Deletion — Vaelorath"
+   ],
+   "bgCount": 1,
+   "enCount": 1
+  }
+ ],
+ "bgEn": [
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 78646,
+   "bg": "За изпълнение",
+   "en": "To Do"
+  },
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 78745,
+   "bg": "Приет за преглед",
+   "en": "Acknowledged"
+  },
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 78850,
+   "bg": "В процес",
+   "en": "In Progress"
+  },
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 78945,
+   "bg": "Готово",
+   "en": "Done"
+  },
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 79041,
+   "bg": "Отхвърлен",
+   "en": "Rejected"
+  },
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 79132,
+   "bg": "🐛 Бъг",
+   "en": "🐛 Bug"
+  },
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 79161,
+   "bg": "📱 Интерфейс",
+   "en": "📱 UI"
+  },
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 79200,
+   "bg": "⚖️ Баланс",
+   "en": "⚖️ Balance"
+  },
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 79241,
+   "bg": "💳 Плащане",
+   "en": "💳 Payment"
+  },
+  {
+   "f": "AdminDashboard-CTPmioev.js",
+   "at": 79281,
+   "bg": "💬 Друго",
+   "en": "💬 Other"
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 114,
+   "bg": "Всички теми",
+   "en": "All Topics"
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 187,
+   "bg": "Герой & Класове",
+   "en": "Hero & Classes"
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 263,
+   "bg": "Предмети & Ковач",
+   "en": "Gear & Forge"
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 346,
+   "bg": "Таверна, Коне & Мини",
+   "en": "Tavern, Mounts & Mines"
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 442,
+   "bg": "Подземия & Дракони",
+   "en": "Dungeons & Dragons"
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 536,
+   "bg": "Развъдник & Генетика",
+   "en": "Breeding & Genetics"
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 629,
+   "bg": "Арена, Поща & Кланове",
+   "en": "Arena, Mail & Clans"
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 725,
+   "bg": "VIP & Известия (PWA)",
+   "en": "VIP & Notifications (PWA)"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 453792,
+   "bg": "bg",
+   "en": "en"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 579828,
+   "bg": "Изкован от черен обсидиан и сгъстен нощен мрак за безшумните убийци на Сянката.",
+   "en": "Forged from black volcanic glass and condensed nightfall for the silent assassins of the Shadow."
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 580032,
+   "bg": "Излят от жива магма в недрата на вулкана, изгарящ всеки, който дръзне да се приближи.",
+   "en": "Cast from living magma in the volcano’s heart, scorching any foe who dares draw near."
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 580230,
+   "bg": "Изваян от вечен полярен лед, който никога не се топи и сковава кръвта на враговете.",
+   "en": "Carved from eternal polar ice that never thaws and freezes the very blood of enemies."
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 580426,
+   "bg": "Оплетен от живи вековни корени и изумрудени тръни, пулсиращи с дивата мощ на гората.",
+   "en": "Woven from living ancient roots and emerald thorns pulsing with the untamed might of the wild."
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 580630,
+   "bg": "Зареден с гнева на небесните бури — всяка негова нишка пращи с ослепителни мълнии.",
+   "en": "Charged with the fury of celestial tempests—every contour crackles with blinding lightning."
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 580827,
+   "bg": "Напоен с вековна вампирска кръв от черните цитадели, изцеждащ живота от всяка рана.",
+   "en": "Steeped in ancient vampiric blood from the black citadels, draining life from every wound."
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 581025,
+   "bg": "Призрачна реликва от кости и некромантски пламък, която жъне душите на падналите.",
+   "en": "Spectral bone relic wreathed in necromantic flame that reaps the souls of the fallen."
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 581219,
+   "bg": "Благословен със златното сияние на първото слънце — свещен щит срещу мрака.",
+   "en": "Blessed with the golden radiance of the First Sun—a sacred bulwark against the dark."
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 581406,
+   "bg": "Покрит със змийски люспи и смъртоносна отрова от забравените храмове на змията.",
+   "en": "Clad in serpent scales and lethal venom from the forgotten temples of the Viper."
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 581592,
+   "bg": "Изкован в смазващите дълбини на океанската бездна, носещ силата на левиатаните.",
+   "en": "Forged in the crushing depths of the oceanic abyss, bearing the might of leviathans."
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 581780,
+   "bg": "Роден от разломите на Празнотата, където законите на материята се разпадат в чист хаос.",
+   "en": "Born from the rifts of the Void where the laws of matter unravel into pure arcane chaos."
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 682113,
+   "bg": "Сенчест вълк",
+   "en": "Shadow Wolf"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 682164,
+   "bg": "Желязнокож мечок",
+   "en": "Ironhide Bear"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 682218,
+   "bg": "Пепелна виверна",
+   "en": "Ash Wyvern"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 682271,
+   "bg": "Ледена пантера",
+   "en": "Frost Panther"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 682327,
+   "bg": "Обсидианов голем",
+   "en": "Obsidian Golem"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 682383,
+   "bg": "Кървава хрътка",
+   "en": "Blood Hound"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 682438,
+   "bg": "Магически василиск",
+   "en": "Arcane Basilisk"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 682501,
+   "bg": "Отровна мантикора",
+   "en": "Venom Manticore"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 682561,
+   "bg": "Буреносен феникс",
+   "en": "Storm Phoenix"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 870658,
+   "bg": "bg-BG",
+   "en": "en-GB"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 915932,
+   "bg": "bg-BG",
+   "en": "en-GB"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 545408,
+   "bg": "къс меч",
+   "en": "Shortsword"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 545445,
+   "bg": "назъбен клин",
+   "en": "Notched Blade"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 545490,
+   "bg": "гладиус",
+   "en": "Iron Gladius"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 545552,
+   "bg": "боздуган с шипове",
+   "en": "Spiked Club"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 545600,
+   "bg": "тояга с шипове",
+   "en": "Spiked Cudgel"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 545647,
+   "bg": "шипован боздуган",
+   "en": "Nail-Studded Maul"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 545723,
+   "bg": "секира",
+   "en": "Hatchet"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 545756,
+   "bg": "ръчна брадва",
+   "en": "Hand Axe"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 545796,
+   "bg": "секач",
+   "en": "Woodsman Axe"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 545856,
+   "bg": "бойна брадва",
+   "en": "Battleaxe"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 545897,
+   "bg": "бойна секира",
+   "en": "Bearded Axe"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 545940,
+   "bg": "разбойническа брадва",
+   "en": "Raider Axe"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546013,
+   "bg": "широк меч",
+   "en": "Broadsword"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546052,
+   "bg": "боен меч",
+   "en": "Arming Sword"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546092,
+   "bg": "стоманен меч",
+   "en": "Steel Blade"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546158,
+   "bg": "железен боздуган",
+   "en": "Spiked Mace"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546205,
+   "bg": "булава с шипове",
+   "en": "Morningstar"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546251,
+   "bg": "тежък боздуган",
+   "en": "Flanged Mace"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546320,
+   "bg": "двуостра брадва",
+   "en": "Twin-Blade Axe"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546369,
+   "bg": "двойна секира",
+   "en": "Double Battleaxe"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546441,
+   "bg": "велика секира",
+   "en": "Greataxe"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546482,
+   "bg": "тежка бойна брадва",
+   "en": "Heavy War Axe"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546556,
+   "bg": "извит кинжал",
+   "en": "Curved Dirk"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546599,
+   "bg": "кама",
+   "en": "Shadow Dagger"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546636,
+   "bg": "кинжал",
+   "en": "Assassin Dirk"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546698,
+   "bg": "алебарда",
+   "en": "Halberd"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546733,
+   "bg": "копие-секира",
+   "en": "Poleaxe"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546795,
+   "bg": "кристален жезъл",
+   "en": "Crystal Staff"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546843,
+   "bg": "рунически посох",
+   "en": "Rune Staff"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546888,
+   "bg": "магически жезъл",
+   "en": "Arcane Staff"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546958,
+   "bg": "дълъг меч",
+   "en": "Longsword"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 546996,
+   "bg": "рицарски меч",
+   "en": "Knight Sword"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 547063,
+   "bg": "позлатен велик меч",
+   "en": "Gilded Greatsword"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 547118,
+   "bg": "двурък меч",
+   "en": "Royal Claymore"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 547185,
+   "bg": "боен чук",
+   "en": "Warhammer"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 547222,
+   "bg": "рунически чук",
+   "en": "Rune Hammer"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 547266,
+   "bg": "ковашки боен чук",
+   "en": "Titan Maul"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 547335,
+   "bg": "палаческа секира",
+   "en": "Executioner Greataxe"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 547391,
+   "bg": "двуостра бойна секира",
+   "en": "War Cleaver Axe"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 547470,
+   "bg": "обсидианов велик меч",
+   "en": "Obsidian Greatsword"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 547529,
+   "bg": "демоничен меч",
+   "en": "Dreadblade"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 547595,
+   "bg": "дървен кръгъл щит",
+   "en": "Wooden Buckler"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 547646,
+   "bg": "дъбов бъклър",
+   "en": "Oak Round Shield"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 547717,
+   "bg": "триъгълен щит",
+   "en": "Heater Shield"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 547763,
+   "bg": "пехотен щит",
+   "en": "Footman Kite Shield"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 547836,
+   "bg": "овален дървен щит",
+   "en": "Oval Plank Shield"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 547890,
+   "bg": "дървен тарч",
+   "en": "Timber Targe"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 547956,
+   "bg": "боядисан боен щит",
+   "en": "Crimson Heater Shield"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 548014,
+   "bg": "рицарски триъгълен щит",
+   "en": "War Kite Shield"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 548094,
+   "bg": "железен бъклър",
+   "en": "Iron Buckler"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 548140,
+   "bg": "стоманен кръгъл щит",
+   "en": "Steel Targe"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 548213,
+   "bg": "кулен щит",
+   "en": "Tower Shield"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 548254,
+   "bg": "обсаден щит",
+   "en": "Pavise Bulwark"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 548322,
+   "bg": "обкован кръгъл щит",
+   "en": "Banded Wheel Shield"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 548379,
+   "bg": "колесен щит",
+   "en": "Spoked Round Shield"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 548452,
+   "bg": "хералдически щит",
+   "en": "Heraldic Kite Shield"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 548508,
+   "bg": "гербов щит",
+   "en": "Templar Aegis"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 548574,
+   "bg": "подсилен дъсчен щит",
+   "en": "Braced Plank Shield"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 548632,
+   "bg": "барикаден щит",
+   "en": "Barricade Ward"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 548702,
+   "bg": "нитован железен щит",
+   "en": "Riveted Iron Shield"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 548760,
+   "bg": "стоманен бастион",
+   "en": "Steel Bastion"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 548832,
+   "bg": "кожен кръгъл щит",
+   "en": "Rawhide Round Shield"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 548888,
+   "bg": "щит от сурова кожа",
+   "en": "Beast-Pelt Targe"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 548965,
+   "bg": "белязан от битки щит",
+   "en": "Battle-Scarred Bulwark"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549027,
+   "bg": "обкован триъгълен щит",
+   "en": "Iron-Bound Kite Shield"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549113,
+   "bg": "кърпена качулка",
+   "en": "Patched Hood"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549160,
+   "bg": "кожена гугла",
+   "en": "Stitched Cowl"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549228,
+   "bg": "шлем с наносник",
+   "en": "Nasal Helm"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549273,
+   "bg": "желязна каска",
+   "en": "Iron Skullcap"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549342,
+   "bg": "пехотен шлем",
+   "en": "Kettle Helm"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549385,
+   "bg": "желязна шапка",
+   "en": "Brimmed Iron Hat"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549457,
+   "bg": "гребенест шлем морион",
+   "en": "Morion Helm"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549509,
+   "bg": "салет с гребен",
+   "en": "Crested Sallet"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549580,
+   "bg": "плетена качулка",
+   "en": "Chainmail Coif"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549629,
+   "bg": "койф от ризница",
+   "en": "Mail Hood"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549696,
+   "bg": "стоманен барбут",
+   "en": "Steel Barbute"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549744,
+   "bg": "рицарски шлем",
+   "en": "Knight Visor"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549812,
+   "bg": "рогат шлем",
+   "en": "Horned Helm"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549853,
+   "bg": "викингски шлем",
+   "en": "Viking Warhelm"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549924,
+   "bg": "позлатен барбут",
+   "en": "Gilded Barbute"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 549973,
+   "bg": "храмов шлем",
+   "en": "Templar Barbute"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 550042,
+   "bg": "кръстоносен топхелм",
+   "en": "Crusader Greathelm"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 550099,
+   "bg": "тежък затворен шлем",
+   "en": "Iron Greathelm"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 550175,
+   "bg": "сенчеста качулка с маска",
+   "en": "Shadow Cowl"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 550230,
+   "bg": "маскирана гугла",
+   "en": "Assassin Hood"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 550301,
+   "bg": "гладиаторски шлем",
+   "en": "Gladiator Visor"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 550353,
+   "bg": "решетъчен шлем",
+   "en": "Arena War Mask"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 550424,
+   "bg": "бронзов гладиаторски шлем",
+   "en": "Bronze Gladiator Helm"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 550490,
+   "bg": "шлем на арената",
+   "en": "Champion Visor"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 550562,
+   "bg": "сапфирена диадема",
+   "en": "Sapphire Circlet"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 550615,
+   "bg": "сребърен обръч",
+   "en": "Silver Crownlet"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 550687,
+   "bg": "шлем с черни шипове",
+   "en": "Spiked Dreadhelm"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 550742,
+   "bg": "демоничен шлем",
+   "en": "Dark Crown Greathelm"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 550819,
+   "bg": "крилат шлем на Валкирия",
+   "en": "Winged Valkyrie Helm"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 550882,
+   "bg": "крилат боен шлем",
+   "en": "Winged Greathelm"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 550957,
+   "bg": "златен крилат шлем",
+   "en": "Golden Seraph Helm"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 551013,
+   "bg": "кралски крилат шлем",
+   "en": "Royal Winged Greathelm"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 551096,
+   "bg": "кожен елек",
+   "en": "Leather Jerkin"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 551140,
+   "bg": "кожена жилетка",
+   "en": "Buckled Vest"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 551208,
+   "bg": "ватиран гамбезон",
+   "en": "Padded Gambeson"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 551259,
+   "bg": "ватирана куртка",
+   "en": "Quilted Tunic"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 551329,
+   "bg": "плетена ризница",
+   "en": "Chainmail Hauberk"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 551381,
+   "bg": "желязна ризница",
+   "en": "Ringmail Shirt"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 551452,
+   "bg": "железен нагръдник",
+   "en": "Iron Breastplate"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 551505,
+   "bg": "желязна кираса",
+   "en": "Footman Cuirass"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 551576,
+   "bg": "обкован кожен нагръдник",
+   "en": "Studded Leather Cuirass"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 551642,
+   "bg": "нитована кожена броня",
+   "en": "Riveted Jerkin"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 551719,
+   "bg": "стоманена кираса",
+   "en": "Steel Plate Cuirass"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 551774,
+   "bg": "стоманен нагръдник",
+   "en": "Tempered Breastplate"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 551854,
+   "bg": "плетена кожена броня",
+   "en": "Woven Leather Brigandine"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 551918,
+   "bg": "кръстосан кожен доспех",
+   "en": "Cross-Strap Vest"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 551998,
+   "bg": "ловджийска туника с ремъци",
+   "en": "Scout Leather Harness"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 552065,
+   "bg": "следотърсаческа куртка",
+   "en": "Ranger Coat"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 552140,
+   "bg": "тежка рицарска кираса",
+   "en": "Heavy Knight Cuirass"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 552201,
+   "bg": "латен нагръдник",
+   "en": "Full Plate Breastplate"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 552280,
+   "bg": "ламеларна люспеста броня",
+   "en": "Scale Lamellar Hauberk"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 552346,
+   "bg": "люспест доспех",
+   "en": "Plated Scale Armor"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 552420,
+   "bg": "подсилена бойна куртка",
+   "en": "Reinforced Battle Jerkin"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 552486,
+   "bg": "втвърден кожен доспех",
+   "en": "Hardened Leather Hauberk"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 552573,
+   "bg": "наемническа бригантина",
+   "en": "Strapped Brigandine"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 552634,
+   "bg": "обкован с шини елек",
+   "en": "Iron-Strapped Vest"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 552714,
+   "bg": "платнени намотки",
+   "en": "Cloth Handwraps"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 552766,
+   "bg": "бойни бинтове",
+   "en": "Brawler Bandages"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 552839,
+   "bg": "шити кожени ръкавици",
+   "en": "Stitched Leather Gloves"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 552903,
+   "bg": "кожени ръкавици",
+   "en": "Hide Gloves"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 552973,
+   "bg": "ръкавици без пръсти",
+   "en": "Fingerless Grips"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 553029,
+   "bg": "ловджийски ръкавици",
+   "en": "Scout Handguards"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 553108,
+   "bg": "обковани кожени наръкавници",
+   "en": "Studded Leather Bracers"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 553179,
+   "bg": "кожени брейсъри",
+   "en": "Riveted Vambraces"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 553255,
+   "bg": "плетени ръкавици от ризница",
+   "en": "Chainmail Mitts"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 553318,
+   "bg": "железни плетени ръкавици",
+   "en": "Ringmail Grips"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 553400,
+   "bg": "нитовани железни ръкавици",
+   "en": "Riveted Iron Gauntlets"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 553468,
+   "bg": "ковани железни ръкавици",
+   "en": "Heavy Iron Handguards"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 553556,
+   "bg": "шиповани бойни ръкавици",
+   "en": "Spiked Cestus"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 553613,
+   "bg": "ръкавици с шипове",
+   "en": "Barbed Brawler Grips"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 553694,
+   "bg": "стоманени рицарски ръкавици",
+   "en": "Steel Plate Gauntlets"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 553763,
+   "bg": "латени ръкавици",
+   "en": "Knight Gauntlets"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 553838,
+   "bg": "рунически магически ръкавици",
+   "en": "Runic Silk Gloves"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 553904,
+   "bg": "чародейски ръкавици",
+   "en": "Arcane Weaver Grips"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 553986,
+   "bg": "черни ноктести ръкавици",
+   "en": "Shadow Talons"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 554043,
+   "bg": "железни нокти",
+   "en": "Obsidian Claws"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 554114,
+   "bg": "позлатени латени ръкавици",
+   "en": "Gilded Plate Gauntlets"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 554182,
+   "bg": "кралски бойни ръкавици",
+   "en": "Royal Handguards"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 554264,
+   "bg": "наръкавници от драконови люспи",
+   "en": "Dragonscale Vambraces"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 554336,
+   "bg": "алени люспести брейсъри",
+   "en": "Crimson Scale Bracers"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 554423,
+   "bg": "кожени ботуши",
+   "en": "Leather Boots"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 554470,
+   "bg": "пътнически ботуши",
+   "en": "Traveler Treads"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 554545,
+   "bg": "високи ездитни ботуши",
+   "en": "Cuffed Riding Boots"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 554606,
+   "bg": "следотърсачески ботуши",
+   "en": "Ranger Striders"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 554686,
+   "bg": "подплатени зимни ботуши",
+   "en": "Fur-Lined Boots"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 554745,
+   "bg": "северни кожени ботуши",
+   "en": "Frost Treads"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 554821,
+   "bg": "обковани ботуши с катарами",
+   "en": "Buckled Warboots"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 554884,
+   "bg": "бойни кожени ботуши",
+   "en": "Studded Marchers"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 554962,
+   "bg": "ботуши с метални шини",
+   "en": "Splint Greaves"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 555018,
+   "bg": "обковани наколенници",
+   "en": "Plated Leather Boots"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 555101,
+   "bg": "тежки железни ботуши",
+   "en": "Heavy Iron Greaves"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 555160,
+   "bg": "нитовани железни наколенници",
+   "en": "Riveted Stompers"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 555247,
+   "bg": "черни ловджийски ботуши",
+   "en": "Nightstalker Boots"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 555309,
+   "bg": "сенчести високи ботуши",
+   "en": "Shadow Striders"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 555389,
+   "bg": "стоманени сабатони",
+   "en": "Steel Sabatons"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 555442,
+   "bg": "рицарски латени ботуши",
+   "en": "Knight Plate Greaves"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 555527,
+   "bg": "мистични рунически ботуши",
+   "en": "Mystic Runed Boots"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 555591,
+   "bg": "чародейски ботуши",
+   "en": "Arcane Striders"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 555666,
+   "bg": "шиповани железни сабатони",
+   "en": "Spiked Dread Sabatons"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 555733,
+   "bg": "ботуши с шипове",
+   "en": "Barbed War Stompers"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 555810,
+   "bg": "позлатени сабатони",
+   "en": "Gilded Sabatons"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 555864,
+   "bg": "сияйни рицарски наколенници",
+   "en": "Radiant Plate Greaves"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 555955,
+   "bg": "обсидианови кристални сабатони",
+   "en": "Obsidian Shard Sabatons"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 556029,
+   "bg": "сабатони на Бездната",
+   "en": "Abyssal Greaves"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 556108,
+   "bg": "кован железен пръстен",
+   "en": "Hammered Iron Band"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 556190,
+   "bg": "медна халка",
+   "en": "Copper Band"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 556255,
+   "bg": "сребърен пръстен със сапфир",
+   "en": "Sapphire Silver Ring"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 556345,
+   "bg": "усукан бронзов пръстен",
+   "en": "Twisted Bronze Coil"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 556429,
+   "bg": "груб оловен пръстен",
+   "en": "Rough Pewter Band"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 556508,
+   "bg": "стоманен печатен пръстен",
+   "en": "Steel Signet Ring"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 556592,
+   "bg": "гравирана месингова халка",
+   "en": "Engraved Brass Band"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 556679,
+   "bg": "възлов сребърен пръстен",
+   "en": "Knotted Silver Loop"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 556764,
+   "bg": "златен пръстен с изумруд",
+   "en": "Emerald Gold Ring"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 556848,
+   "bg": "златна халка",
+   "en": "Golden Band"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 556914,
+   "bg": "отворен железен пръстен",
+   "en": "Open Iron Coil"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 556994,
+   "bg": "резбован костен пръстен",
+   "en": "Carved Bone Ring"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 557077,
+   "bg": "пръстен с демонично око",
+   "en": "Demon-Eye Ring"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 557158,
+   "bg": "сребърен пръстен с лунен камък",
+   "en": "Moonstone Silver Ring"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 557253,
+   "bg": "черепен пръстен с рубин",
+   "en": "Skull Ruby Signet"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 557337,
+   "bg": "пръстен от клонки с изумруд",
+   "en": "Briar Vine Emerald Ring"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 557431,
+   "bg": "пръстен с прилепови криле и оникс",
+   "en": "Batwing Onyx Ring"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 557525,
+   "bg": "печатен пръстен с щит",
+   "en": "Shield Crest Signet"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 557609,
+   "bg": "пръстен с драконов нокът и жар",
+   "en": "Dragon-Claw Ember Ring"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 557705,
+   "bg": "рунически пръстен с кехлибар",
+   "en": "Runed Amber Band"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 557793,
+   "bg": "пръстен на душите с изумруд",
+   "en": "Soul-Visage Emerald Ring"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 557888,
+   "bg": "тъмностоманен пръстен с гранат",
+   "en": "Darksteel Garnet Band"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 557983,
+   "bg": "огнен пръстен с адски опал",
+   "en": "Hellfire Opal Signet"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 558073,
+   "bg": "плетен пръстен с аметист",
+   "en": "Amethyst Braided Ring"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 558161,
+   "bg": "каменен рунически медальон",
+   "en": "Rune Stone Pendant"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 558248,
+   "bg": "обвързан дървен тотем",
+   "en": "Bound Wood Totem"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 558328,
+   "bg": "кован железен талисман",
+   "en": "Forged Ring Talisman"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 558413,
+   "bg": "амулет от зъб на хищник",
+   "en": "Beast Fang Pendant"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 558497,
+   "bg": "бронзов медальон",
+   "en": "Bronze Disc Medallion"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 558577,
+   "bg": "трънен горски талисман",
+   "en": "Thorn-Nest Talisman"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 558661,
+   "bg": "ключ от крипта на връв",
+   "en": "Crypt Key Pendant"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 558743,
+   "bg": "глинена руническа плочка",
+   "en": "Carved Clay Tablet"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 558828,
+   "bg": "огърлица от кости",
+   "en": "Bone Fetish Necklace"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 558908,
+   "bg": "кожена торбичка-мускал",
+   "en": "Relic Mojo Pouch"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 558989,
+   "bg": "желязна подкова за късмет",
+   "en": "Lucky Horseshoe Charm"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 559078,
+   "bg": "пробит вещерски камък",
+   "en": "Pierced Hag-Stone Amulet"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 569169,
+   "bg": "реликва",
+   "en": "Relic"
+  }
+ ],
+ "ternary": [
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 42127,
+   "en": "✓ Interactive spotlight guides reset! You can also replay any page tour via the \"?\" button in the top bar.",
+   "bg": "✓ Интерактивните гайдове са пуснати отново! Можеш да ги стартираш по всяко време и от бутона „?“ горе."
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 43173,
+   "en": "Vaelorath Codex & Game Encyclopedia",
+   "bg": "Кодекс и Енциклопедия на Vaelorath"
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 43328,
+   "en": "Complete reference guide with exact combat formulas, loot tables, beast genetics, dungeons, and PvP.",
+   "bg": "Пълно ръководство с точни формули, таблици за предмети, развъждане на зверове, подземия и PvP."
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 43909,
+   "en": "Reset Interactive Page Tours (?)",
+   "bg": "Рестартирай интерактивните турове (?)"
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 44535,
+   "en": "Quick Start: 5 Key Steps for a Powerful Hero",
+   "bg": "Бърз старт: 5 ключови стъпки за силен герой"
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 45703,
+   "en": "Open",
+   "bg": "Отвори"
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 46096,
+   "en": "Search the Codex (e.g. intelligence, mythic, tempering, gelding, dragon, VIP, PWA)...",
+   "bg": "Търси в Кодекса (напр. интелект, митичен, закаляване, кастрация, дракон, VIP, PWA)..."
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 47372,
+   "en": "No codex sections matched your search. Try another keyword.",
+   "bg": "Няма намерени раздели за това търсене. Опитай с друга ключова дума."
+  },
+  {
+   "f": "HelpPage-CI1_ymUI.js",
+   "at": 50584,
+   "en": "Pro Tip:",
+   "bg": "Съвет:"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 504453,
+   "en": "bg",
+   "bg": "en"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 504474,
+   "en": "BG",
+   "bg": "EN"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 586130,
+   "en": "${i.en} ${Cc[a.slot]}",
+   "bg": "${i.bg} ${jc[a.slot]}"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 586194,
+   "en": "${$y[3]} ${Cc[a.slot]}",
+   "bg": "${Vy[3]} ${jc[a.slot]}"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 724839,
+   "en": "Requires Level",
+   "bg": "Изисква Ниво"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 726224,
+   "en": "All Stats",
+   "bg": "Всички статове"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 731386,
+   "en": "Close",
+   "bg": "Затвори"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 762679,
+   "en": "en-US",
+   "bg": "bg-BG"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 864473,
+   "en": "⚔️ Vaelorath Notifications Active!",
+   "bg": "⚔️ Известията на Vaelorath работят!"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 964129,
+   "en": "🩸 Class Perk: +10% Health · +12% Armor · +5% Lifesteal",
+   "bg": "🩸 Клас бонус: +10% Живот · +12% Броня · +5% Вампиризъм"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 964275,
+   "en": "🗡️ Class Perk: +8% Dexterity · +7% Crit · +7% Evasion · +20% Crit Damage",
+   "bg": "🗡️ Клас бонус: +8% Ловкост · +7% Критичен шанс · +7% Избягване · +20% Критична щета"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 964447,
+   "en": "✨ Class Perk: +15% Intelligence (Arcane Strike each round) · +6% Health · +10% Experience",
+   "bg": "✨ Клас бонус: +15% Интелект (Арканен удар всеки рунд) · +6% Живот · +10% Опит"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 965191,
+   "en": "Hero name must be 3-20 characters.",
+   "bg": "Името на героя трябва да е между 3 и 20 символа."
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 967505,
+   "en": "Create Your Hero",
+   "bg": "Създай своя Герой"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 967614,
+   "en": "Enter your hero name and click a class to preview its full portrait.",
+   "bg": "Избери име за героя си и кликни върху клас, за да го видиш в голям размер."
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 967890,
+   "en": "Hero name (3–20 chars)...",
+   "bg": "Име на героя (3–20 символа)..."
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 970620,
+   "en": "Primary stat:",
+   "bg": "Основен стат:"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 970706,
+   "en": "(+2 per level, +1 to others)",
+   "bg": "(+2 на всяко ниво, +1 на останалите)"
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 971270,
+   "en": "Creating...",
+   "bg": "Записване..."
+  },
+  {
+   "f": "index-CGF6PwxS.js",
+   "at": 971308,
+   "en": "⚔️ Choose This Hero (Free)",
+   "bg": "⚔️ Избери този Герой (Безплатно)"
+  },
+  {
+   "f": "LegalPages-B9UErWF5.js",
+   "at": 25098,
+   "en": "Permanently delete your account, all beasts, and auth record? This cannot be undone and prior payments are non-refundable.",
+   "bg": "Окончателно изтриване на профила, всички зверове и данни? Действието е необратимо и направените плащания не се възстановяват."
+  }
+ ]
+}

@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "To continue playing Vaelorath, please accept our updated Terms of Service (version ${oc}), Final Payments Policy (Tebex / EU Directive 2011/83/EU), and Privacy Policy.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "✅ Accept & Continue",
+   "tag": "tern:index"
+  },
+  {
+   "s": "🩸 Class Perk: +10% Health · +12% Armor · +5% Lifesteal",
+   "tag": "tern:index"
+  },
+  {
+   "s": "🗡️ Class Perk: +8% Dexterity · +7% Crit · +7% Evasion · +20% Crit Damage",
+   "tag": "tern:index"
+  },
+  {
+   "s": "✨ Class Perk: +15% Intelligence (Arcane Strike each round) · +6% Health · +10% Experience",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Hero name must be 3-20 characters.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Create Your Hero",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Enter your hero name and click a class to preview its full portrait.",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Hero name (3–20 chars)...",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Primary stat:",
+   "tag": "tern:index"
+  },
+  {
+   "s": "(+2 per level, +1 to others)",
+   "tag": "tern:index"
+  },
+  {
+   "s": "⚔️ Choose This Hero (Free)",
+   "tag": "tern:index"
+  },
+  {
+   "s": "Service Operator",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Jurisdiction:",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Contact:",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Version: ${u}",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Back to Game",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Final Payments & Refund Policy",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Privacy Policy (GDPR)",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Permanently delete your account, all beasts, and auth record? This cannot be undone and prior payments are non-refundable.",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Vaelorath complies with GDPR and platform data deletion requirements.",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Step-by-Step Instructions",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Log in to your Vaelorath account.",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Return to this Data Deletion page (/data-deletion) while signed in.",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Click the \"Delete My Account & Wipe All Data\" button below.",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Our server immediately deletes your profile, owned beasts, leaderboard entries, and authentication credentials.",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Your account and all associated data have been permanently deleted.",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Signed in as:",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Delete My Account & Wipe All Data",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Sign in to reveal the 1-Click Account Deletion button.",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Go to Login",
+   "tag": "tern:LegalPages"
+  },
+  {
+   "s": "Frostpeak Isle — Winter Siege",
+   "tag": "tern:MapPage"
+  },
+  {
+   "s": "Loading Winter Siege...",
+   "tag": "tern:MapPage"
+  },
+  {
+   "s": "📉 TOO SHORT!",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "📈 OVERSHOT!",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "Snowball landed short (power ${a.power}%). Try a bit more power!",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "Snowball overshot the target (power ${a.power}%). Try less power!",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "Winter Siege — Snowball Catapult",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "Tap once to charge, tap again to fire! Every hero level competes on equal footing.",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "Wind:",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "Quest bonus:",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "Previous shot: ${d.lastShotPower}%",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "Last shot: ${d.lastShotPower}% (${d.lastShotOutcome===\"short\"?\"short\":\"overshot\"})",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "Tap to charge catapult power (or Space)",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "❄️ LAUNCH SNOWBALL!",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "🎯 CHARGE CATAPULT (${M} left)",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "❄️ Out of snowballs today",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "✨ Almost hit Golden Krampus! Restore your throw and combo.",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "🔥 Lost Combo x${Z.lostCombo}! Save your streak and retry the shot?",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "❄️ Combo saved and snowball refunded!",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "Save Streak",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "Forge up to ${y.extraThrowGemCosts.length-J} more snowballs today (or complete a Tavern quest for a free one).",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "The Winter Siege event is currently not active.",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "🖼️ Winter Frost Frame",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "Leaderboard (Top 10 win on Dec 31)",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "(+ Gold, Shards & ⏳)",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "No scores yet. Be the first!",
+   "tag": "tern:WinterEventPage"
+  },
+  {
+   "s": "Review failed.",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Full skin preview",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Failed to load promo codes",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Failed to create promo code",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Failed to toggle promo code",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Failed to load promo code redemptions",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Failed to grant promo code",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Failed to delete promo code",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "d VIP",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Chat Translation Quota (Google Cloud Translation)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Monthly cycle",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Last server error",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Characters used",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "server cap",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Remaining before cap",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Of 500k Google free tier",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Google API calls",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Cache hits (0 chars)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Local Shlyokavitsa",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Cached entries",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "API calls",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Cache hits",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Failed to load bot console.",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Action failed.",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Failed to take control.",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "VIP ON",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "VIP OFF",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Notes saved",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Invite accepted",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Invite declined",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Sent to Global Chat",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Select a ",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": " date. On the start date the event launches automatically at",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": ", sends a Royal Mail announcement to all players, and shows a one-time login banner!",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "2. 1st Quest Done",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "3. Out of AP Modal",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "4. Opened Gem Shop",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "5. Clicked Buy Button",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "6. Completed Payment",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "👑 SUPER ADMIN (Full Shadow Control)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "🛡️ Limited Moderator Admin (Ban/Unban & Reset only)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "🐛 Bug Reports",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "🚨 Shared IPs",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "📱 Shared Devices",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Accounts Sharing an IP",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Detects all accounts that have ever signed in from the same IP address",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "✅ No accounts with shared IPs detected.",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Likely mobile carrier (CGNAT) — never auto-ban!",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "📡 Likely CGNAT",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Accounts Sharing a Device",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "✅ No accounts with a shared DeviceHash detected.",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Suspicious Power / Economy Signals",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "✅ No stat or gold anomalies detected.",
+   "tag": "extra:AdminDashboard"
+  }
+ ]
+}

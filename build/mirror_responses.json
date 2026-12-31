@@ -1,0 +1,258 @@
+[
+  {
+    "url": "https://vaelorath.com/",
+    "status": 200,
+    "ct": "text/html",
+    "size": 5548,
+    "saved": "index.html",
+    "md5": "fcc2e599fc677a308603885ffd093d54"
+  },
+  {
+    "url": "https://vaelorath.com/assets/index-C05MQQF2.css",
+    "status": 200,
+    "ct": "text/css",
+    "size": 181902,
+    "saved": "assets/index-C05MQQF2.css",
+    "md5": "6da4b0390a451cee0213cdcfb775efc6"
+  },
+  {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "status": 200,
+    "ct": "text/javascript;charset=UTF-8",
+    "size": 31853,
+    "saved": null,
+    "md5": "bfeaed0ff7a265885be3d95390e2dc23"
+  },
+  {
+    "url": "https://vaelorath.com/assets/cormorant-garamond-latin-wght-normal-CUoBjw-S.woff2",
+    "status": 200,
+    "ct": "font/woff2",
+    "size": 37640,
+    "saved": "assets/cormorant-garamond-latin-wght-normal-CUoBjw-S.woff2",
+    "md5": "c47ff12887a36dac62f887a6fdb51066"
+  },
+  {
+    "url": "https://vaelorath.com/assets/index-CGF6PwxS.js",
+    "status": 200,
+    "ct": "application/javascript",
+    "size": 1109929,
+    "saved": "assets/index-CGF6PwxS.js",
+    "md5": "ccec41b384e8c547fe1d4111af5cfed9"
+  },
+  {
+    "url": "https://vaelorath.com/cdn-cgi/rum?",
+    "status": 204,
+    "ct": "text/plain",
+    "size": 0,
+    "saved": "cdn-cgi/rum",
+    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  {
+    "url": "https://vaelorath.com/api/auth/me",
+    "status": 200,
+    "ct": "application/json; charset=utf-8",
+    "size": 13,
+    "saved": "api/auth/me",
+    "md5": "6d3600a46bb738376a1514eae93988bf"
+  },
+  {
+    "url": "https://vaelorath.com/assets/pt-sans-latin-400-normal-Cwy9XeGQ.woff2",
+    "status": 200,
+    "ct": "font/woff2",
+    "size": 45532,
+    "saved": "assets/pt-sans-latin-400-normal-Cwy9XeGQ.woff2",
+    "md5": "3f66ddcf744f9d3144a164781c1c8d12"
+  },
+  {
+    "url": "https://vaelorath.com/assets-stylized/guide/wolf_guide.webp",
+    "status": 200,
+    "ct": "image/webp",
+    "size": 54566,
+    "saved": "assets-stylized/guide/wolf_guide.webp",
+    "md5": "f1900ef432f22006e6c96fae63797666"
+  },
+  {
+    "url": "https://vaelorath.com/assets/pt-sans-latin-700-normal-DmHhLLdt.woff2",
+    "status": 200,
+    "ct": "font/woff2",
+    "size": 47180,
+    "saved": "assets/pt-sans-latin-700-normal-DmHhLLdt.woff2",
+    "md5": "35e5705c45cfacbd25e0efb6bede499d"
+  },
+  {
+    "url": "https://vaelorath.com/assets/logo.png",
+    "status": 200,
+    "ct": "image/png",
+    "size": 310311,
+    "saved": "assets/logo.png",
+    "md5": "66febd988aee24ca7e972155b254769f"
+  },
+  {
+    "url": "https://vaelorath.com/assets-stylized/avatars/shadow_stalker_m.webp",
+    "status": 200,
+    "ct": "image/webp",
+    "size": 42798,
+    "saved": "assets-stylized/avatars/shadow_stalker_m.webp",
+    "md5": "5a67652ee58d2d484a0d18384bca6c74"
+  },
+  {
+    "url": "https://vaelorath.com/assets-stylized/avatars/runebinder_m.webp",
+    "status": 200,
+    "ct": "image/webp",
+    "size": 52638,
+    "saved": "assets-stylized/avatars/runebinder_m.webp",
+    "md5": "a881a87bc15d0d9ee3fcff1c2c022374"
+  },
+  {
+    "url": "https://vaelorath.com/assets-stylized/avatars/blood_knight_m.webp",
+    "status": 200,
+    "ct": "image/webp",
+    "size": 46526,
+    "saved": "assets-stylized/avatars/blood_knight_m.webp",
+    "md5": "1ba52026d7eb15f5fe77975ec78f62bd"
+  },
+  {
+    "url": "https://vaelorath.com/assets-stylized/backgrounds/tavern.webp",
+    "status": 200,
+    "ct": "image/webp",
+    "size": 128528,
+    "saved": "assets-stylized/backgrounds/tavern.webp",
+    "md5": "f49dd7ed120549c9e25a5618e0852408"
+  },
+  {
+    "url": "https://api.iconify.design/game-icons.json?icons=crossed-swords",
+    "status": 200,
+    "ct": "application/json; charset=utf-8",
+    "size": 1284,
+    "saved": null,
+    "md5": "5abc0d68992de3b24218e3aafdc285f0"
+  },
+  {
+    "url": "https://api.iconify.design/lucide.json?icons=arrow-up%2Cdroplet%2Cflame%2Cheart%2Cmars%2Cshield%2Csparkles%2Cvenus%2Cwind%2Czap",
+    "status": 200,
+    "ct": "application/json; charset=utf-8",
+    "size": 2732,
+    "saved": null,
+    "md5": "9fb2179ac0bdd683f8350b7d5a9e7b88"
+  },
+  {
+    "url": "https://vaelorath.com/alternatives/",
+    "status": 200,
+    "ct": "text/html",
+    "size": 16322,
+    "saved": "alternatives/index.html",
+    "md5": "6b0f4ea204a29e58711f921489e29bca"
+  },
+  {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "status": 200,
+    "ct": "text/javascript;charset=UTF-8",
+    "size": 31853,
+    "saved": null,
+    "md5": "bfeaed0ff7a265885be3d95390e2dc23"
+  },
+  {
+    "url": "https://vaelorath.com/assets/logo-192.png",
+    "status": 200,
+    "ct": "image/png",
+    "size": 34730,
+    "saved": "assets/logo-192.png",
+    "md5": "ef6713d35d22f29dc63e08eab0ba4110"
+  },
+  {
+    "url": "https://vaelorath.com/assets/og-banner.jpg",
+    "status": 200,
+    "ct": "image/jpeg",
+    "size": 119207,
+    "saved": "assets/og-banner.jpg",
+    "md5": "2899e2b3747399e14732e1073a14a9f0"
+  },
+  {
+    "url": "https://vaelorath.com/cdn-cgi/rum?",
+    "status": 204,
+    "ct": "text/plain",
+    "size": 0,
+    "saved": "cdn-cgi/rum",
+    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  {
+    "url": "https://vaelorath.com/best-medieval-browser-rpgs/",
+    "status": 200,
+    "ct": "text/html",
+    "size": 21786,
+    "saved": "best-medieval-browser-rpgs/index.html",
+    "md5": "fbaa7dc9af997469ca0fd9a893d9002d"
+  },
+  {
+    "url": "https://vaelorath.com/assets/logo-192.png",
+    "status": 200,
+    "ct": "image/png",
+    "size": 34730,
+    "saved": "assets/logo-192.png",
+    "md5": "ef6713d35d22f29dc63e08eab0ba4110"
+  },
+  {
+    "url": "https://vaelorath.com/assets/og-banner.jpg",
+    "status": 200,
+    "ct": "image/jpeg",
+    "size": 119207,
+    "saved": "assets/og-banner.jpg",
+    "md5": "2899e2b3747399e14732e1073a14a9f0"
+  },
+  {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "status": 200,
+    "ct": "text/javascript;charset=UTF-8",
+    "size": 31853,
+    "saved": null,
+    "md5": "bfeaed0ff7a265885be3d95390e2dc23"
+  },
+  {
+    "url": "https://vaelorath.com/cdn-cgi/rum?",
+    "status": 204,
+    "ct": "text/plain",
+    "size": 0,
+    "saved": "cdn-cgi/rum",
+    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  {
+    "url": "https://vaelorath.com/alternatives/tanoth/",
+    "status": 200,
+    "ct": "text/html",
+    "size": 24034,
+    "saved": "alternatives/tanoth/index.html",
+    "md5": "bc4db6aac19d18677ff9d93f2c385bdf"
+  },
+  {
+    "url": "https://vaelorath.com/assets/logo-192.png",
+    "status": 200,
+    "ct": "image/png",
+    "size": 34730,
+    "saved": "assets/logo-192.png",
+    "md5": "ef6713d35d22f29dc63e08eab0ba4110"
+  },
+  {
+    "url": "https://vaelorath.com/assets/og-banner.jpg",
+    "status": 200,
+    "ct": "image/jpeg",
+    "size": 119207,
+    "saved": "assets/og-banner.jpg",
+    "md5": "2899e2b3747399e14732e1073a14a9f0"
+  },
+  {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "status": 200,
+    "ct": "text/javascript;charset=UTF-8",
+    "size": 31853,
+    "saved": null,
+    "md5": "bfeaed0ff7a265885be3d95390e2dc23"
+  },
+  {
+    "url": "https://vaelorath.com/cdn-cgi/rum?",
+    "status": 204,
+    "ct": "text/plain",
+    "size": 0,
+    "saved": "cdn-cgi/rum",
+    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+  }
+]

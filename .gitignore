@@ -1,0 +1,44 @@
+# 依赖
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# 工作区私有数据
+.workbuddy/
+
+# 抓取/调试中间产物（可由 tools/ 下脚本重建）
+build/shots/
+build/shots_verify/
+build/public/
+build/guest_cookie.txt
+build/state_*.json
+build/netlog_*.json
+build/page_dump.json
+build/public_net.txt
+build/sc_list.json
+build/explore/
+build/debug/
+build/literals.json
+build/literals_decoded.json
+build/lit_candidates.json
+build/rest_cands2.json
+build/rest_kept.json
+build/rest_by_file.json
+build/rest_candidates.json
+build/leftover.json
+build/leftover_words.txt
+build/dump_*.json
+build/en_dict.txt
+build/ternary_en.json
+build/bilin.json
+build/extract_debug/
+
+# 临时文件
+*.log
+*.tmp
+*.bak
+*.zip
+Thumbs.db
+.DS_Store

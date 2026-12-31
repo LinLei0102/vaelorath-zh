@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "Luna|Nyx|Sable|Ember|Storm|Vesper|Freya|Astrid|Kira|Zara|Lyra|Nova|Valkyrie|Raven|Willow|Ivy|Briar|Siren|Fury|Tempest|Echo|Shadow|Mist|Frost|Aurora|Solstice|Cinder|Ruby|Jade|Opal|Pearl|Amber|Scarlet|Crimson|Velvet|Banshee|Athena|Artemis|Hera|Rhea|Gaia|Selene|Iris|Cora|Talia|Nadia|Kestrel|Vixen|Sora|Yuki",
+   "tag": "i18n:beast.names.female"
+  },
+  {
+   "s": "Fenrir|Ragnar|Grom|Fang|Balkan|Vex|Koda|Blaze|Dusk|Ares|Thorin|Draco|Kael|Varek|Orin|Bram|Torin|Ulric|Cinder|Ash|Flint|Thorn|Bane|Talon|Claw|Rex|Maverick|Zephyr|Titan|Orion|Atlas|Nero|Loki|Odin|Tyr|Balor|Sable|Onyx|Cobalt|Viper|Striker|Hunter|Rover|Jager|Kodiak|Grizz|Hound|Brutus|Magnus|Cyrus",
+   "tag": "i18n:beast.names.male"
+  },
+  {
+   "s": "No active artifacts",
+   "tag": "i18n:beast.noActiveArtifacts"
+  },
+  {
+   "s": "No aging points left! You get 2 free aging points every day at daily reset.",
+   "tag": "i18n:beast.noAgingPoints"
+  },
+  {
+   "s": "You have no beasts.",
+   "tag": "i18n:beast.noBeasts"
+  },
+  {
+   "s": "Pedigree & Lineage",
+   "tag": "i18n:beast.pedigree"
+  },
+  {
+   "s": "Beast Profile",
+   "tag": "i18n:beast.profileTitle"
+  },
+  {
+   "s": "Quests",
+   "tag": "i18n:beast.quests"
+  },
+  {
+   "s": "Ready to give birth",
+   "tag": "i18n:beast.readyBirth"
+  },
+  {
+   "s": "Resilience",
+   "tag": "i18n:beast.resilience"
+  },
+  {
+   "s": "Sell",
+   "tag": "i18n:beast.sell"
+  },
+  {
+   "s": "Are you sure you want to sell {name} for {gold} Gold? This cannot be undone.",
+   "tag": "i18n:beast.sellConfirm"
+  },
+  {
+   "s": "Shift Gender",
+   "tag": "i18n:beast.shiftGenderBtn"
+  },
+  {
+   "s": "Do you want to shift the beast gender to {gender} for {cost} Gems?",
+   "tag": "i18n:beast.shiftGenderConfirm"
+  },
+  {
+   "s": "Sire",
+   "tag": "i18n:beast.sire"
+  },
+  {
+   "s": "Age (Youngest ↑)",
+   "tag": "i18n:beast.sort.ageAsc"
+  },
+  {
+   "s": "Age (Oldest ↓)",
+   "tag": "i18n:beast.sort.ageDesc"
+  },
+  {
+   "s": "Ferocity ↓",
+   "tag": "i18n:beast.sort.ferocityDesc"
+  },
+  {
+   "s": "Generation ↓",
+   "tag": "i18n:beast.sort.genDesc"
+  },
+  {
+   "s": "GP (Lowest ↑)",
+   "tag": "i18n:beast.sort.gpAsc"
+  },
+  {
+   "s": "GP (Highest ↓)",
+   "tag": "i18n:beast.sort.gpDesc"
+  },
+  {
+   "s": "Name (A–Z)",
+   "tag": "i18n:beast.sort.nameAsc"
+  },
+  {
+   "s": "Swiftness ↓",
+   "tag": "i18n:beast.sort.swiftnessDesc"
+  },
+  {
+   "s": "Tempering % ↓",
+   "tag": "i18n:beast.sort.temperingDesc"
+  },
+  {
+   "s": "Species",
+   "tag": "i18n:beast.species"
+  },
+  {
+   "s": "Suggest name",
+   "tag": "i18n:beast.suggestName"
+  },
+  {
+   "s": "Swiftness",
+   "tag": "i18n:beast.swiftness"
+  },
+  {
+   "s": "Black Market",
+   "tag": "i18n:beast.tabBlackMarket"
+  },
+  {
+   "s": "Passport & Lineage",
+   "tag": "i18n:beast.tabPassport"
+  },
+  {
+   "s": "Tempering",
+   "tag": "i18n:beast.tempering"
+  },
+  {
+   "s": "Train",
+   "tag": "i18n:beast.train"
+  },
+  {
+   "s": "Training maxed",
+   "tag": "i18n:beast.trainMax"
+  },
+  {
+   "s": "Trainings",
+   "tag": "i18n:beast.trainings"
+  },
+  {
+   "s": "Unequip",
+   "tag": "i18n:beast.unequip"
+  },
+  {
+   "s": "Unlist",
+   "tag": "i18n:beast.unlist"
+  },
+  {
+   "s": "Profile",
+   "tag": "i18n:beast.viewProfile"
+  },
+  {
+   "s": "Wild Born (Gen 1)",
+   "tag": "i18n:beast.wildBorn"
+  },
+  {
+   "s": "Free",
+   "tag": "i18n:bm.free"
+  },
+  {
+   "s": "Bonus mutagen elixir gained!",
+   "tag": "i18n:bm.horn_of_plenty.mutagenBonus"
+  },
+  {
+   "s": "Opened the Coffer of the Reaper",
+   "tag": "i18n:bm.horn_of_plenty.opened"
+  },
+  {
+   "s": "Instantly sets Tempering to 100%.",
+   "tag": "i18n:bm.instant_temper.desc"
+  },
+  {
+   "s": "Use",
+   "tag": "i18n:bm.use"
+  },
+  {
+   "s": "Grants +2 extra breeds (up to 3 times).",
+   "tag": "i18n:bm.vitality_elixir.desc"
+  },
+  {
+   "s": "Beast ages +1 month instead of +2 — allows up to 17 Juvenile Play sessions (instead of 9) for nearly 2× bonus Ferocity & Swiftness!",
+   "tag": "i18n:bm.water_of_youth.desc"
+  },
+  {
+   "s": "Under 1y 6m only",
+   "tag": "i18n:bm.youngOnly"
+  },
+  {
+   "s": "The Elder Gatekeeper",
+   "tag": "i18n:boss.boss_00_gatekeeper"
+  },
+  {
+   "s": "Bone Warden",
+   "tag": "i18n:boss.boss_10_bone_warden"
+  },
+  {
+   "s": "Blood Inquisitor",
+   "tag": "i18n:boss.boss_20_blood_inquisitor"
+  },
+  {
+   "s": "Void Behemoth",
+   "tag": "i18n:boss.boss_30_void_behemoth"
+  },
+  {
+   "s": "Cinder Archon",
+   "tag": "i18n:boss.boss_40_cinder_archon"
+  },
+  {
+   "s": "Emperor Malakor",
+   "tag": "i18n:boss.boss_50_emperor_malakor"
+  },
+  {
+   "s": "Gore-Rat Berserker",
+   "tag": "i18n:boss.boss_floor_001"
+  },
+  {
+   "s": "Caustic Ooze Amalgam",
+   "tag": "i18n:boss.boss_floor_002"
+  },
+  {
+   "s": "Broodmother Arachnid",
+   "tag": "i18n:boss.boss_floor_003"
+  },
+  {
+   "s": "Sludge Maw Wyrm",
+   "tag": "i18n:boss.boss_floor_004"
+  },
+  {
+   "s": "Mire Crab Fiend",
+   "tag": "i18n:boss.boss_floor_005"
+  },
+  {
+   "s": "Bio-Fungal Spore Fiend",
+   "tag": "i18n:boss.boss_floor_006"
+  },
+  {
+   "s": "Necro-Shell Tortoise",
+   "tag": "i18n:boss.boss_floor_007"
+  },
+  {
+   "s": "Sewer Tentacle Drake",
+   "tag": "i18n:boss.boss_floor_008"
+  },
+  {
+   "s": "Putrid Sludge Monstrosity",
+   "tag": "i18n:boss.boss_floor_009"
+  },
+  {
+   "s": "Chained Lycanthrope",
+   "tag": "i18n:boss.boss_floor_010"
+  },
+  {
+   "s": "Blind Cage Ogre",
+   "tag": "i18n:boss.boss_floor_011"
+  },
+  {
+   "s": "Dungeon Cleaver Butcher",
+   "tag": "i18n:boss.boss_floor_012"
+  },
+  {
+   "s": "Two-Headed Cave Ogre",
+   "tag": "i18n:boss.boss_floor_013"
+  },
+  {
+   "s": "Ironclad Sledge Executioner",
+   "tag": "i18n:boss.boss_floor_014"
+  },
+  {
+   "s": "Suture-Flesh Goliath",
+   "tag": "i18n:boss.boss_floor_015"
+  },
+  {
+   "s": "Iron-Masked Chainbeast",
+   "tag": "i18n:boss.boss_floor_016"
+  },
+  {
+   "s": "Flesh Amalgam Horror",
+   "tag": "i18n:boss.boss_floor_017"
+  },
+  {
+   "s": "Steel-Jaw Trap Berserker",
+   "tag": "i18n:boss.boss_floor_018"
+  },
+  {
+   "s": "Spiked Flail Crusher",
+   "tag": "i18n:boss.boss_floor_019"
+  },
+  {
+   "s": "Crypt Coffin Titan",
+   "tag": "i18n:boss.boss_floor_020"
+  },
+  {
+   "s": "Subterranean Mine Burrower",
+   "tag": "i18n:boss.boss_floor_021"
+  },
+  {
+   "s": "Deep-Earth Tunnel Mole",
+   "tag": "i18n:boss.boss_floor_022"
+  },
+  {
+   "s": "Chained Cavern Croc",
+   "tag": "i18n:boss.boss_floor_023"
+  },
+  {
+   "s": "Amethyst Spire Basilisk",
+   "tag": "i18n:boss.boss_floor_024"
+  },
+  {
+   "s": "Prismatic Grotto Slug",
+   "tag": "i18n:boss.boss_floor_025"
+  },
+  {
+   "s": "Acidic Mire Drake",
+   "tag": "i18n:boss.boss_floor_026"
+  },
+  {
+   "s": "Obsidian Magma Scarab",
+   "tag": "i18n:boss.boss_floor_027"
+  },
+  {
+   "s": "Sunken Moss Troll",
+   "tag": "i18n:boss.boss_floor_028"
+  },
+  {
+   "s": "Abyssal Chasm Sandworm",
+   "tag": "i18n:boss.boss_floor_029"
+  },
+  {
+   "s": "Royal Golden Hornet Queen",
+   "tag": "i18n:boss.boss_floor_030"
+  },
+  {
+   "s": "Bibliotheca Grimoire Golem",
+   "tag": "i18n:boss.boss_floor_031"
+  },
+  {
+   "s": "Shadow Ink Wraith",
+   "tag": "i18n:boss.boss_floor_032"
+  },
+  {
+   "s": "Archive Vault Beholder",
+   "tag": "i18n:boss.boss_floor_033"
+  },
+  {
+   "s": "Occult Void Ink Horror",
+   "tag": "i18n:boss.boss_floor_034"
+  },
+  {
+   "s": "Rune Parchment Automaton",
+   "tag": "i18n:boss.boss_floor_035"
+  },
+  {
+   "s": "Tome Prism Bibliotheca Construct",
+   "tag": "i18n:boss.boss_floor_036"
+  },
+  {
+   "s": "Celestial Orrery Astrologer",
+   "tag": "i18n:boss.boss_floor_037"
+  },
+  {
+   "s": "Marionette Chain Witch",
+   "tag": "i18n:boss.boss_floor_038"
+  },
+  {
+   "s": "Sinister Jester Puppeteer",
+   "tag": "i18n:boss.boss_floor_039"
+  },
+  {
+   "s": "Void Monolith Obelisk",
+   "tag": "i18n:boss.boss_floor_040"
+  },
+  {
+   "s": "Clockface Cogwork Automaton",
+   "tag": "i18n:boss.boss_floor_041"
+  },
+  {
+   "s": "Steamwork Buzzsaw Golem",
+   "tag": "i18n:boss.boss_floor_042"
+  },
+  {
+   "s": "Furnace Core Drill Juggernaut",
+   "tag": "i18n:boss.boss_floor_043"
+  },
+  {
+   "s": "Brick Kiln Furnace Golem",
+   "tag": "i18n:boss.boss_floor_044"
+  },
+  {
+   "s": "Blazing Millstone Juggernaut",
+   "tag": "i18n:boss.boss_floor_045"
+  },
+  {
+   "s": "Siege Tower Mimic",
+   "tag": "i18n:boss.boss_floor_046"
+  },
+  {
+   "s": "Timber Siege Warwolf",
+   "tag": "i18n:boss.boss_floor_047"
+  },
+  {
+   "s": "Urn Spirit Colossus",
+   "tag": "i18n:boss.boss_floor_048"
+  },
+  {
+   "s": "Hourglass Chrono Golem",
+   "tag": "i18n:boss.boss_floor_049"
+  },
+  {
+   "s": "Impaled Blade Dreadnought",
+   "tag": "i18n:boss.boss_floor_050"
+  },
+  {
+   "s": "Moss Fungal Treant",
+   "tag": "i18n:boss.boss_floor_051"
+  },
+  {
+   "s": "Bioluminescent Spore Colossus",
+   "tag": "i18n:boss.boss_floor_052"
+  },
+  {
+   "s": "Rotwood Bog Behemoth",
+   "tag": "i18n:boss.boss_floor_053"
+  },
+  {
+   "s": "Bog Warden Flailmaster",
+   "tag": "i18n:boss.boss_floor_054"
+  },
+  {
+   "s": "Moss Treant Cleaver",
+   "tag": "i18n:boss.boss_floor_055"
+  },
+  {
+   "s": "Corrupted Siege Ram",
+   "tag": "i18n:boss.boss_floor_056"
+  },
+  {
+   "s": "Green-Horned Moss Ram",
+   "tag": "i18n:boss.boss_floor_057"
+  },
+  {
+   "s": "Leshy Wendigo Shaman",
+   "tag": "i18n:boss.boss_floor_058"
+  },
+  {
+   "s": "Ancient Bramble Tyrant",
+   "tag": "i18n:boss.boss_floor_059"
+  }
+ ]
+}

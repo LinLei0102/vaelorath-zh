@@ -1,0 +1,1426 @@
+[
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 17356,
+  "en": "✅ Promo code created!",
+  "bg": "✅ Промо кодът е създаден!",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 18053,
+  "en": "✅ Code ${o} activated for ${ne.targetUsername??k} and in-game mail sent!",
+  "bg": "✅ Код ${o} е активиран за ${ne.targetUsername??k} и е изпратено съобщение в играта!",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 18431,
+  "en": "Delete promo code ${o}?",
+  "bg": "Изтриване на код ${o}?",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 18920,
+  "en": "Promo / Creator Codes (Growth & Campaigns)",
+  "bg": "Промо / Creator Кодове (Привличане на играчи)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 19073,
+  "en": "Create codes for Reddit, itch.io, Discord, or streamers (e.g. PBBG2026, BGFANS). Each account can redeem a code once.",
+  "bg": "Създавай кодове за Reddit, itch.io, Discord или стриймъри (напр. PBBG2026, BGFANS). Всеки акаунт може да ползва даден код веднъж.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 19830,
+  "en": "Code (3–24 chars)",
+  "bg": "Код (3–24 символа)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 20260,
+  "en": "Campaign / Label",
+  "bg": "Кампания / Бележка",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 20370,
+  "en": "r/PBBG launch",
+  "bg": "r/PBBG старт",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 21261,
+  "en": "Aging Pts",
+  "bg": "Точки растеж",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 21582,
+  "en": "VIP Days",
+  "bg": "VIP дни",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 21888,
+  "en": "Max Uses (0=∞)",
+  "bg": "Макс. ползвания (0=∞)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 22214,
+  "en": "Expires (days, 0=∞)",
+  "bg": "Валидност (дни, 0=∞)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 22766,
+  "en": "Create Promo Code",
+  "bg": "Създай Промо Код",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 23035,
+  "en": "No promo codes created yet.",
+  "bg": "Няма създадени промо кодове.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 24747,
+  "en": "Uses:",
+  "bg": "Ползвания:",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 24909,
+  "en": "Until:",
+  "bg": "До:",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 25375,
+  "en": "Grant to Player",
+  "bg": "Дай на играч",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 26478,
+  "en": "Activate ${o.code} for a player (marks code as used + sends in-game mail)",
+  "bg": "Активирай ${o.code} за избран играч (маркира кода като ползван + праща съобщение в играта)",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 26923,
+  "en": "Hero username, email, or UID...",
+  "bg": "Име на герой, имейл или UID...",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 27375,
+  "en": "Activate & Send",
+  "bg": "Активирай и изпрати",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 28120,
+  "en": "Accounts that redeemed ${o.code} (${pe.length})",
+  "bg": "Акаунти, активирали ${o.code} (${pe.length})",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 28520,
+  "en": "No accounts have redeemed this code yet.",
+  "bg": "Все още няма акаунт, активирал този код.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 33559,
+  "en": "Guest Funnel & Drop-off Tracking",
+  "bg": "Гост Фуния & Отпадане (Guest Drop-off)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 33695,
+  "en": "Tracks how many visitors started as Guests, how many converted to registered accounts, and the exact Starter Guide step where guests drop off.",
+  "bg": "Проследява колко нови посетители са започнали като Гост, колко са се регистрирали и на коя точно стъпка от гайда отпадат.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 34202,
+  "en": "Total Guest Starts",
+  "bg": "Всички Гости",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 34519,
+  "en": "Converted to Account",
+  "bg": "Регистрирани (Конверсия)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 34958,
+  "en": "Dropped / Expired",
+  "bg": "Отказали се (Изтекли)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 35378,
+  "en": "Active Guests Now",
+  "bg": "Активни гости сега",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 35803,
+  "en": "Starter Guide Step",
+  "bg": "Стъпка от Началния Гайд",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 36012,
+  "en": "Active now",
+  "bg": "Активни сега",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 37389,
+  "en": "Traffic Sources (UTM / Channels)",
+  "bg": "Източник на трафик (UTM / Канали)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 39049,
+  "en": "Player Ratings & Feedback",
+  "bg": "Оценки и отзиви от играчи",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 39578,
+  "en": "Loading…",
+  "bg": "Зареждане…",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 39604,
+  "en": "No player ratings submitted yet.",
+  "bg": "Все още няма подадени оценки.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 40623,
+  "en": "(no comment)",
+  "bg": "(без коментар)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 72924,
+  "en": "Dragon Event Calendar",
+  "bg": "Календар на Драконовия Евент",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 72988,
+  "en": "🗓️ Schedule NEW Season (Dragon 1/15) for these dates",
+  "bg": "🗓️ Насрочи НОВ Сезон (Дракон 1/15) за тези дати",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 77223,
+  "en": "🟢 Start (03:00 Sofia):",
+  "bg": "🟢 Начало (03:00 София):",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 77466,
+  "en": "🔴 End (23:59 Sofia):",
+  "bg": "🔴 Край (23:59 София):",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 77570,
+  "en": "No end date",
+  "bg": "Без краен срок",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 78353,
+  "en": "💾 Save for current season",
+  "bg": "💾 Запази за текущия сезон",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "AdminDashboard-CTPmioev.js",
+  "at": 158015,
+  "en": "🕵️‍♂️ Shadow",
+  "bg": "🔍 Профил",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "HelpPage-CI1_ymUI.js",
+  "at": 42134,
+  "en": "✓ Interactive spotlight guides reset! You can also replay any page tour via the \"?\" button in the top bar.",
+  "bg": "✓ Интерактивните гайдове са пуснати отново! Можеш да ги стартираш по всяко време и от бутона „?“ горе.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "HelpPage-CI1_ymUI.js",
+  "at": 43180,
+  "en": "Vaelorath Codex & Game Encyclopedia",
+  "bg": "Кодекс и Енциклопедия на Vaelorath",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "HelpPage-CI1_ymUI.js",
+  "at": 43335,
+  "en": "Complete reference guide with exact combat formulas, loot tables, beast genetics, dungeons, and PvP.",
+  "bg": "Пълно ръководство с точни формули, таблици за предмети, развъждане на зверове, подземия и PvP.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "HelpPage-CI1_ymUI.js",
+  "at": 43916,
+  "en": "Reset Interactive Page Tours (?)",
+  "bg": "Рестартирай интерактивните турове (?)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "HelpPage-CI1_ymUI.js",
+  "at": 44542,
+  "en": "Quick Start: 5 Key Steps for a Powerful Hero",
+  "bg": "Бърз старт: 5 ключови стъпки за силен герой",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "HelpPage-CI1_ymUI.js",
+  "at": 46103,
+  "en": "Search the Codex (e.g. intelligence, mythic, tempering, gelding, dragon, VIP, PWA)...",
+  "bg": "Търси в Кодекса (напр. интелект, митичен, закаляване, кастрация, дракон, VIP, PWA)...",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "HelpPage-CI1_ymUI.js",
+  "at": 47379,
+  "en": "No codex sections matched your search. Try another keyword.",
+  "bg": "Няма намерени раздели за това търсене. Опитай с друга ключова дума.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "HelpPage-CI1_ymUI.js",
+  "at": 50591,
+  "en": "Pro Tip:",
+  "bg": "Съвет:",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 473170,
+  "en": "Your guest session expired after 16 hours and progress was cleared. You can start a new hero or log in to your account.",
+  "bg": "Гост сесията ти изтече след 16 часа и прогресът беше изчистен. Можеш да започнеш нов герой или да влезеш в профила си.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 682643,
+  "en": "All species",
+  "bg": "Всички видове",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 682825,
+  "en": "Only JPG and PNG files are allowed.",
+  "bg": "Разрешени са само JPG и PNG файлове.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 682944,
+  "en": "Original file cannot exceed 12 MB.",
+  "bg": "Оригиналният файл не може да надвишава 12 MB.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 683163,
+  "en": "Failed to load image.",
+  "bg": "Неуспешно зареждане на изображението.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 683380,
+  "en": "Your browser does not support image processing.",
+  "bg": "Браузърът не поддържа обработка на изображения.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 685481,
+  "en": "Skins can only be applied to adult beasts (1y 6m+).",
+  "bg": "Скинове могат да се слагат само на възрастни зверове (1г 6м+).",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 685701,
+  "en": "🎨 Skin \"${Q.nameEn}\" applied to ${P.name}! (+5% stats, +2% gold)",
+  "bg": "🎨 Скинът „${Q.nameBg}“ е приложен на ${P.name}! (+5% статове, +2% злато${nt.data.royaltyPaid>0?`, +${nt.data.royaltyPaid} [GEM] роялти за автора`:\"\"})",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 686073,
+  "en": "Enter a name (at least 3 chars).",
+  "bg": "Въведи име (поне 3 символа).",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 686160,
+  "en": "Upload a JPG or PNG skin image.",
+  "bg": "Качи JPG или PNG картинка за скина.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 686354,
+  "en": "✅ Skin submitted for ${rn(V,!1)}! Once approved, it joins that species' palette and earns you +1 [GEM] per sale.",
+  "bg": "✅ Предложението за ${rn(V,!0)} е изпратено за одобрение! Ако админът го одобри, влиза в палитрата на вида и печелиш +1 [GEM] при всяка продажба.",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 686807,
+  "en": "Beast Skins & Palette",
+  "bg": "Палитра Скинове & Окраски",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 687850,
+  "en": "Species Palette",
+  "bg": "Палитра за звяра",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 688176,
+  "en": "Upload Skin (JPG/PNG)",
+  "bg": "Качи Скин (JPG/PNG)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 688859,
+  "en": "Select adult beast:",
+  "bg": "Избери възрастен звяр:",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 689051,
+  "en": "No beasts yet. Browse by species:",
+  "bg": "Нямаш зверове. Прегледай палитрата по вид:",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 689701,
+  "en": "Baby — locked",
+  "bg": "Бебе — заключено",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 690211,
+  "en": "No skin",
+  "bg": "Без скин",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 690234,
+  "en": "🔒 Adult beasts only (1y 6m+)",
+  "bg": "🔒 Само за възрастни (1г 6м+)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 690458,
+  "en": "${P.name} is still a baby (${P.ageMonths??0} mo). Skins can only be applied to adult beasts (1y 6m / 18+ months).",
+  "bg": "${P.name} все още е бебе (${P.ageMonths??0} мес.). Скинове могат да се слагат само на възрастни зверове (1г 6м / 18+ месеца).",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 690781,
+  "en": "Loading palette...",
+  "bg": "Зареждане на палитрата...",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 691085,
+  "en": "Community Skins for ${rn(J,!1)}",
+  "bg": "Скинове от общността за ${rn(J,!0)}",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 691395,
+  "en": "Upload skin for this species",
+  "bg": "Качи скин за този вид",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 693629,
+  "en": "Sold Out",
+  "bg": "Изчерпан",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 693886,
+  "en": "Official Starter Coats (all adult species)",
+  "bg": "Примерни Официални Окраски (за всички възрастни видове)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 695750,
+  "en": "Your Skin",
+  "bg": "Твоят скин",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 696769,
+  "en": "Change Image",
+  "bg": "Смени картинката",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 696805,
+  "en": "Choose JPG / PNG",
+  "bg": "Избери JPG / PNG",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 697110,
+  "en": "Upload any hand-drawn or AI-generated JPG/PNG image. Auto-cropped to 512×512. Approved skins join that species palette; rejected ones are permanently deleted.",
+  "bg": "Можеш да качиш нарисувана или AI-генерирана картинка (JPG/PNG). Автоматично се изрязва в квадрат 512×512. След преглед от админ: одобрените влизат в палитрата на избрания вид звяр, а неодобрените се изтриват.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 697709,
+  "en": "Target adult beast species:",
+  "bg": "За кой вид възрастен звяр е скинът?",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 698195,
+  "en": "Skin Name (BG) *",
+  "bg": "Име на скина (BG) *",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 698319,
+  "en": "e.g. Moon Guardian",
+  "bg": "напр. Лунен Страж",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 698560,
+  "en": "Name (EN, optional)",
+  "bg": "Name (EN, опция)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 698971,
+  "en": "Adult beasts only (1y 6m+).",
+  "bg": "Само за възрастни зверове (1г 6м+).",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 699361,
+  "en": "Rejected or inappropriate submissions are permanently deleted.",
+  "bg": "Неодобрените или неподходящи картинки се изтриват директно.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 699824,
+  "en": "I confirm this artwork does not infringe third-party rights, grant Vaelorath a license to use it in-game, and accept the operator’s right to reject or delete it without refunding the gold fee.",
+  "bg": "Потвърждавам, че картинката не нарушава чужди авторски права, предоставям лиценз за ползването ѝ във Vaelorath и приемам правото на оператора да я отхвърли или изтрие без връщане на таксата.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 700518,
+  "en": "Submit for Approval",
+  "bg": "Изпрати за одобрение",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 700802,
+  "en": "My Submissions:",
+  "bg": "Моите предложения:",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 701667,
+  "en": "⏳ Pending",
+  "bg": "⏳ Чака",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 724846,
+  "en": "Requires Level",
+  "bg": "Изисква Ниво",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 726231,
+  "en": "All Stats",
+  "bg": "Всички статове",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 864480,
+  "en": "⚔️ Vaelorath Notifications Active!",
+  "bg": "⚔️ Известията на Vaelorath работят!",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 911530,
+  "en": "Log in",
+  "bg": "Имаш акаунт? Влез",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 911633,
+  "en": "Already registered? Log in",
+  "bg": "Вече си регистриран? Влез",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 912414,
+  "en": "Log In to Existing Account",
+  "bg": "Вход в съществуващ профил",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 912533,
+  "en": "If you already have a Vaelorath account, sign in here. (Your temporary guest progress will not merge into an existing account.)",
+  "bg": "Ако вече имаш регистриран герой във Vaelorath, влез тук. (Текущият гост прогрес няма да се обедини със стария ти акаунт.)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 913615,
+  "en": "Signing in...",
+  "bg": "Влизане...",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 935007,
+  "en": "This Google account is already linked to an existing hero! Pick another Google account or email to save this guest progress, or use the red top-left button to log into your existing account.",
+  "bg": "Този Google акаунт вече има регистриран герой! Избери друг Google акаунт или имейл, за да запазиш текущия гост прогрес, или използвай червения бутон горе вляво за вход в стария си акаунт.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 935616,
+  "en": "This email is already registered! Use a different email to save this guest hero, or log into your existing account via the red top-left button.",
+  "bg": "Този имейл адрес вече е регистриран! Въведи друг имейл, за да запазиш текущия си гост герой, или влез в съществуващия си акаунт от червения бутон горе вляво.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 935956,
+  "en": "Google sign-in popup was closed.",
+  "bg": "Прозорецът за вход с Google беше затворен.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 936063,
+  "en": "Password must be at least 6 characters.",
+  "bg": "Паролата трябва да е поне 6 символа.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 936171,
+  "en": "Please enter a valid email address.",
+  "bg": "Моля, въведи валиден имейл адрес.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 936251,
+  "en": "Failed to save progress. Please try again.",
+  "bg": "Възникна грешка при запазването. Опитай отново.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 937710,
+  "en": "Please tick the box confirming you are 16+ and accept the Terms of Service.",
+  "bg": "Първо отметни тикчето, че имаш 16+ години и приемаш Общите условия.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 939703,
+  "en": "SAVE YOUR HERO’S PROGRESS",
+  "bg": "ЗАПАЗИ ПРОГРЕСА НА ГЕРОЯ СИ",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 939838,
+  "en": "Create your profile with Google or Email & Password to save your hero, gold, gear, and War Beast!",
+  "bg": "Създай своя профил с Google или с Имейл и Парола, за да запазиш героя си, натрупаното злато, екипировката и бойния си звяр!",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 940982,
+  "en": "Expires in",
+  "bg": "Изтича след",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 943574,
+  "en": "Linking Google...",
+  "bg": "Свързване с Google...",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 943620,
+  "en": "Save with Google Account",
+  "bg": "Запази с Google акаунт",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 943903,
+  "en": "or with Email & Password",
+  "bg": "или с Имейл и Парола",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 944177,
+  "en": "Your email address",
+  "bg": "Твоят имейл адрес",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 944471,
+  "en": "New password (min 6 chars)",
+  "bg": "Нова парола (мин. 6 символа)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 944807,
+  "en": "Referral code (optional)",
+  "bg": "Реферален код (по желание)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 945315,
+  "en": "Saving account...",
+  "bg": "Запазване на профила...",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 945363,
+  "en": "🔒 Create Account & Save Hero",
+  "bg": "🔒 Създай профил и запази героя",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 945651,
+  "en": "Your exact current guest progress will be linked 1:1 to your new account.",
+  "bg": "Точно твоят текущ гост прогрес ще бъде прехвърлен 1:1 към новия ти профил.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 946136,
+  "en": "Failed to record acceptance.",
+  "bg": "Неуспешно записване на съгласието.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 946573,
+  "en": "Updated Terms & Policies",
+  "bg": "Обновени Общи условия и Правила",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 946713,
+  "en": "To continue playing Vaelorath, please accept our updated Terms of Service (version ${oc}), Final Payments Policy (Tebex / EU Directive 2011/83/EU), and Privacy Policy.",
+  "bg": "За да продължиш да играеш във Vaelorath, е необходимо да приемеш актуализираните Общи условия (версия ${oc}), Политиката за окончателни плащания (Tebex / ЕС Директива 2011/83/ЕС) и Политиката за поверителност.",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 948965,
+  "en": "✅ Accept & Continue",
+  "bg": "✅ Приемам и продължавам",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 964136,
+  "en": "🩸 Class Perk: +10% Health · +12% Armor · +5% Lifesteal",
+  "bg": "🩸 Клас бонус: +10% Живот · +12% Броня · +5% Вампиризъм",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 964282,
+  "en": "🗡️ Class Perk: +8% Dexterity · +7% Crit · +7% Evasion · +20% Crit Damage",
+  "bg": "🗡️ Клас бонус: +8% Ловкост · +7% Критичен шанс · +7% Избягване · +20% Критична щета",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 964454,
+  "en": "✨ Class Perk: +15% Intelligence (Arcane Strike each round) · +6% Health · +10% Experience",
+  "bg": "✨ Клас бонус: +15% Интелект (Арканен удар всеки рунд) · +6% Живот · +10% Опит",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 965198,
+  "en": "Hero name must be 3-20 characters.",
+  "bg": "Името на героя трябва да е между 3 и 20 символа.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 967512,
+  "en": "Create Your Hero",
+  "bg": "Създай своя Герой",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 967621,
+  "en": "Enter your hero name and click a class to preview its full portrait.",
+  "bg": "Избери име за героя си и кликни върху клас, за да го видиш в голям размер.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 967897,
+  "en": "Hero name (3–20 chars)...",
+  "bg": "Име на героя (3–20 символа)...",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 970627,
+  "en": "Primary stat:",
+  "bg": "Основен стат:",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 970713,
+  "en": "(+2 per level, +1 to others)",
+  "bg": "(+2 на всяко ниво, +1 на останалите)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "index-CGF6PwxS.js",
+  "at": 971315,
+  "en": "⚔️ Choose This Hero (Free)",
+  "bg": "⚔️ Избери този Герой (Безплатно)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 320,
+  "en": "Service Operator",
+  "bg": "Оператор на услугата",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 497,
+  "en": "Jurisdiction:",
+  "bg": "Юрисдикция:",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 584,
+  "en": "Contact:",
+  "bg": "Контакт:",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 2464,
+  "en": "Version: ${u}",
+  "bg": "Версия: ${u}",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 3144,
+  "en": "Back to Game",
+  "bg": "Обратно в играта",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 3489,
+  "en": "Terms of Service",
+  "bg": "Общи условия",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 3587,
+  "en": "Final Payments & Refund Policy",
+  "bg": "Окончателни плащания & Отказ",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 3709,
+  "en": "Privacy Policy (GDPR)",
+  "bg": "Политика за поверителност (GDPR)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 3832,
+  "en": "Data Deletion",
+  "bg": "Изтриване на данни",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 25105,
+  "en": "Permanently delete your account, all beasts, and auth record? This cannot be undone and prior payments are non-refundable.",
+  "bg": "Окончателно изтриване на профила, всички зверове и данни? Действието е необратимо и направените плащания не се възстановяват.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 25660,
+  "en": "Vaelorath complies with GDPR and platform data deletion requirements.",
+  "bg": "Vaelorath спазва изискванията на GDPR за правото на изтриване на лични данни.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 25886,
+  "en": "Step-by-Step Instructions",
+  "bg": "Инструкции стъпка по стъпка",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 26032,
+  "en": "Log in to your Vaelorath account.",
+  "bg": "Влез в своя Vaelorath профил.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 26125,
+  "en": "Return to this Data Deletion page (/data-deletion) while signed in.",
+  "bg": "Отвори тази страница (/data-deletion), докато си влязъл.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 26279,
+  "en": "Click the \"Delete My Account & Wipe All Data\" button below.",
+  "bg": "Натисни бутона „Изтрий профила ми окончателно“ по-долу.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 26424,
+  "en": "Our server immediately deletes your profile, owned beasts, leaderboard entries, and authentication credentials.",
+  "bg": "Сървърът веднага изтрива профила ти, притежаваните зверове, класациите и данните за вход.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 26716,
+  "en": "Your account and all associated data have been permanently deleted.",
+  "bg": "Профилът и данните ти бяха изтрити окончателно.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 26994,
+  "en": "Signed in as:",
+  "bg": "Влязъл като:",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 27294,
+  "en": "Delete My Account & Wipe All Data",
+  "bg": "Изтрий профила ми окончателно",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 27484,
+  "en": "Sign in to reveal the 1-Click Account Deletion button.",
+  "bg": "Влез в профила си, за да видиш бутона за изтриване.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "LegalPages-B9UErWF5.js",
+  "at": 27668,
+  "en": "Go to Login",
+  "bg": "Към вход",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "MapPage-DAe6riBA.js",
+  "at": 5859,
+  "en": "Frostpeak Isle — Winter Siege",
+  "bg": "Леденият Остров — Снежна Обсада",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "MapPage-DAe6riBA.js",
+  "at": 6380,
+  "en": "Loading Winter Siege...",
+  "bg": "Зареждане на Снежната Обсада...",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 7295,
+  "en": "📉 TOO SHORT!",
+  "bg": "📉 КЪСО!",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 7324,
+  "en": "📈 OVERSHOT!",
+  "bg": "📈 ПРЕЛЕТЯ!",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 8284,
+  "en": "Snowball landed short (power ${a.power}%). Try a bit more power!",
+  "bg": "Снежната топка падна пред чудовището (сила ${a.power}%). Опитай малко по-силно!",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 8435,
+  "en": "Snowball overshot the target (power ${a.power}%). Try less power!",
+  "bg": "Снежната топка прелетя зад чудовището (сила ${a.power}%). Опитай по-леко!",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 10039,
+  "en": "Winter Siege — Snowball Catapult",
+  "bg": "Снежна Обсада — Катапулт",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 10484,
+  "en": "Tap once to charge, tap again to fire! Every hero level competes on equal footing.",
+  "bg": "Тапни веднъж за зареждане, втори път за изстрел! Всички нива играят равностойно.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 12539,
+  "en": "Wind:",
+  "bg": "Вятър:",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 12915,
+  "en": "Quest bonus:",
+  "bg": "Бонус от мисии:",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 13684,
+  "en": "Previous shot: ${d.lastShotPower}%",
+  "bg": "Предишен изстрел: ${d.lastShotPower}%",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 14248,
+  "en": "Last shot: ${d.lastShotPower}% (${d.lastShotOutcome===\"short\"?\"short\":\"overshot\"})",
+  "bg": "Предишен опит: ${d.lastShotPower}% (${d.lastShotOutcome===\"short\"?\"късо\":\"прелетя\"})",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 14422,
+  "en": "Tap to charge catapult power (or Space)",
+  "bg": "Натисни за зареждане на силата (или Space)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 15118,
+  "en": "❄️ LAUNCH SNOWBALL!",
+  "bg": "❄️ ИЗСТРЕЛЯЙ СНЕЖНАТА ТОПКА!",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 15214,
+  "en": "🎯 CHARGE CATAPULT (${M} left)",
+  "bg": "🎯 ЗАРЕДИ КАТАПУЛТА (${M} остават)",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 15286,
+  "en": "❄️ Out of snowballs today",
+  "bg": "❄️ Нямаш топки за днес",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 15891,
+  "en": "✨ Almost hit Golden Krampus! Restore your throw and combo.",
+  "bg": "✨ Изпусна Златния Крампус за косъм! Можеш да върнеш изстрела и серията си.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 16031,
+  "en": "🔥 Lost Combo x${Z.lostCombo}! Save your streak and retry the shot?",
+  "bg": "🔥 Загуби Combo x${Z.lostCombo}! Запази серията и повтори изстрела?",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 16373,
+  "en": "❄️ Combo saved and snowball refunded!",
+  "bg": "❄️ Серията е спасена и снежната топка е върната!",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 16723,
+  "en": "Save Streak",
+  "bg": "Запази серията",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 17084,
+  "en": "Forge up to ${y.extraThrowGemCosts.length-J} more snowballs today (or complete a Tavern quest for a free one).",
+  "bg": "Можеш да изковеш още до ${y.extraThrowGemCosts.length-J} допълнителни снежни топки днес (или завърши мисия в Таверната за безплатна).",
+  "enTpl": true,
+  "bgTpl": true
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 17979,
+  "en": "The Winter Siege event is currently not active.",
+  "bg": "Зимният евент в момента не е активен.",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 18453,
+  "en": "Personal Milestones",
+  "bg": "Лични Награди (Milestones)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 20047,
+  "en": "🖼️ Winter Frost Frame",
+  "bg": "🖼️ Зимна рамка",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 21036,
+  "en": "Leaderboard (Top 10 win on Dec 31)",
+  "bg": "Класация (Топ 10 печелят на 31.12)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 21858,
+  "en": "(+ Gold, Shards & ⏳)",
+  "bg": "(+ злато, осколки и ⏳)",
+  "enTpl": false,
+  "bgTpl": false
+ },
+ {
+  "f": "WinterEventPage-Ba4va65L.js",
+  "at": 21999,
+  "en": "No scores yet. Be the first!",
+  "bg": "Все още няма записани точки. Бъди първи!",
+  "enTpl": false,
+  "bgTpl": false
+ }
+]

@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "Best Medieval Browser RPGs",
+   "tag": "i18n:legal.guidesBest"
+  },
+  {
+   "s": "Bulgarian Guide",
+   "tag": "i18n:legal.guidesBg"
+  },
+  {
+   "s": "Games Like BiteFight",
+   "tag": "i18n:legal.guidesBitefight"
+  },
+  {
+   "s": "Games Like Gladiatus",
+   "tag": "i18n:legal.guidesGladiatus"
+  },
+  {
+   "s": "Browser RPG Alternatives",
+   "tag": "i18n:legal.guidesHub"
+  },
+  {
+   "s": "Games Like Shakes & Fidget",
+   "tag": "i18n:legal.guidesShakes"
+  },
+  {
+   "s": "Games Like Tanoth",
+   "tag": "i18n:legal.guidesTanoth"
+  },
+  {
+   "s": "Privacy Policy",
+   "tag": "i18n:legal.privacy"
+  },
+  {
+   "s": "Refund Policy",
+   "tag": "i18n:legal.refund"
+  },
+  {
+   "s": "Terms of Service",
+   "tag": "i18n:legal.terms"
+  },
+  {
+   "s": "No battle logs yet.",
+   "tag": "i18n:logs.empty"
+  },
+  {
+   "s": "Inspect",
+   "tag": "i18n:logs.inspect"
+  },
+  {
+   "s": "Revenge",
+   "tag": "i18n:logs.revenge"
+  },
+  {
+   "s": "Back",
+   "tag": "i18n:mail.back"
+  },
+  {
+   "s": "Message",
+   "tag": "i18n:mail.bodyLabel"
+  },
+  {
+   "s": "Write your message...",
+   "tag": "i18n:mail.bodyPlaceholder"
+  },
+  {
+   "s": "Team Note",
+   "tag": "i18n:mail.bugAdminNote"
+  },
+  {
+   "s": "Status History",
+   "tag": "i18n:mail.bugStatusHistory"
+  },
+  {
+   "s": "Status set on",
+   "tag": "i18n:mail.bugStatusSetAt"
+  },
+  {
+   "s": "View Bug Report",
+   "tag": "i18n:mail.bugViewReport"
+  },
+  {
+   "s": "Bugs",
+   "tag": "i18n:mail.bugs"
+  },
+  {
+   "s": "You have not submitted any bug reports yet.",
+   "tag": "i18n:mail.bugsEmpty"
+  },
+  {
+   "s": "Accept into Clan",
+   "tag": "i18n:mail.clanAppAccept"
+  },
+  {
+   "s": "Applicant accepted into clan!",
+   "tag": "i18n:mail.clanAppAccepted"
+  },
+  {
+   "s": "Application declined.",
+   "tag": "i18n:mail.clanAppRejected"
+  },
+  {
+   "s": "Compose",
+   "tag": "i18n:mail.compose"
+  },
+  {
+   "s": "Delete",
+   "tag": "i18n:mail.delete"
+  },
+  {
+   "s": "Your inbox is empty.",
+   "tag": "i18n:mail.empty"
+  },
+  {
+   "s": "From",
+   "tag": "i18n:mail.from"
+  },
+  {
+   "s": "Inbox",
+   "tag": "i18n:mail.inbox"
+  },
+  {
+   "s": "Read All",
+   "tag": "i18n:mail.readAll"
+  },
+  {
+   "s": "Reply",
+   "tag": "i18n:mail.reply"
+  },
+  {
+   "s": "Send Mail",
+   "tag": "i18n:mail.sendBtn"
+  },
+  {
+   "s": "Sent",
+   "tag": "i18n:mail.sent"
+  },
+  {
+   "s": "You have not sent any mail yet.",
+   "tag": "i18n:mail.sentEmpty"
+  },
+  {
+   "s": "Mail sent to {name}!",
+   "tag": "i18n:mail.sentOk"
+  },
+  {
+   "s": "Read",
+   "tag": "i18n:mail.statusRead"
+  },
+  {
+   "s": "Unread",
+   "tag": "i18n:mail.statusUnread"
+  },
+  {
+   "s": "Subject",
+   "tag": "i18n:mail.subjectLabel"
+  },
+  {
+   "s": "Short subject...",
+   "tag": "i18n:mail.subjectPlaceholder"
+  },
+  {
+   "s": "To",
+   "tag": "i18n:mail.to"
+  },
+  {
+   "s": "To Player (username)",
+   "tag": "i18n:mail.toLabel"
+  },
+  {
+   "s": "Enter player username...",
+   "tag": "i18n:mail.toPlaceholder"
+  },
+  {
+   "s": "Enable in Admin Panel",
+   "tag": "i18n:map.adminEnableHint"
+  },
+  {
+   "s": "World Dragon",
+   "tag": "i18n:map.dragonEvent"
+  },
+  {
+   "s": "Active Event: Dragon Storm",
+   "tag": "i18n:map.eventActive"
+  },
+  {
+   "s": "Focus Dragons",
+   "tag": "i18n:map.focusEvent"
+  },
+  {
+   "s": "Fullscreen",
+   "tag": "i18n:map.fullscreen"
+  },
+  {
+   "s": "Mutant Gnomes",
+   "tag": "i18n:map.gnomeEvent"
+  },
+  {
+   "s": "Mount Ildorn",
+   "tag": "i18n:map.mountIldorn"
+  },
+  {
+   "s": "No active world events right now",
+   "tag": "i18n:map.noActiveEvents"
+  },
+  {
+   "s": "Reset View",
+   "tag": "i18n:map.reset"
+  },
+  {
+   "s": "Zoom, pan, and explore the realm for active world events.",
+   "tag": "i18n:map.subtitle"
+  },
+  {
+   "s": "World Map of Vaelorath",
+   "tag": "i18n:map.title"
+  },
+  {
+   "s": "Winter Siege",
+   "tag": "i18n:map.winterEvent"
+  },
+  {
+   "s": "Zoom In",
+   "tag": "i18n:map.zoomIn"
+  },
+  {
+   "s": "Zoom Out",
+   "tag": "i18n:map.zoomOut"
+  },
+  {
+   "s": "Currency",
+   "tag": "i18n:market.currency"
+  },
+  {
+   "s": "No listings.",
+   "tag": "i18n:market.empty"
+  },
+  {
+   "s": "Owner",
+   "tag": "i18n:market.owner"
+  },
+  {
+   "s": "Stud Market",
+   "tag": "i18n:market.title"
+  },
+  {
+   "s": "Use for Breeding",
+   "tag": "i18n:market.use"
+  },
+  {
+   "s": "Click (or tap) any item in your backpack below to salvage it for Arcane Shards or sell it for gold.",
+   "tag": "i18n:merchant.backpackActionHint"
+  },
+  {
+   "s": "How the Merchant works: tap any shop item to compare its stats against your equipped gear, or press “Buy”. Use your backpack below to sell items for gold or salvage them for Arcane Shards.",
+   "tag": "i18n:merchant.buyGuideHint"
+  },
+  {
+   "s": "Are you sure you want to salvage this valuable item?",
+   "tag": "i18n:merchant.confirmSalvage"
+  },
+  {
+   "s": "Current stats",
+   "tag": "i18n:merchant.currentStats"
+  },
+  {
+   "s": "No items in stock.",
+   "tag": "i18n:merchant.emptyStock"
+  },
+  {
+   "s": "How the Forge works: click (or tap) an equipped item to upgrade (+1 to +15) or reforge it. Click any item in your backpack below to upgrade, reforge, or salvage it for Arcane Shards.",
+   "tag": "i18n:merchant.forgeGuideHint"
+  },
+  {
+   "s": "Inventory full ({cur}/{max}) — sell or salvage items to buy more.",
+   "tag": "i18n:merchant.inventoryFullBanner"
+  },
+  {
+   "s": "Inventory Full",
+   "tag": "i18n:merchant.inventoryFullBtn"
+  },
+  {
+   "s": "Keep New",
+   "tag": "i18n:merchant.keepNew"
+  },
+  {
+   "s": "Keep Old",
+   "tag": "i18n:merchant.keepOld"
+  },
+  {
+   "s": "Reforge & Salvage",
+   "tag": "i18n:merchant.moreActions"
+  },
+  {
+   "s": "New Roll",
+   "tag": "i18n:merchant.newRoll"
+  },
+  {
+   "s": "Select an item below",
+   "tag": "i18n:merchant.pickItem"
+  },
+  {
+   "s": "Pity",
+   "tag": "i18n:merchant.pity"
+  },
+  {
+   "s": "Reforge",
+   "tag": "i18n:merchant.reforge"
+  },
+  {
+   "s": "Max quality reached ({max}%) — reforging will only reroll the combat skill.",
+   "tag": "i18n:merchant.reforgeAlreadyMax"
+  },
+  {
+   "s": "Reforging rerolls base stats at {min}%–{max}% quality (up to +{boost}% stronger stats). At +10 and above on Rare+ items, it also guarantees a rare combat skill roll. Keeps your +N upgrade level.",
+   "tag": "i18n:merchant.reforgeDesc"
+  },
+  {
+   "s": "Max possible improvement (at {max}% quality)",
+   "tag": "i18n:merchant.reforgeMaxPotentialTitle"
+  },
+  {
+   "s": "up to +{pct}% stats",
+   "tag": "i18n:merchant.reforgePotentialGain"
+  },
+  {
+   "s": "Quality: {cur}% → Max {max}%",
+   "tag": "i18n:merchant.reforgeQualityProgress"
+  },
+  {
+   "s": "Rare combat skills unlock on Rare+ items forged to +{minUpg} or higher.",
+   "tag": "i18n:merchant.reforgeSkillsNeedTier"
+  },
+  {
+   "s": "Forge to +{minUpg} to unlock a guaranteed Rare Combat Skill ({min}–{max}%)",
+   "tag": "i18n:merchant.reforgeSkillsNeedUpgrade"
+  },
+  {
+   "s": "Guaranteed Rare Combat Skill ({min}–{max}%)",
+   "tag": "i18n:merchant.reforgeSkillsUnlockedTitle"
+  },
+  {
+   "s": "Refresh stock (1 Gem)",
+   "tag": "i18n:merchant.refresh"
+  },
+  {
+   "s": "Sold out.",
+   "tag": "i18n:merchant.shopEmpty"
+  },
+  {
+   "s": "Old → New",
+   "tag": "i18n:merchant.statsCompare"
+  },
+  {
+   "s": "The Alchemist",
+   "tag": "i18n:merchant.tab.alchemist"
+  },
+  {
+   "s": "Armory",
+   "tag": "i18n:merchant.tab.armory"
+  },
+  {
+   "s": "Blacksmith Forge",
+   "tag": "i18n:merchant.tab.forge"
+  },
+  {
+   "s": "Blacksmith & Alchemist",
+   "tag": "i18n:merchant.title"
+  },
+  {
+   "s": "Abyssal Drake",
+   "tag": "i18n:monster.abyssal_drake"
+  },
+  {
+   "s": "Ancient Moss Treant",
+   "tag": "i18n:monster.ancient_treant"
+  },
+  {
+   "s": "Crooked Night Hag",
+   "tag": "i18n:monster.attic_hag"
+  },
+  {
+   "s": "Baba Yaga (Forest Mother)",
+   "tag": "i18n:monster.baba_yaga"
+  },
+  {
+   "s": "Bloated Bog Toad",
+   "tag": "i18n:monster.bloated_bog_toad"
+  },
+  {
+   "s": "Night Witch Brodnitsa",
+   "tag": "i18n:monster.brodnitsa"
+  },
+  {
+   "s": "Cave Goblin Raider",
+   "tag": "i18n:monster.cave_goblin_raider"
+  },
+  {
+   "s": "Winged Cave Lindworm",
+   "tag": "i18n:monster.cave_lindworm"
+  },
+  {
+   "s": "Barn Cellar Gremlin",
+   "tag": "i18n:monster.cellar_gremlin"
+  },
+  {
+   "s": "The Black Plague",
+   "tag": "i18n:monster.chumata"
+  },
+  {
+   "s": "Abyssal Sea-Monk",
+   "tag": "i18n:monster.coastal_seamonk"
+  },
+  {
+   "s": "Crypt Executioner",
+   "tag": "i18n:monster.crypt_executioner"
+  },
+  {
+   "s": "Crystalback Ruin Toad",
+   "tag": "i18n:monster.crystalback_toad"
+  },
+  {
+   "s": "Darkwood Horned Aurochs",
+   "tag": "i18n:monster.darkwood_aurochs"
+  },
+  {
+   "s": "Deadwood Briar Leshy",
+   "tag": "i18n:monster.deadwood_leshy"
+  },
+  {
+   "s": "Drowned Swamp Walker",
+   "tag": "i18n:monster.drowned_bogwalker"
+  },
+  {
+   "s": "Subterranean Dzhin",
+   "tag": "i18n:monster.dzhin"
+  },
+  {
+   "s": "Fanged Cave Burrower",
+   "tag": "i18n:monster.fanged_burrower"
+  }
+ ]
+}

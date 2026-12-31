@@ -1,0 +1,440 @@
+{
+ "items": [
+  {
+   "s": "Destination:",
+   "tag": "i18n:worldFeed.extLinkDestination"
+  },
+  {
+   "s": "Continue at my own risk",
+   "tag": "i18n:worldFeed.extLinkProceed"
+  },
+  {
+   "s": "Leaving Vaelorath",
+   "tag": "i18n:worldFeed.extLinkTitle"
+  },
+  {
+   "s": "You are about to open an external link. Vaelorath is not responsible for external websites — proceed at your own risk.",
+   "tag": "i18n:worldFeed.extLinkWarning"
+  },
+  {
+   "s": "Share Battle",
+   "tag": "i18n:worldFeed.flexBattleButton"
+  },
+  {
+   "s": "Enemy left with {hp} HP · {rounds} rounds",
+   "tag": "i18n:worldFeed.flexBattleEnemyLeft"
+  },
+  {
+   "s": "Could not share battle right now",
+   "tag": "i18n:worldFeed.flexBattleError"
+  },
+  {
+   "s": "Remaining HP: {hp} · {rounds} rounds",
+   "tag": "i18n:worldFeed.flexBattleHeroLeft"
+  },
+  {
+   "s": "{title} — Shared by {author}",
+   "tag": "i18n:worldFeed.flexBattleInspectTitle"
+  },
+  {
+   "s": "Showing opening rounds and the final blow.",
+   "tag": "i18n:worldFeed.flexBattleTruncated"
+  },
+  {
+   "s": "Share in Chat",
+   "tag": "i18n:worldFeed.flexButton"
+  },
+  {
+   "s": "Wait {sec}s before sharing again",
+   "tag": "i18n:worldFeed.flexCooldown"
+  },
+  {
+   "s": "Could not share item right now",
+   "tag": "i18n:worldFeed.flexError"
+  },
+  {
+   "s": "{name} — Shared by {author}",
+   "tag": "i18n:worldFeed.flexInspectTitle"
+  },
+  {
+   "s": "Linked Item",
+   "tag": "i18n:worldFeed.flexItemTag"
+  },
+  {
+   "s": "Shared in World Chat!",
+   "tag": "i18n:worldFeed.flexShared"
+  },
+  {
+   "s": "Tap to inspect",
+   "tag": "i18n:worldFeed.flexTapInspect"
+  },
+  {
+   "s": "Guests can read the World Log. Register an account to join the chat.",
+   "tag": "i18n:worldFeed.guestPrompt"
+  },
+  {
+   "s": "Register to chat",
+   "tag": "i18n:worldFeed.guestRegisterBtn"
+  },
+  {
+   "s": "{n}h ago",
+   "tag": "i18n:worldFeed.hoursAgo"
+  },
+  {
+   "s": "Message the realm...",
+   "tag": "i18n:worldFeed.inputPlaceholder"
+  },
+  {
+   "s": "just now",
+   "tag": "i18n:worldFeed.justNow"
+  },
+  {
+   "s": "Loading world log...",
+   "tag": "i18n:worldFeed.loading"
+  },
+  {
+   "s": "{n}m ago",
+   "tag": "i18n:worldFeed.minsAgo"
+  },
+  {
+   "s": "Open World Log",
+   "tag": "i18n:worldFeed.openLabel"
+  },
+  {
+   "s": "Attach Poll (optional)",
+   "tag": "i18n:worldFeed.pinAttachPollLabel"
+  },
+  {
+   "s": "No attached poll",
+   "tag": "i18n:worldFeed.pinAttachPollNone"
+  },
+  {
+   "s": "Announcement message (BG, optional)...",
+   "tag": "i18n:worldFeed.pinBodyBgPlaceholder"
+  },
+  {
+   "s": "Announcement message (EN)...",
+   "tag": "i18n:worldFeed.pinBodyPlaceholder"
+  },
+  {
+   "s": "Pin [DEV] announcement",
+   "tag": "i18n:worldFeed.pinCreate"
+  },
+  {
+   "s": "Announcement",
+   "tag": "i18n:worldFeed.pinLabel"
+  },
+  {
+   "s": "Announcement title (BG, optional)...",
+   "tag": "i18n:worldFeed.pinTitleBgPlaceholder"
+  },
+  {
+   "s": "Announcement title (EN)...",
+   "tag": "i18n:worldFeed.pinTitlePlaceholder"
+  },
+  {
+   "s": "Unpin",
+   "tag": "i18n:worldFeed.pinUnpin"
+  },
+  {
+   "s": "Add option",
+   "tag": "i18n:worldFeed.poll.addOption"
+  },
+  {
+   "s": "Allow multiple choices",
+   "tag": "i18n:worldFeed.poll.allowMultiple"
+  },
+  {
+   "s": "Poll",
+   "tag": "i18n:worldFeed.poll.badge"
+  },
+  {
+   "s": "New Chat Poll",
+   "tag": "i18n:worldFeed.poll.createTitle"
+  },
+  {
+   "s": "Emoji for option {n}",
+   "tag": "i18n:worldFeed.poll.emojiLabel"
+  },
+  {
+   "s": "Enter a question and at least two unique options.",
+   "tag": "i18n:worldFeed.poll.errInvalid"
+  },
+  {
+   "s": "Hide voters",
+   "tag": "i18n:worldFeed.poll.hideVoters"
+  },
+  {
+   "s": "Multiple choice",
+   "tag": "i18n:worldFeed.poll.multiHint"
+  },
+  {
+   "s": "Create Poll",
+   "tag": "i18n:worldFeed.poll.openBtn"
+  },
+  {
+   "s": "Option {n}",
+   "tag": "i18n:worldFeed.poll.optionPlaceholder"
+  },
+  {
+   "s": "Reaction options",
+   "tag": "i18n:worldFeed.poll.optionsLabel"
+  },
+  {
+   "s": "Question",
+   "tag": "i18n:worldFeed.poll.questionLabel"
+  },
+  {
+   "s": "Ask the realm a question...",
+   "tag": "i18n:worldFeed.poll.questionPlaceholder"
+  },
+  {
+   "s": "Remove option",
+   "tag": "i18n:worldFeed.poll.removeOption"
+  },
+  {
+   "s": "Who voted?",
+   "tag": "i18n:worldFeed.poll.showVoters"
+  },
+  {
+   "s": "Single choice",
+   "tag": "i18n:worldFeed.poll.singleHint"
+  },
+  {
+   "s": "Post Poll",
+   "tag": "i18n:worldFeed.poll.submit"
+  },
+  {
+   "s": "Total votes: {count}",
+   "tag": "i18n:worldFeed.poll.totalVotes"
+  },
+  {
+   "s": "React with {emoji}",
+   "tag": "i18n:worldFeed.reactWith"
+  },
+  {
+   "s": "Reacted by: {names}",
+   "tag": "i18n:worldFeed.reactedBy"
+  },
+  {
+   "s": "+{n} more",
+   "tag": "i18n:worldFeed.reactedByMore"
+  },
+  {
+   "s": "Reactions",
+   "tag": "i18n:worldFeed.reactorsTitle"
+  },
+  {
+   "s": "Original",
+   "tag": "i18n:worldFeed.showOriginal"
+  },
+  {
+   "s": "Translated",
+   "tag": "i18n:worldFeed.showTranslated"
+  },
+  {
+   "s": "Global Chat & Live Events",
+   "tag": "i18n:worldFeed.subtitle"
+  },
+  {
+   "s": "World Log",
+   "tag": "i18n:worldFeed.title"
+  },
+  {
+   "s": "See who reacted",
+   "tag": "i18n:worldFeed.viewReactors"
+  },
+  {
+   "s": "0. Before Hero Picker",
+   "tag": "pair:AdminDashboard:label"
+  },
+  {
+   "s": "1. First Tavern Quest (7s)",
+   "tag": "pair:AdminDashboard:label"
+  },
+  {
+   "s": "2. Claim Free VIP",
+   "tag": "pair:AdminDashboard:label"
+  },
+  {
+   "s": "3. Train Stats (+3)",
+   "tag": "pair:AdminDashboard:label"
+  },
+  {
+   "s": "4. Equip & Forge +1",
+   "tag": "pair:AdminDashboard:label"
+  },
+  {
+   "s": "5. Buy First Mount",
+   "tag": "pair:AdminDashboard:label"
+  },
+  {
+   "s": "6. First War Beast",
+   "tag": "pair:AdminDashboard:label"
+  },
+  {
+   "s": "7. Save Account Gate",
+   "tag": "pair:AdminDashboard:label"
+  },
+  {
+   "s": "Claim 7 Days Free VIP",
+   "tag": "pair:HelpPage:title"
+  },
+  {
+   "s": "Claim your starter gift in the Treasury: 7 days Free VIP, 200/200 Adventure Points, and +150 Gold.",
+   "tag": "pair:HelpPage:desc"
+  },
+  {
+   "s": "Train Core Attributes",
+   "tag": "pair:HelpPage:title"
+  },
+  {
+   "s": "Upgrade your class Primary Stat + Constitution (HP) and Intelligence (opening magic strike & ward).",
+   "tag": "pair:HelpPage:desc"
+  },
+  {
+   "s": "Quests & First Mount",
+   "tag": "pair:HelpPage:title"
+  },
+  {
+   "s": "Run Tavern quests for XP & loot and buy the Field Pony (-10% quest time) in Stables for 250 Gold.",
+   "tag": "pair:HelpPage:desc"
+  },
+  {
+   "s": "Defeat the Elder Gatekeeper",
+   "tag": "pair:HelpPage:title"
+  },
+  {
+   "s": "Unlock the 100-floor Dungeon — every 5th floor drops guaranteed milestone gear!",
+   "tag": "pair:HelpPage:desc"
+  },
+  {
+   "s": "Adopt & Raise a War Beast",
+   "tag": "pair:HelpPage:title"
+  },
+  {
+   "s": "Adopt a 0m baby beast in Breeding Pits, raise it to adulthood (1y 6m / 18m+) to equip for combat, and breed higher-GP bloodlines!",
+   "tag": "pair:HelpPage:desc"
+  },
+  {
+   "s": "Hero Fundamentals",
+   "tag": "pair:HelpPage:badge"
+  },
+  {
+   "s": "Go to Hero",
+   "tag": "pair:HelpPage:routeLabel"
+  },
+  {
+   "s": "1. Heroes, 3 Classes, Attributes (20 + 5n) & Combat Formula",
+   "tag": "pair:HelpPage:title"
+  },
+  {
+   "s": "Each class features a distinct primary stat, starting attributes (50 total), and permanent class perks.",
+   "tag": "pair:HelpPage:summary"
+  },
+  {
+   "s": "Attribute Upgrade Cost: Starts at 20 Gold and increases by +5 Gold per point (20, 25, 30...) up to 50 points, then scales smoothly. Every level-up also grants +2 Primary Stat and +1 to all other stats automatically!",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Primary Stat (STR, DEX, or INT by class) determines base weapon damage: Min = Primary × 1.4 + WeaponMin, Max = Primary × 2.2 + WeaponMax.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Dexterity (DEX): Determines turn initiative, Critical Hit chance (up to 50% base, ×1.75 crit damage), and Evasion (up to 30% base + class/skill bonuses).",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Constitution (CON): Max HP = CON × 25 × (1 + Level × 0.1) × class, beast, clan, and Arcane Shield multipliers.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Intelligence (INT) — Opening Arcane Strike: At the start of every round, whichever fighter has higher Intelligence deals unblockable magic damage equal to |INT_A − INT_B|!",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Armor & Luck (LCK): Armor mitigates physical damage up to 60%. Luck boosts item drop rate and high-rarity weights in Fortuna RNG.",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Class Switch: Gender swap within your class is free. Switching classes costs 25 [GEM] (all purchased points are kept).",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "Primary Stat",
+   "tag": "pair:HelpPage:headers"
+  },
+  {
+   "s": "Base Stats (STR/DEX/CON/INT/LCK)",
+   "tag": "pair:HelpPage:headers"
+  },
+  {
+   "s": "Signature Class Perks",
+   "tag": "pair:HelpPage:headers"
+  },
+  {
+   "s": "🛡️ Blood Knight",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Strength (STR)",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "+10% Max HP, +12% Armor, +5% Lifesteal",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "🗡️ Shadow Stalker",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Dexterity (DEX)",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "+8% DEX, +7% Crit Chance, +7% Evasion, +20% Crit DMG",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "✨ Runebinder",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Intelligence (INT)",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "+15% INT, +6% Max HP, +10% Bonus XP",
+   "tag": "pair:HelpPage:rows"
+  },
+  {
+   "s": "Never neglect Intelligence even on Blood Knight or Shadow Stalker — it shields you against enemy Opening Arcane Strikes each round!",
+   "tag": "pair:HelpPage:tip"
+  },
+  {
+   "s": "Equipment & Forging",
+   "tag": "pair:HelpPage:badge"
+  },
+  {
+   "s": "Go to Forge",
+   "tag": "pair:HelpPage:routeLabel"
+  },
+  {
+   "s": "2. Fortuna RNG, 7 Rarity Tiers, 11 Mythic Sets & Forge (+10)",
+   "tag": "pair:HelpPage:title"
+  },
+  {
+   "s": "396 unique illustrated items with quality rolls (84%–132%), passive skills, and 2/4/6/8-piece Set Bonuses.",
+   "tag": "pair:HelpPage:summary"
+  },
+  {
+   "s": "Quality Roll by Source: Tavern (84%–105%), Merchant (88%–110%), Standard Dungeon (95%–120%), Mythic Dungeon (105%–132%).",
+   "tag": "pair:HelpPage:bullets"
+  },
+  {
+   "s": "8 Passive Relic Skills: Lifesteal, Thorns, Crit Damage, Evasion, Execute (bonus DMG below 35% foe HP), Gold Greed, XP Wisdom, and Arcane Shield (+% Max HP).",
+   "tag": "pair:HelpPage:bullets"
+  }
+ ]
+}

@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "s": "Feral Forest Lion",
+   "tag": "i18n:monster.feral_maneater"
+  },
+  {
+   "s": "Flame-Capped Bog Sprite",
+   "tag": "i18n:monster.flamecap_imp"
+  },
+  {
+   "s": "Fuming Forest Catoblepas",
+   "tag": "i18n:monster.fuming_catoblepas"
+  },
+  {
+   "s": "Wolf-Headed Stalker",
+   "tag": "i18n:monster.gnoll_stalker"
+  },
+  {
+   "s": "Graveyard Crypt Ghoul",
+   "tag": "i18n:monster.graveyard_ghoul"
+  },
+  {
+   "s": "Hailstorm Hala",
+   "tag": "i18n:monster.hala"
+  },
+  {
+   "s": "Highway Marauder",
+   "tag": "i18n:monster.highway_marauder"
+  },
+  {
+   "s": "Horned Mire Salamander",
+   "tag": "i18n:monster.horned_salamander"
+  },
+  {
+   "s": "Night Karakondzhul",
+   "tag": "i18n:monster.karakondzhul"
+  },
+  {
+   "s": "Night Kikimora",
+   "tag": "i18n:monster.kikimora"
+  },
+  {
+   "s": "Three-Headed Lamya",
+   "tag": "i18n:monster.lamya"
+  },
+  {
+   "s": "Millpond Vodyanoy",
+   "tag": "i18n:monster.millpond_vodyanoy"
+  },
+  {
+   "s": "Swamp Stump Imp",
+   "tag": "i18n:monster.mire_imp"
+  },
+  {
+   "s": "Nightmare Mora",
+   "tag": "i18n:monster.mora"
+  },
+  {
+   "s": "Shrieking Navi",
+   "tag": "i18n:monster.navi"
+  },
+  {
+   "s": "The Three Orisnitsi",
+   "tag": "i18n:monster.orisnitsi"
+  },
+  {
+   "s": "Plague Ogre",
+   "tag": "i18n:monster.plague_ogre"
+  },
+  {
+   "s": "One-Eyed Psoglavets",
+   "tag": "i18n:monster.psoglavets"
+  },
+  {
+   "s": "Rabid Direwolf",
+   "tag": "i18n:monster.rabid_direwolf"
+  },
+  {
+   "s": "Blood-Scarred Razorback",
+   "tag": "i18n:monster.razorback_boar"
+  },
+  {
+   "s": "Rooftop Horned Chort",
+   "tag": "i18n:monster.rooftop_chort"
+  },
+  {
+   "s": "Luring Rusalka",
+   "tag": "i18n:monster.rusalka"
+  },
+  {
+   "s": "Mountain Samodiva",
+   "tag": "i18n:monster.samodiva"
+  },
+  {
+   "s": "Shadow Talasam",
+   "tag": "i18n:monster.talasam"
+  },
+  {
+   "s": "Twin-Headed Cave Serpent",
+   "tag": "i18n:monster.twinhead_serpent"
+  },
+  {
+   "s": "Blood-Swollen Upir",
+   "tag": "i18n:monster.upir"
+  },
+  {
+   "s": "Eclipse Varkolak",
+   "tag": "i18n:monster.varkolak"
+  },
+  {
+   "s": "Giant Venomous Tarantula",
+   "tag": "i18n:monster.venom_cave_spider"
+  },
+  {
+   "s": "Vodnik (Water Bull)",
+   "tag": "i18n:monster.vodnik"
+  },
+  {
+   "s": "Whirlpool Yuda",
+   "tag": "i18n:monster.yuda"
+  },
+  {
+   "s": "Golden-Winged Zmey",
+   "tag": "i18n:monster.zmey"
+  },
+  {
+   "s": "Abyssal Sky-Wyrm",
+   "tag": "i18n:mount.abyssal_skywyrm"
+  },
+  {
+   "s": "Armored Warhorse",
+   "tag": "i18n:mount.armored_warhorse"
+  },
+  {
+   "s": "Astral Seraph Lion",
+   "tag": "i18n:mount.astral_seraph"
+  },
+  {
+   "s": "Crawler",
+   "tag": "i18n:mount.cat.crawler"
+  },
+  {
+   "s": "Flying Mythic",
+   "tag": "i18n:mount.cat.flying"
+  },
+  {
+   "s": "Horse",
+   "tag": "i18n:mount.cat.horse"
+  },
+  {
+   "s": "Jade Sovereign Dragon",
+   "tag": "i18n:mount.celestial_sovereign_dragon"
+  },
+  {
+   "s": "Three-Headed Nightmare",
+   "tag": "i18n:mount.crimson_nightmare"
+  },
+  {
+   "s": "An apex mythic sky-wyrm dragon of unmatched speed and terror.",
+   "tag": "i18n:mount.desc.abyssal_skywyrm"
+  },
+  {
+   "s": "A heavy iron-barded warhorse that charges through any terrain.",
+   "tag": "i18n:mount.desc.armored_warhorse"
+  },
+  {
+   "s": "A four-winged celestial astral lion soaring above the peaks at starlight speed (-70% travel time).",
+   "tag": "i18n:mount.desc.astral_seraph"
+  },
+  {
+   "s": "The ultimate Jade Sovereign Dragon of Vaelorath — unmatched imperial prestige and -80% travel time!",
+   "tag": "i18n:mount.desc.celestial_sovereign_dragon"
+  },
+  {
+   "s": "A three-headed infernal armored warhorse with blazing hooves, slashing travel time by -70%.",
+   "tag": "i18n:mount.desc.crimson_nightmare"
+  },
+  {
+   "s": "A fierce winged griffin soaring high above treacherous roads.",
+   "tag": "i18n:mount.desc.dread_griffin"
+  },
+  {
+   "s": "A giant obsidian-shelled crawler that scuttles across wastes at blinding speed.",
+   "tag": "i18n:mount.desc.dune_skitterer"
+  },
+  {
+   "s": "A sturdy riding horse for your earliest adventures across the realm.",
+   "tag": "i18n:mount.desc.field_pony"
+  },
+  {
+   "s": "An ancient crystal-armored abyssal leviathan phasing through dark rifts at -70% travel time.",
+   "tag": "i18n:mount.desc.void_leviathan"
+  },
+  {
+   "s": "Dread Griffin",
+   "tag": "i18n:mount.dread_griffin"
+  },
+  {
+   "s": "Dune Skitterer",
+   "tag": "i18n:mount.dune_skitterer"
+  },
+  {
+   "s": "Field Pony",
+   "tag": "i18n:mount.field_pony"
+  },
+  {
+   "s": "Void Leviathan",
+   "tag": "i18n:mount.void_leviathan"
+  },
+  {
+   "s": "Active Mount",
+   "tag": "i18n:mounts.activeMount"
+  },
+  {
+   "s": "No mount equipped",
+   "tag": "i18n:mounts.noneEquipped"
+  },
+  {
+   "s": "Unlock horses, crawlers, and flying mythic creatures to slash quest & mission travel time.",
+   "tag": "i18n:mounts.subtitle"
+  },
+  {
+   "s": "Stables — Riding Mounts",
+   "tag": "i18n:mounts.title"
+  },
+  {
+   "s": "Admin",
+   "tag": "i18n:nav.admin"
+  },
+  {
+   "s": "Breeding Pits",
+   "tag": "i18n:nav.breeding"
+  },
+  {
+   "s": "Help",
+   "tag": "i18n:nav.help"
+  },
+  {
+   "s": "Map",
+   "tag": "i18n:nav.map"
+  },
+  {
+   "s": "Merchant",
+   "tag": "i18n:nav.merchant"
+  },
+  {
+   "s": "Vault Shop",
+   "tag": "i18n:nav.shop"
+  },
+  {
+   "s": "Mines",
+   "tag": "i18n:nav.work"
+  },
+  {
+   "s": "Blood of the First Dead (+20% All Stats)",
+   "tag": "i18n:potion.blood_of_ancients"
+  },
+  {
+   "s": "Tincture of the Iron Pulse (+10% Constitution)",
+   "tag": "i18n:potion.con_elixir"
+  },
+  {
+   "s": "Tincture of the Ashen Shade (+10% Dexterity)",
+   "tag": "i18n:potion.dex_elixir"
+  },
+  {
+   "s": "Moonturn Stone",
+   "tag": "i18n:potion.gender_shift_stone"
+  },
+  {
+   "s": "Flips selected beast gender (if not gestating or on auction).",
+   "tag": "i18n:potion.gender_shift_stoneDesc"
+  },
+  {
+   "s": "Tincture of the Silent Rune (+10% Intelligence)",
+   "tag": "i18n:potion.int_elixir"
+  },
+  {
+   "s": "Tincture of the Bloody Wager (+10% Luck)",
+   "tag": "i18n:potion.luck_elixir"
+  },
+  {
+   "s": "Pure-Blood Sigil",
+   "tag": "i18n:potion.purity_catalyst"
+  },
+  {
+   "s": "Next breeding guarantees the max bonus (+10 Essence above parents' average).",
+   "tag": "i18n:potion.purity_catalystDesc"
+  },
+  {
+   "s": "Tincture of the Grave Titan (+10% Strength)",
+   "tag": "i18n:potion.str_elixir"
+  },
+  {
+   "s": "Blood Echo",
+   "tag": "i18n:potion.twin_elixir"
+  },
+  {
+   "s": "Next birth yields 2 sibling beasts.",
+   "tag": "i18n:potion.twin_elixirDesc"
+  },
+  {
+   "s": "Copy Invite Link",
+   "tag": "i18n:ref.copyLink"
+  },
+  {
+   "s": "Copy link:",
+   "tag": "i18n:ref.copyPrompt"
+  },
+  {
+   "s": "Abyssal Tide Set",
+   "tag": "i18n:set.abyssal_tide"
+  },
+  {
+   "s": "Crimson Bloodlord Set",
+   "tag": "i18n:set.bloodlord"
+  },
+  {
+   "s": "Arcane Dragon Set",
+   "tag": "i18n:set.draconic_arcane"
+  },
+  {
+   "s": "Glacial Frostborn Set",
+   "tag": "i18n:set.glacial_frost"
+  },
+  {
+   "s": "Infernal Magma Set",
+   "tag": "i18n:set.infernal_magma"
+  },
+  {
+   "s": "Nightshade Set",
+   "tag": "i18n:set.nightshade"
+  },
+  {
+   "s": "Obsidian Shadow Set",
+   "tag": "i18n:set.obsidian_shadow"
+  },
+  {
+   "s": "Radiant Seraph Set",
+   "tag": "i18n:set.radiant_solar"
+  },
+  {
+   "s": "Runekeeper Set",
+   "tag": "i18n:set.runekeeper"
+  },
+  {
+   "s": "Necro Soulreaper Set",
+   "tag": "i18n:set.soulreaper"
+  },
+  {
+   "s": "Stormcaller Tempest Set",
+   "tag": "i18n:set.stormcaller"
+  },
+  {
+   "s": "Titanborn Set",
+   "tag": "i18n:set.titanborn"
+  },
+  {
+   "s": "Venom Serpent Set",
+   "tag": "i18n:set.venom_serpent"
+  },
+  {
+   "s": "Verdant Briar Set",
+   "tag": "i18n:set.verdant_briar"
+  },
+  {
+   "s": "Void Chaos Set",
+   "tag": "i18n:set.void_chaos"
+  },
+  {
+   "s": "Ready · View result",
+   "tag": "i18n:shell.actionReady"
+  },
+  {
+   "s": "Quick Actions",
+   "tag": "i18n:shell.actions"
+  },
+  {
+   "s": "Tavern quest",
+   "tag": "i18n:shell.activeQuest"
+  },
+  {
+   "s": "Gold Mine shift",
+   "tag": "i18n:shell.activeWork"
+  },
+  {
+   "s": "Adventure Points: {cur} / {max} · +1 in {next} · 100% in {full} (every {min}m)",
+   "tag": "i18n:shell.apTip"
+  },
+  {
+   "s": "Adventure Points: {cur} / {max} (Full · +1 every {min}m)",
+   "tag": "i18n:shell.apTipFull"
+  },
+  {
+   "s": "Report Bug",
+   "tag": "i18n:shell.bug"
+  },
+  {
+   "s": "Check",
+   "tag": "i18n:shell.check"
+  },
+  {
+   "s": "Daily Reward",
+   "tag": "i18n:shell.daily"
+  },
+  {
+   "s": "{name} defeated you in the Arena.",
+   "tag": "i18n:shell.defenseLoss"
+  },
+  {
+   "s": "You defended against {name}!",
+   "tag": "i18n:shell.defenseWin"
+  },
+  {
+   "s": "Email verified successfully!",
+   "tag": "i18n:shell.emailVerifiedOk"
+  },
+  {
+   "s": "Gems: {n}",
+   "tag": "i18n:shell.gemsTip"
+  },
+  {
+   "s": "Xmas Mutant Gnomes event is active!",
+   "tag": "i18n:shell.gnomeActive"
+  },
+  {
+   "s": "Gold: {n}",
+   "tag": "i18n:shell.goldTip"
+  },
+  {
+   "s": "Google sign-in failed.",
+   "tag": "i18n:shell.googleAuthFailed"
+  },
+  {
+   "s": "Guest account · {time} left",
+   "tag": "i18n:shell.guestBanner"
+  },
+  {
+   "s": "Invite Friend",
+   "tag": "i18n:shell.invite"
+  }
+ ]
+}

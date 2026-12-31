@@ -1,0 +1,404 @@
+{
+ "items": [
+  {
+   "s": "Diamond Conversion Funnel (Last 30d)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Top-Up Opens",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Bundle Clicks",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Frames Bought",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Active (No end date · Mount Ildorn marker is live on the World Map)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Disabled by default. Pick dates from the calendar or enable manually.",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "World Boss: Dragon",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Pick start and end dates from calendar (starts 03:00 Sofia)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Recalculates current dragon HP using live formulas while preserving remaining HP %",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "⚖️ Recalc Stage",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "❄️ Winter Event — Winter Siege (Catapult)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Active (No end date)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Disabled by default. Pick dates from the calendar (From – To) or start immediately.",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "free snowballs/day (+2 from quests)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": " · Top 10 rewards distributed",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Pick start and end dates from calendar (starts 03:00 Sofia, ends 23:59 Sofia)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "1.5× (Weekend Boost)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "2× (Holiday Boost)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "▶ Start Now",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "🔄 New Season",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Resets your daily snowballs for testing",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "⚡ Reset My Throws",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Winter Siege Calendar",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "🗓️ Schedule NEW Winter Siege Season for these dates",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "The Invasion of the Xmas Mutant Gnomes (20d · PvZ)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Inactive — schedule for January with the calendar!",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "New Season",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Reset My Runs",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Xmas Mutant Gnomes Calendar (20d)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "🗓️ Schedule NEW 20-day season for these dates",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Christmas Gift Hunt (Dec 24 – Jan 1)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "3 hidden gifts/day on 3 distinct pages (unique per player), 0 Diamonds, 1st to 9 unlocks Server-Wide Grand Gift.",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "FORCE ACTIVE (Test)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "DISABLED (Auto-start OFF)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "✅ Auto Dec 24 (Default)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "⛔ Disable Auto-Start",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "🎄 Force Active NOW (Test)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Reset Season / Test",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Event is inactive today — click \"🎄 Force Active NOW (Test)\" first, then click here again.",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Your account must have defeated the Dungeon Gatekeeper to see hidden gifts.",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Test: Reveal My 3 Hidden Spots",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Grand Gift unlocked by:",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Your 3 hidden gifts today (click \"Go\" to test):",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "✨ Space for upcoming world events",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Future special events will appear here (e.g., Double XP weekends, Boss Hunts, Clan Tournaments, and seasonal events).",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Bug Reports",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "No bug reports in this filter.",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Inspect player profile",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Delete report",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Admin note...",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "📬 Send Royal Mail (In-Game Message)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Send a realm announcement to all players or a direct message to a specific player.",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "📢 All Players",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "👤 Specific Player",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "-- Select recipient player --",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Message title (e.g., 👑 News from Vaelorath)...",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Message body...",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "✉️ Send Real Email (Brevo SMTP)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Sends a branded Vaelorath email directly to a player inbox (or all verified players). Replies go to support@vaelorath.com.",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "📢 All Verified",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Email subject...",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Bulgarian body (optional)...",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "English body (optional)...",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "🧪 Test \"3 days\" to me",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "🧪 Test \"10+ days\" to me",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "🩸 Test \"30+ days\" to me",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "🔍 Preview Recipients (3d / 10d / 30d)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Send a real email to ALL verified players?",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Send Real Email",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "No players currently qualify for the 3-day or 10-day re-engagement email.",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "🔥 Blood Diamond Promo Discount (%)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "No active promo (0%)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Enable Promo",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "✕ Stop Promo (1-click)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Maintenance mode (pause payments):",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "\"We are currently performing maintenance. Payments will be back shortly.\"",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "🟢 Payments Active",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Name, email, UID or IP...",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Transfer custom Gold, Diamonds, or Shards",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Transfer Currency",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Enter amount (e.g. 5000 or -1000)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Enter amount (e.g. 50 or -10)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Enter amount (optional)",
+   "tag": "extra:AdminDashboard"
+  },
+  {
+   "s": "Official Merchant of Record: ",
+   "tag": "extra:LegalPages"
+  },
+  {
+   "s": "Tebex Privacy",
+   "tag": "extra:LegalPages"
+  },
+  {
+   "s": "By registering, signing in, or accessing ",
+   "tag": "extra:LegalPages"
+  },
+  {
+   "s": ", you confirm that you are at least",
+   "tag": "extra:LegalPages"
+  },
+  {
+   "s": " (or have legal parental/guardian consent) and unconditionally agree to these Terms of Service, our",
+   "tag": "extra:LegalPages"
+  },
+  {
+   "s": ", and our",
+   "tag": "extra:LegalPages"
+  },
+  {
+   "s": "1. Limited Revocable License — No Ownership of Virtual Goods",
+   "tag": "extra:LegalPages"
+  },
+  {
+   "s": "All accounts, characters, Blood Diamonds (Gems), Gold, items, VIP memberships, war beasts, mounts, and skins are provided strictly under a ",
+   "tag": "extra:LegalPages"
+  },
+  {
+   "s": "limited, personal, non-transferable, and revocable license",
+   "tag": "extra:LegalPages"
+  },
+  {
+   "s": " to use within Vaelorath. Virtual items hold zero real-world monetary value and cannot be sold, traded for fiat currency, or transferred outside the game.",
+   "tag": "extra:LegalPages"
+  },
+  {
+   "s": "2. Broad Operator Rights (Moderation, Resets, Bans & Account Deletion)",
+   "tag": "extra:LegalPages"
+  },
+  {
+   "s": "The Operator of Vaelorath reserves the full right, ",
+   "tag": "extra:LegalPages"
+  },
+  {
+   "s": "at any time, at its sole discretion, and with or without prior notice",
+   "tag": "extra:LegalPages"
+  },
+  {
+   "s": "modify, rebalance, nerf, restrict, or remove any game formulas, items, beasts, prices, rewards, skins, or virtual balances;",
+   "tag": "extra:LegalPages"
+  },
+  {
+   "s": "perform partial or full ",
+   "tag": "extra:LegalPages"
+  },
+  {
+   "s": " of seasons, leaderboards, economies, or entire servers, or suspend/discontinue the service temporarily or permanently;",
+   "tag": "extra:LegalPages"
+  },
+  {
+   "s": "permanently ban, or permanently delete any user account",
+   "tag": "extra:LegalPages"
+  }
+ ]
+}
