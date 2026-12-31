@@ -20,7 +20,8 @@ https://raw.githubusercontent.com/LinLei0102/vaelorath-zh/main/vaelorath-zh.user
 
 - **界面全量简体中文**：落地页、登录页、隐私/条款/退款/数据删除等法律页、SEO 对比页，以及游戏内主界面、战兽（繁育/淬炼/拍卖/配种市场/飞升）、地下城、竞技场、氏族、世界地图与巨龙风暴、战令、邮件、活动等面板的静态文案。
 - **游戏自带 i18n 全覆盖**：bundle 内 `wc={bg:{...},en:{...}}` 全部 1830 条英文文案 + `*Bg/*En` 双语字段 + 三元语言分支 + 纯英文字面量 + 静态 SEO 页，合并去重后共 **3338 条**词条（3166 条精确匹配 + 172 条占位符模板），覆盖 3510 个测试场景。
-- **动态文本**：支持 `{name}` / `${...}` 占位符模板、数字与单位规则（`{n}d` → `{n} 天`）、` · ` 复合短语切分，以及 React 多文本节点整段合译。
+- **动态文本**：支持 `{name}` / `${...}` 占位符模板（占位符捕获到的首领名/变异名会自动再译）、数字与单位规则（`{n}d` → `{n} 天`、`hit for 23` → 造成 23 点伤害）、` · ` 复合短语切分、React 多文本节点整段合译。
+- **组合式文本**：装备名 `[稀有度] + 词缀 + 基础名`（如 `Rare Blackened Sapphire Silver Ring` → 稀有·熏黑蓝宝石银戒）、冒险任务标题 `动词 + 怪物 + 地点`、多句拼接的装备描述、被图标 token 切分的帮助段落（`[GEM]`/`[SHARD]`/emoji）均可翻译。
 - **React 安全**：只改文本节点 `nodeValue` / 标题，不重建节点，不破坏合成事件；`MutationObserver` 同步补翻新渲染内容。
 - **中英一键切换**：默认中文；切到 English 时用记录的原文**逐字还原**为原版文案，方便对照。
 - **用户数据保护**：玩家自建的英雄名、氏族名、战兽昵称不进入词典，原样保留。
@@ -63,7 +64,7 @@ __vaelorathZH.setLang('zh')   // 切到中文
 ## 仓库结构
 
 ```text
-vaelorath-zh.user.js      成品单文件脚本（内联 3338 条词典 + 引擎）
+vaelorath-zh.user.js      成品单文件脚本（内联 3356 条词典 + 引擎）
 VERSION                   版本号（与 @version、引擎 VERSION 同步）
 glossary.md               唯一权威术语表
 TRANSLATION_RULES.md      翻译与校验规范
@@ -76,7 +77,7 @@ src/i18n_en.json          从 bundle wc={...} 抽出的 1830 条英文 i18n
 src/i18n_bg.json          对应的保加利亚语侧（键一致性校验用）
 dict/in/chunk_01..39.json 分片输入（约 3347 条候选串 + 来源 tag）
 dict/out/chunk_01..39.json 分片译文（{英文: 中文}）
-dict/zh.json              合并后的词典（3338 条）
+dict/zh.json              合并后的词典（3356 条）
 tools/mirror.mjs          Playwright 抓入口页与响应
 tools/fetch_chunks.mjs    BFS 抓全量 chunk 与静态资源
 tools/extract_*.mjs/.py   i18n / 双语字段 / 三元 / 字面量 / 法律页 / SEO 页提取
@@ -85,6 +86,7 @@ tools/validate_chunks.mjs 译文校验（占位符/西里尔/残留拉丁/缺键
 tools/build_userscript.mjs 合并词典并内联进引擎，产出成品脚本
 tools/verify_public.mjs   真浏览器注入脚本，扫描 9 个公开路由残英并截图
 tests/dom_test.mjs        合成 DOM 全量测试（精确/模板/拆分/往返）
+tests/test_dom_feedback.mjs 真实 DOM 反馈回归（占位符递归/图标片段/组合名/规则/meta）
 report/                   验收报告（acceptance.md）+ 公开页验证截图与 report.json
 build/                    提取与测试元数据（build_meta.json、dom_test_report.json 等）
 ```

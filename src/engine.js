@@ -3,8 +3,8 @@
 (function () {
   'use strict';
 
-  var W = typeof unsafeWindow !== 'undefined' ? unsafeWindow : window;
-  if (W.__vaelorathZH && W.__vaelorathZH.__engine) return;
+  var PAGE = typeof unsafeWindow !== 'undefined' ? unsafeWindow : window;
+  if (PAGE.__vaelorathZH && PAGE.__vaelorathZH.__engine) return;
 
   var VERSION = '__VZH_VERSION__';
   var LANG_KEY = 'vaelorath_zh_lang';
@@ -14,14 +14,14 @@
   function readLang() {
     try {
       var v = (typeof GM_getValue === 'function') ? GM_getValue(LANG_KEY, null) : null;
-      if (v !== 'en' && v !== 'zh') v = W.localStorage ? W.localStorage.getItem(LANG_KEY) : null;
+      if (v !== 'en' && v !== 'zh') v = PAGE.localStorage ? PAGE.localStorage.getItem(LANG_KEY) : null;
       return v === 'en' ? 'en' : 'zh';
     } catch (e) { return 'zh'; }
   }
   function writeLang(v) {
     v = v === 'en' ? 'en' : 'zh';
     try { if (typeof GM_setValue === 'function') GM_setValue(LANG_KEY, v); } catch (e) {}
-    try { if (W.localStorage) W.localStorage.setItem(LANG_KEY, v); } catch (e) {}
+    try { if (PAGE.localStorage) PAGE.localStorage.setItem(LANG_KEY, v); } catch (e) {}
     LANG = v;
   }
   var LANG = readLang();
@@ -70,9 +70,8 @@
       out += zh.slice(j, mm.index).replace(/\$/g, '$$$$');
       var t = mm[0];
       var hit = null;
-      if (t.charAt(0) === '{') {
-        for (var k = 0; k < names.length; k++) if (names[k].key === t) { hit = names[k]; break; }
-      }
+      // 占位符统一按原文 token 查找（{name} 与 ${...} 都走这里；修复 ${...} 未被替换导致输出字面量的问题）
+      for (var k = 0; k < names.length; k++) if (names[k].key === t) { hit = names[k]; break; }
       if (hit) out += '\u0000' + names.indexOf(hit) + '\u0000';
       else out += t.replace(/\$/g, '$$$$');
       j = mm.index + t.length;
@@ -107,6 +106,71 @@
   }
   buildDict(RAW);
 
+  // ---------- Tn 图标切分片段词典 ----------
+  // 游戏用 Tn 组件按 🪙/💎/🔮/[GOLD]/[GEM]/[SHARD] 把整段文案切成多个文本节点 + 图标元素。
+  // 对含这些 token 的词条，按 token 对齐把译文切成同构片段，片段文本节点可直接命中。
+  var TnRx = /(🪙|💎|🔮|\[GOLD\]|\[GEM\]|\[SHARD\])/g;
+  var TnZh = { '🪙': '🪙', '💎': '💎', '🔮': '🔮', '[GOLD]': '金币', '[GEM]': '血钻', '[SHARD]': '奥术碎片' };
+  var FRAG = Object.create(null);
+  var FRAG_COUNT = 0;
+  (function buildFrag() {
+    var keys = Object.keys(RAW), i;
+    for (i = 0; i < keys.length; i++) {
+      var en = keys[i], zh = RAW[keys[i]];
+      if (!en || !zh || typeof zh !== 'string') continue;
+      TnRx.lastIndex = 0;
+      if (!TnRx.test(en)) continue;
+      var enSegs = en.split(TnRx);
+      var toks = [], mm;
+      TnRx.lastIndex = 0;
+      while ((mm = TnRx.exec(en))) toks.push(mm[1]);
+      var zhSegs = [], cur = 0, ok = true;
+      for (var k = 0; k < toks.length; k++) {
+        var rep = TnZh[toks[k]] || toks[k];
+        var pos = zh.indexOf(rep, cur);
+        if (pos < 0) { ok = false; break; }
+        zhSegs.push(zh.slice(cur, pos));
+        cur = pos + rep.length;
+      }
+      if (!ok) continue;
+      zhSegs.push(zh.slice(cur));
+      for (var g = 0; g < zhSegs.length; g++) {
+        var es = norm(enSegs[g * 2]);
+        if (es.length < 4 || !/[A-Za-z]{2,}/.test(es)) continue;
+        var zs = zhSegs[g].replace(/^\s+|\s+$/g, '');
+        if (!zs) continue;
+        if (FRAG[es] == null) { FRAG[es] = zs; FRAG_COUNT++; }
+      }
+    }
+  })();
+
+  // 任务地点短语（译文中已收录的 "in/at/inside ..." 地点后缀），按长度降序供任务标题规则匹配
+  var BIOMES = [];
+  (function () {
+    var rePre = /^(near|in|at|inside|beneath|around|behind|on|by|among|within|under|from|across|along|through|into|outside|over|above|during|deep) /;
+    for (var k in DICT) {
+      if (k.length < 48 && rePre.test(k) && DICT[k]) BIOMES.push(k);
+    }
+    BIOMES.sort(function (a, b) { return b.length - a.length; });
+  })();
+
+  // 装备名 = [稀有度] 词缀 基础名（词缀池 zy 38 个），基础名本身是词典条目
+  var RARITY = { Common: '普通', Uncommon: '精良', Rare: '稀有', Epic: '史诗', Ancient: '远古', Mythic: '神话', Legendary: '传说' };
+  var ITEM_PREFIX = {
+    Worn: '磨损', Rusty: '锈蚀', Iron: '铁制', Tempered: '淬火', Blackened: '熏黑', Crimson: '猩红', Shadow: '暗影',
+    Runed: '符文', Obsidian: '黑曜石', Dread: '恐惧', Vicious: '凶戾', Gilded: '镀金', Cursed: '诅咒', Sanguine: '鲜血',
+    Frostforged: '霜铸', Ashen: '灰烬', Nether: '虚空', Merciless: '无情', Hallowed: '神圣', Abyssal: '深渊',
+    Ancient: '远古', Blighted: '枯萎', Wraithbone: '魂骨', Solar: '烈日', Infernal: '炼狱', Stormforged: '风暴铸就',
+    Valkyrie: '女武神', Dire: '凶暴', Spectral: '幽魂', Phantom: '幻影', Executioner: '刽子手', Marauder: '掠夺者',
+    Warden: '守望者', Vanguard: '先锋', Sentinel: '哨兵', Berserker: '狂战士', Archon: '执政', Sovereign: '君主'
+  };
+  // 冒险任务标题 = 动词 怪物名 地点短语（动词池 kx 20 个）
+  var QUEST_VERB = {
+    Hunt: '追猎', Purge: '清剿', Ambush: '伏击', Track: '追踪', Slay: '斩杀', Cleanse: '净化', Investigate: '调查',
+    Destroy: '摧毁', Banish: '驱逐', Raid: '突袭', Exterminate: '剿灭', Intercept: '拦截', Crush: '碾碎', Break: '破除',
+    Silence: '平息', Scout: '侦察', Shatter: '击碎', 'Defend against': '抵御', Corner: '围困', Eradicate: '根除'
+  };
+
   // ---------- 数字/动态规则（词典之外，处理运行时拼出来的文本） ----------
   var NUM = '([0-9][0-9.,]*[kmbKMB]?)';
   var RULES = [
@@ -115,7 +179,16 @@
     [new RegExp('^\\+' + NUM + ' Newborn GP Bonus · Clan Affix$'), function (m, a) { return '新生后代 GP 加成 +' + a + ' · 氏族词缀'; }],
     [new RegExp('^\\+' + NUM + '% Forge Success Rate$'), function (m, a) { return '锻造成功率 +' + a + '%'; }],
     [new RegExp('^\\+' + NUM + ' Max Adventure Points$'), function (m, a) { return '最大冒险点数 +' + a; }],
-    [/^Lv\.?\s*(\d+)$/, function (m, a) { return 'Lv.' + a; }]
+    [/^Lv\.?\s*(\d+)$/, function (m, a) { return 'Lv.' + a; }],
+    [/^hit for (\d+)$/, function (m, a) { return '造成 ' + a + ' 点伤害'; }],
+    [/^Base: (\d+) · Gear: \+(\d+)$/, function (m, a, b) { return '基础：' + a + ' · 装备：+' + b; }],
+    [/^-(\d+) \(headwind\)$/, function (m, a) { return '-' + a + '（逆风）'; }],
+    [/^Arcane Strike (\d+)$/, function (m, a) { return '奥术打击 ' + a; }],
+    [/^(.+?) \(([+-]?\d+%) time\)$/, function (m, a, b) { return trSub(a) + '（时间 ' + b + '）'; }],
+    [/^Forging succeeded! Item is now \+(\d+)!$/, function (m, a) { return '锻造成功！物品已强化至 +' + a + '！'; }],
+    [/^(Common|Uncommon|Rare|Epic|Ancient|Mythic):? (\d+%)$/, function (m, a, b) { return (RARITY[a] || a) + '：' + b; }],
+    [/^\+(\d+) Gold \+ (\d+) Arcane Shards$/, function (m, a, b) { return '+' + a + ' 金币 + ' + b + ' 奥术碎片'; }],
+    [/^VIP \+ BP$/, function () { return 'VIP 与战令'; }]
   ];
 
   // 复合分隔符：整段翻译失败时按分隔符切分
@@ -125,7 +198,18 @@
     if (DICT[n] != null) return DICT[n];
     return null;
   }
-  function lookupTpl(n) {
+  function lookupFrag(n) {
+    if (FRAG[n] != null) return FRAG[n];
+    return null;
+  }
+  function trSub(s, depth) {
+    var n2 = norm(s);
+    if (!n2 || !/[A-Za-z]/.test(n2)) return s;
+    var r = trCore(n2, (depth || 0) + 1);
+    return r != null ? r : s;
+  }
+  function lookupTpl(n, depth) {
+    depth = depth || 0;
     for (var i = 0; i < TPL.length; i++) {
       var t = TPL[i];
       var m = t.re.exec(n);
@@ -133,7 +217,17 @@
       var out = '';
       for (var k = 0; k < t.parts.length; k++) {
         if (k % 2 === 0) out += t.parts[k];
-        else out += m[parseInt(t.parts[k], 10) + 1];
+        else {
+          var gv = m[parseInt(t.parts[k], 10) + 1];
+          // 模板字面量在占位符边界会被 norm 去掉空格，捕获组常带首尾空白；统一裁掉避免中文里出现双空格
+          gv = gv.replace(/^\s+|\s+$/g, '');
+          // 占位符里捕获的动态名称（如 {boss}、{lord}）若本身在词典里，递归翻译
+          if (gv && depth < 2 && /[A-Za-z]{2}/.test(gv)) {
+            var gzh = trCore(norm(gv), depth + 1);
+            if (gzh != null) gv = gzh;
+          }
+          out += gv;
+        }
       }
       return out;
     }
@@ -146,6 +240,107 @@
     }
     return null;
   }
+  // 装备名组合：稀有度? + 词缀 + 基础名
+  function lookupItem(n, depth) {
+    var rar = null, rest = n, r;
+    for (r in RARITY) {
+      if (n.indexOf(r + ' ') === 0) { rar = RARITY[r]; rest = n.slice(r.length + 1); break; }
+    }
+    for (var p in ITEM_PREFIX) {
+      if (rest.indexOf(p + ' ') !== 0) continue;
+      var variant = rest.slice(p.length + 1);
+      var vzh = lookupExact(variant);
+      if (vzh == null) vzh = lookupTpl(variant, (depth || 0) + 1);
+      if (vzh == null) continue;
+      return (rar ? rar + '·' : '') + ITEM_PREFIX[p] + vzh;
+    }
+    if (rar) {
+      var v2 = lookupExact(rest);
+      if (v2 != null) return rar + '·' + v2;
+    }
+    return null;
+  }
+  // 冒险任务标题组合：动词 + 怪物名 + 地点短语
+  function lookupQuest(n, depth) {
+    for (var v in QUEST_VERB) {
+      if (n.indexOf(v + ' ') !== 0) continue;
+      var rest = n.slice(v.length + 1);
+      for (var b = 0; b < BIOMES.length; b++) {
+        var bk = BIOMES[b];
+        if (rest.length <= bk.length + 1) continue;
+        if (rest.slice(-(bk.length + 1)) !== ' ' + bk) continue;
+        var mon = rest.slice(0, -(bk.length + 1));
+        var mzh = lookupExact(mon);
+        if (mzh == null) mzh = lookupTpl(mon, (depth || 0) + 1);
+        if (mzh == null) continue;
+        return DICT[bk] + '，' + QUEST_VERB[v] + '「' + mzh + '」';
+      }
+    }
+    return null;
+  }
+  // 多句拼接（如装备描述 = 词条描述 + 部位描述）：每句都能译才采用
+  function lookupSentences(n, depth) {
+    if (n.indexOf('. ') < 0) return null;
+    var pieces = n.split('. ');
+    var outs = [];
+    for (var i = 0; i < pieces.length; i++) {
+      var last = i === pieces.length - 1;
+      var key = last ? pieces[i] : pieces[i] + '.';
+      var zh = lookupExact(key);
+      if (zh == null) zh = lookupTpl(key, (depth || 0) + 1);
+      if (zh == null && last) zh = lookupExact(pieces[i]);
+      if (zh == null) return null;
+      outs.push(zh);
+    }
+    return outs.join('');
+  }
+
+  function trCore(coreN, depth) {
+    depth = depth || 0;
+    if (!coreN) return null;
+    var out = lookupExact(coreN);
+    if (out != null) return out;
+    out = lookupTpl(coreN, depth);
+    if (out != null) return out;
+    out = lookupRules(coreN);
+    if (out != null) return out;
+    out = lookupFrag(coreN);
+    if (out != null) return out;
+    if (depth < 2) {
+      out = lookupItem(coreN, depth);
+      if (out != null) return out;
+      out = lookupQuest(coreN, depth);
+      if (out != null) return out;
+      out = lookupSentences(coreN, depth);
+      if (out != null) return out;
+      // 前导分隔符（如 "· Jackpot"）
+      var leadSep = /^([·•]\s+)/.exec(coreN);
+      if (leadSep) {
+        out = trCore(coreN.slice(leadSep[1].length), depth + 1);
+        if (out != null) return leadSep[1] + out;
+      }
+    }
+    // 复合切分：按分隔符逐段翻译，全部段可译（或为纯数字/符号）才采用
+    for (var s = 0; s < SEPS.length; s++) {
+      var sep = SEPS[s];
+      if (coreN.indexOf(sep) === -1) continue;
+      var parts = coreN.split(sep);
+      var ok = true, outs = [];
+      for (var p = 0; p < parts.length; p++) {
+        var seg = parts[p];
+        if (!/[A-Za-z]/.test(seg)) { outs.push(seg); continue; }
+        if (/^[A-Za-z0-9.]+$/.test(seg) && !DICT[seg]) { ok = false; break; } // 单个英文词（多为专名/单位）无法确认，放弃
+        var o = lookupExact(seg);
+        if (o == null) o = lookupTpl(seg, depth + 1);
+        if (o == null) o = lookupRules(seg);
+        if (o == null) o = lookupFrag(seg);
+        if (o == null) { ok = false; break; }
+        outs.push(o);
+      }
+      if (ok) { out = outs.join(sep); break; }
+    }
+    return out;
+  }
 
   // 核心翻译：输入展示文本，输出中文（未命中返回原样）
   function tr(text) {
@@ -156,36 +351,21 @@
     var core = text.slice(lead.length, text.length - trail.length);
     // 统一内部空白（保留首尾）
     var coreN = norm(core);
-    var out = lookupExact(coreN);
-    if (out == null) out = lookupTpl(coreN);
-    if (out == null) out = lookupRules(coreN);
-    if (out == null) {
-      // 复合切分：按分隔符逐段翻译，全部段可译（或为纯数字/符号）才采用
-      for (var s = 0; s < SEPS.length; s++) {
-        var sep = SEPS[s];
-        if (coreN.indexOf(sep) === -1) continue;
-        var parts = coreN.split(sep);
-        var ok = true, outs = [];
-        for (var p = 0; p < parts.length; p++) {
-          var seg = parts[p];
-          if (!/[A-Za-z]/.test(seg)) { outs.push(seg); continue; }
-          if (/^[A-Za-z0-9.]+$/.test(seg) && !DICT[seg]) { ok = false; break; } // 单个英文词（多为专名/单位）无法确认，放弃
-          var o = lookupExact(seg);
-          if (o == null) o = lookupTpl(seg);
-          if (o == null) o = lookupRules(seg);
-          if (o == null) { ok = false; break; }
-          outs.push(o);
-        }
-        if (ok) { out = outs.join(sep); break; }
-      }
-    }
+    var out = trCore(coreN, 0);
     if (out == null || out === coreN) return text;
     return lead + out + trail;
   }
 
   // ---------- DOM 处理 ----------
   var SKIP_TAGS = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, TEMPLATE: 1, TEXTAREA: 1, CODE: 1, PRE: 1, CANVAS: 1, SVG: 1, MATH: 1 };
-  var ATTRS = ['placeholder', 'title', 'aria-label', 'alt'];
+  var ATTRS = ['placeholder', 'title', 'aria-label', 'alt', 'content'];
+  var META_NAMES = /^(description|keywords|og:title|og:description|og:site_name|twitter:title|twitter:description)$/;
+  function attrSkipped(el, at) {
+    if (at !== 'content') return false;
+    if (!el || el.tagName !== 'META') return true;
+    var k = (el.getAttribute('name') || el.getAttribute('property') || '').toLowerCase();
+    return !META_NAMES.test(k);
+  }
 
   var nodeRec = new WeakMap();   // textNode -> {orig, applied}
   var parentRec = new WeakMap(); // parent element -> {nodes:[], orig:[], applied:[]}
@@ -277,6 +457,7 @@
     // 属性
     for (var i = 0; i < ATTRS.length; i++) {
       var at = ATTRS[i];
+      if (attrSkipped(el, at)) continue;
       if (!el.hasAttribute || !el.hasAttribute(at)) continue;
       var v = el.getAttribute(at);
       if (!v || !hasLatin(v)) continue;
@@ -320,6 +501,27 @@
     document.title = out;
   }
 
+  function processMeta() {
+    if (LANG !== 'zh') return;
+    var list;
+    try { list = document.querySelectorAll('meta[name],meta[property]'); } catch (e) { return; }
+    for (var i = 0; i < list.length; i++) {
+      var el = list[i];
+      var at = 'content';
+      if (attrSkipped(el, at) || !el.hasAttribute(at)) continue;
+      var v = el.getAttribute(at);
+      if (!v || !hasLatin(v)) continue;
+      var rec = attrRec.get(el);
+      if (rec && rec[at] && rec[at].applied === v) continue;
+      var out = tr(v);
+      if (out === v) continue;
+      el.setAttribute(at, out);
+      if (!rec) { rec = {}; attrRec.set(el, rec); }
+      rec[at] = { orig: v, applied: out };
+      touchedAttrs.push(el);
+    }
+  }
+
   // ---------- 全量扫描 ----------
   function scanAll() {
     if (LANG !== 'zh') return;
@@ -328,7 +530,8 @@
     try {
       processRoot(document.body || document.documentElement);
       processTitle();
-    } catch (e) { if (W.console) console.warn('[VaelorathZH] scan error', e); }
+      processMeta();
+    } catch (e) { if (PAGE.console) console.warn('[VaelorathZH] scan error', e); }
     finally { applying = false; }
   }
 
@@ -409,6 +612,7 @@
           if (el && el.nodeType === 1 && !elSkipped(el)) {
             for (var q = 0; q < ATTRS.length; q++) {
               var at = ATTRS[q];
+              if (attrSkipped(el, at)) continue;
               if (!el.hasAttribute(at)) continue;
               var v = el.getAttribute(at);
               var rec = attrRec.get(el);
@@ -424,7 +628,7 @@
           }
         }
       }
-    } catch (e) { if (W.console) console.warn('[VaelorathZH] observer error', e); }
+    } catch (e) { if (PAGE.console) console.warn('[VaelorathZH] observer error', e); }
     finally { applying = false; }
     // 批量变更 → 开 1 秒快速补扫窗口
     fastUntil = Date.now() + 1000;
@@ -446,7 +650,7 @@
     observer.observe(document.documentElement, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS });
     document.addEventListener('animationend', onAnimEnd, true);
     document.addEventListener('transitionend', onAnimEnd, true);
-    W.addEventListener('load', function () { scanAll(); });
+    PAGE.addEventListener('load', function () { scanAll(); });
     document.addEventListener('visibilitychange', function () { if (!document.hidden) scanAll(); });
     setInterval(function () { if (LANG === 'zh' && !document.hidden) scanAll(); }, 1500);
   }
@@ -460,7 +664,7 @@
     else if (changed) { scanAll(); }
     updateMenu();
   }
-  function toggleLang() { setLang(LANG === 'zh' ? 'en' : 'zh'); if (W.console) console.log('[VaelorathZH] lang =', LANG); }
+  function toggleLang() { setLang(LANG === 'zh' ? 'en' : 'zh'); if (PAGE.console) console.log('[VaelorathZH] lang =', LANG); }
 
   var menuIds = [];
   function updateMenu() {
@@ -479,7 +683,7 @@
     } catch (e) {}
   }
 
-  W.addEventListener('keydown', function (e) {
+  PAGE.addEventListener('keydown', function (e) {
     if (!e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
     var k = (e.key || '').toLowerCase();
     if (k === 'l') { e.preventDefault(); toggleLang(); }
@@ -513,6 +717,6 @@
     templateCount: TPL.length,
     bootAt: document.readyState
   };
-  W.__vaelorathZH = api;
-  try { Object.defineProperty(W, '__vaelorathZH', { value: api, configurable: true }); } catch (e) {}
+  PAGE.__vaelorathZH = api;
+  try { Object.defineProperty(PAGE, '__vaelorathZH', { value: api, configurable: true }); } catch (e) {}
 })();

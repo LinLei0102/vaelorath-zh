@@ -1,8 +1,8 @@
 {
  "res": {
   "exact": {
-   "total": 3166,
-   "ok": 3166,
+   "total": 3184,
+   "ok": 3184,
    "bad": []
   },
   "tpl": {
@@ -16,8 +16,8 @@
    "bad": []
   },
   "lang": "zh",
-  "version": "1.0.0",
-  "dictSize": 3338,
+  "version": "1.0.1",
+  "dictSize": 3356,
   "tplCount": 169,
   "menu": [
    "语言：中文（点击切换到 English）",
@@ -26,14 +26,14 @@
   ]
  },
  "enCheck": {
-  "total": 3510,
-  "ok": 3510,
+  "total": 3528,
+  "ok": 3528,
   "bad": [],
   "title": "dom test"
  },
  "zhCheck": {
-  "total": 3510,
-  "ok": 3510,
+  "total": 3528,
+  "ok": 3528,
   "bad": []
  },
  "dyn": {

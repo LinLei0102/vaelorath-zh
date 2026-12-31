@@ -21,8 +21,8 @@ for (const f of outFiles) {
 fs.writeFileSync('dict/zh.json', JSON.stringify(zh, null, 0));
 const entries = Object.keys(zh).length;
 
-// inline
-const dictJson = JSON.stringify(zh);
+// inline（每个词条单独一行，避免超长单行被审核误判为混淆/压缩代码）
+const dictJson = '{\n' + Object.keys(zh).map(k => '  ' + JSON.stringify(k) + ': ' + JSON.stringify(zh[k])).join(',\n') + '\n}';
 if (!engine.includes('/*__VZH_DICT__*/{}')) throw new Error('dict placeholder not found in engine');
 engine = engine.replace('/*__VZH_DICT__*/{}', () => dictJson);
 engine = engine.replace('__VZH_VERSION__', VERSION);
